@@ -35,16 +35,41 @@ Los especialistas tienen menos pestañas: **General**, **Capacidades**, **Docume
 
 ### Capacidades
 
-Reúne en un solo lugar lo que el agente puede hacer:
+Reúne lo que el agente puede hacer, en una lista de secciones a la izquierda, cada una con cuántos elementos tiene:
 
 - **Funciones integradas**: las funciones de la plataforma activas en el agente, como **Buscar en la web** o **Adjuntar archivos**. La memoria no aparece aquí: tiene su propia pestaña. Se cambian con **Gestionar funciones** (o **Activar funciones**, si no tiene ninguna), con permiso de editar **Estudio**. La lista completa está en [Crear un agente](/control/estudio/crear-un-agente#funciones-integradas).
 - **Habilidades**: los procedimientos que el agente aplica cuando los necesita. Se asignan con **Gestionar habilidades**. Ver [Habilidades](/control/estudio/habilidades#asignar-habilidades-a-un-agente).
+- **Consulta de datos**: los modelos de datos de [aplicaciones integradas](/aplicaciones-integradas) que el agente puede leer para responder. Ver más abajo.
+- **Escritura de datos**: los modelos en los que el agente puede guardar información de la conversación. Ver más abajo.
 
 <Screenshot src="/img/estudio/capacidades-agente.png" alt="Pestaña Capacidades en el detalle de un agente" caption="Detalle de un agente → Capacidades" />
 
+#### Consulta y escritura de datos
+
+Un agente puede trabajar con los registros de las aplicaciones integradas de la organización: por ejemplo, consultar el estado de un pedido o guardar la dirección de entrega que da el cliente. Cada modelo de datos decide primero qué campos pueden leer o completar los agentes (ver [Datos para los agentes](/aplicaciones-integradas/modelos-y-acceso-a-los-datos#datos-para-los-agentes)); después, en estas secciones se elige qué agentes los usan.
+
+1. En **Consulta de datos** o **Escritura de datos**, pulsar **Gestionar acceso**.
+2. Buscar por modelo o aplicación. Los resultados se agrupan por aplicación; solo aparecen los modelos que permiten la consulta, o la escritura, desde agentes.
+3. Añadir los modelos y pulsar **Guardar cambios**. **Retirar acceso** quita uno de la lista.
+
+<Screenshot src="/img/estudio/datos-agente.png" alt="Sección Consulta de datos en la pestaña Capacidades de un agente" caption="Capacidades → Consulta de datos, con modelos de ejemplo" />
+
+Cada modelo asignado muestra su aplicación, cuántos campos puede consultar o completar el agente y, en la escritura, si guarda **Un registro por conversación** o **Un registro por contacto**. Un agente puede tener hasta 50 modelos en cada sección.
+
+| Aviso en un modelo | Qué significa |
+|---|---|
+| **Requiere configuración** | Algo en el modelo impide que el agente lo use, con el motivo. Se corrige en el modelo, en **Configuración → Aplicaciones** |
+| **No disponible** | El modelo ya no permite la consulta o la escritura desde agentes, o se eliminó. Sigue asignado, pero el agente no puede usarlo |
+
+Cambiar estas secciones requiere permiso de editar sobre **Estudio** y de ver y editar sobre **Aplicaciones**. Quien no lo tiene ve los modelos asignados, sin **Gestionar acceso**. Las secciones solo aparecen si el rol tiene acceso a **Aplicaciones** o si el agente ya usa algún modelo.
+
+:::warning Lo que el agente consulta lo puede contar
+El agente consulta los datos para responder a cualquier persona que hable con él, también a los contactos de los canales. No aplica las restricciones de [quién ve cada registro](/aplicaciones-integradas/modelos-y-acceso-a-los-datos#quién-ve-cada-registro). Conviene asignar solo modelos cuyos campos pueda conocer cualquiera que converse con el agente.
+:::
+
 ### Documentos
 
-Los documentos que se subieron al crear el agente, o con **Añadir documento**. Cada uno muestra si está **Vectorizado** (preparado para que el agente lo lea), **Sin vectorizar** o **Procesando**, y se puede volver a preparar o retirar.
+Los documentos que se subieron al crear el agente, o con **Añadir documento**. Cada uno muestra si está **Vectorizado** (preparado para que el agente lo lea) o **Sin vectorizar**, y se puede volver a preparar o retirar. Mientras se prepara pasa por **Preparando…** y **Vectorizando…**; si falla, queda en **Error al vectorizar** con el motivo.
 
 Estos documentos son solo del agente. Los documentos compartidos entre varios agentes se gestionan en el [Centro de Conocimiento](/centro-de-conocimiento/conocimiento-de-los-agentes).
 

@@ -110,4 +110,4 @@ The **Agent access** tab defines what agents can do with the model's records. It
 | **Look up data** | Choose up to 30 fields that agents can read and, if you want, limit the records with conditions (up to 10, all of which must be met) |
 | **Save data** | Let the agent save information in a record, **One record per conversation** or **One record per contact**, with up to 30 fields. Values that a person wrote or corrected are never overwritten |
 
-Expanding what agents can look up or save asks for confirmation. After that, each agent receives in the Studio the models it can use. See [Create an agent](/control/estudio/crear-un-agente).
+Expanding what agents can look up or save asks for confirmation. Then, in the Studio, you choose which agents use each model, on the agent's **Capabilities** tab. See [Data queries and writes](/control/estudio/agentes#consulta-y-escritura-de-datos).

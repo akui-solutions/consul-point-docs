@@ -40,7 +40,7 @@ Los [especialistas](/control/estudio/especialistas) que consulta el agente recib
 
 La pestaña **Memoria** muestra si está **Activada** o **Desactivada** y qué debe recordar el agente. **Editar** cambia lo que debe recordar, y el menú de la tarjeta tiene **Desactivar memoria**.
 
-Activarla, cambiarla o desactivarla requiere permiso de editar sobre el **Estudio** y, en el agente, el nivel **Puede editar** o superior (ver [Acceso](/control/estudio/agentes#acceso)). Sin permiso sobre el Estudio, la pestaña indica **Quien administra el agente puede activarla.**
+Activarla, cambiarla o desactivarla requiere permiso de editar sobre el **Estudio** y, en el agente, el nivel **Puede editar** o superior (ver [Acceso](/control/estudio/agentes#acceso)). Sin ese permiso, la pestaña solo muestra el estado y **Quien administra el agente puede activarla.**, sin **Editar**, **Activar memoria** ni **Desactivar memoria**.
 
 <Screenshot src="/img/estudio/memoria-agente.png" alt="Pestaña Memoria en el detalle de un agente de ConsulPoint" caption="Detalle de un agente → Memoria" />
 
@@ -64,6 +64,12 @@ Activarla, cambiarla o desactivarla requiere permiso de editar sobre el **Estudi
 ```
 
 Si se deja vacío, el agente recuerda lo del ejemplo con los usuarios de la plataforma y, con los contactos de los canales, su nombre, idioma, pedidos anteriores y lo pendiente.
+
+### Contactos que recuerda
+
+Debajo, solo para administradores, la tarjeta **Contactos que recuerda** lista a las personas que escriben al agente por WhatsApp, Telegram o una aplicación externa y de las que guarda algo. Cada una muestra su canal (o **Canal eliminado**) y la fecha de la última actualización, y se pueden buscar por nombre.
+
+Al abrir un contacto se ve **Qué recuerda de este contacto**, con un enlace a su ficha en Contactos. **Borrar memoria** lo borra después de confirmar.
 
 ### Desactivar la memoria
 
@@ -91,7 +97,7 @@ Lo que el agente recuerda de una persona es privado.
 |---|---|---|---|
 | Una persona de la organización | Solo esa persona | Ver, corregir y borrar | En la conversación, **Memoria del agente**. Ver [Lo que recuerda el agente](/conversaciones/conversar-con-un-agente#lo-que-recuerda-el-agente) |
 | Una persona de la organización, por un administrador | Nadie más: el administrador solo ve si existe y cuándo se actualizó | Borrar | Pestaña **Memoria** del agente → **Borrar la memoria de una persona…** |
-| Un contacto de un canal | Los administradores | Ver y borrar | En la conversación del canal, **Memoria del agente**. Ver [Canales y atención humana](/conversaciones/canales-y-atencion-humana#memoria-del-contacto) |
+| Un contacto de un canal | Los administradores | Ver y borrar | En la conversación del canal, **Memoria del agente** (ver [Canales y atención humana](/conversaciones/canales-y-atencion-humana#memoria-del-contacto)), o en la pestaña **Memoria** del agente, en [Contactos que recuerda](#contactos-que-recuerda) |
 | Un usuario de la API | Quien integra, con la clave de API | Ver y borrar | Ver [API de agentes](/api-agentes#memoria-por-usuario-final) |
 
 ### Borrar la memoria de una persona
@@ -100,7 +106,7 @@ Para cuando alguien deja la organización o pide que se borren sus datos. Solo p
 
 1. En el detalle del agente, pestaña **Memoria**, abrir el menú y elegir **Borrar la memoria de una persona…**.
 2. Buscar a la persona por nombre o email. La ventana indica si el agente guarda algo de ella y la fecha de la última actualización.
-3. Pulsar **Borrar memoria**.
+3. Pulsar **Borrar memoria** y confirmar.
 
 :::danger Borrado inmediato
 La memoria se borra en cuanto se pulsa **Borrar memoria** y no se recupera. En su próxima conversación, el agente empieza de cero con esa persona.
@@ -131,7 +137,7 @@ Con un [modelo propio](/organizacion/proveedores-de-ia) de la organización, la 
 
 En un agente instalado desde el [Catálogo de integraciones](/organizacion/catalogo-de-aplicaciones), la memoria la decide quien lo publica: la organización no puede activarla, desactivarla ni ver qué debe recordar. Si el agente la usa, aparece como **Memoria** en la tarjeta **Qué puede hacer** de la pestaña **General**.
 
-Un administrador puede borrar la memoria de una persona desde el menú de esa misma tarjeta.
+Los administradores ven además la pestaña **Memoria**, que indica **Recuerda lo que definió quien publicó el agente.** e incluye [Contactos que recuerda](#contactos-que-recuerda). Desde ella, o desde el menú de la tarjeta **Qué puede hacer**, pueden borrar la memoria de una persona.
 
 ## Buenas prácticas
 

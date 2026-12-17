@@ -51,7 +51,7 @@ En el detalle del agente, la pestaña **Capacidades** muestra, debajo de las fun
 2. Buscar las habilidades y añadirlas. Solo se pueden añadir habilidades activas.
 3. Guardar.
 
-<Screenshot src="/img/estudio/capacidades-agente.png" alt="Habilidades en la pestaña Capacidades de un agente" caption="Detalle de un agente → Capacidades" />
+<Screenshot src="/img/estudio/capacidades-agente.png" alt="Pestaña Capacidades de un agente, con la sección Habilidades en la lista" caption="Detalle de un agente → Capacidades" />
 
 Cada agente admite hasta **20 habilidades**. Los especialistas también tienen la pestaña **Capacidades** con sus habilidades: cuando un agente consulta a un especialista, este usa sus propias habilidades, no las del agente.
 

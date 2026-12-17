@@ -51,7 +51,7 @@ In the agent's detail, the **Capabilities** tab shows, below the built-in functi
 2. Search for the skills and add them. Only active skills can be added.
 3. Save.
 
-<Screenshot src="/img/en/estudio/capacidades-agente.png" alt="Skills on an agent's Capabilities tab" caption="Agent detail → Capabilities" />
+<Screenshot src="/img/en/estudio/capacidades-agente.png" alt="An agent's Capabilities tab, with the Skills section in the list" caption="Agent detail → Capabilities" />
 
 Each agent supports up to **20 skills**. Specialists also have the **Capabilities** tab with their skills: when an agent consults a specialist, the specialist uses its own skills, not the agent's.
 
