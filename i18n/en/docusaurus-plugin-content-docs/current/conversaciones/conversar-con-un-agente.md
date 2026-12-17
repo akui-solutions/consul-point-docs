@@ -12,18 +12,23 @@ How to start a conversation, write, attach files, use the agent's tools and unde
 
 ## Starting a conversation {#iniciar-una-conversación}
 
-1. Click **New conversation** in the list.
-2. Choose **Internal conversation** (the **WhatsApp** and **Telegram** options start a conversation with an external contact; see [Channels and human support](/conversaciones/canales-y-atencion-humana#iniciar-una-conversación-por-whatsapp-o-telegram)).
-3. Choose an agent. **See all agents** opens a search box with every agent you have access to.
-4. Write your first question, or click one of the **conversation starters** the agent offers.
+When you open Conversations, or click **New conversation** in the list, you see the start screen: **Hi, …** and **Start a new conversation**.
 
-The agent is fixed once you send the first message: to talk to another agent, open a new conversation.
+1. Under **Conversation channel**, leave **Internal conversation**. **WhatsApp** and **Telegram** start a conversation with an external contact; see [Channels and human support](/conversaciones/canales-y-atencion-humana#iniciar-una-conversación-por-whatsapp-o-telegram).
+2. Under **Which agent do you want to talk to?**, click an agent's card, with its name and description. **See all agents** opens a search box with every agent you have access to.
+3. Write your first question, or click one of the **Ideas to get started** the agent offers (**Show more ideas** shows the rest).
+
+Until you send the first message, **Change agent** takes you back to the list of agents. Once you send it, the agent is fixed: to talk to another one, open a new conversation.
 
 ### If the agent is no longer available {#si-el-agente-ya-no-está-disponible}
 
-An agent from the [catalog](/control/estudio/agentes-del-catalogo) stops being available when its publisher withdraws it, or when your organization uninstalls or deactivates it. Its conversations are marked **Agent unavailable** and, instead of the message box, you see **The agent is no longer available. You can read the history, but not send messages.**
+An agent from the [catalog](/control/estudio/agentes-del-catalogo) stops being available when its publisher withdraws it, or when your organization uninstalls or deactivates it. Its conversations become read-only:
 
-**New conversation** opens a new conversation so you can choose another agent. If a message was sent just as the agent stopped being available, it is marked **Not sent: agent unavailable**.
+- In the list, they are marked **Unavailable** next to the agent.
+- Instead of the message box, you see **Read-only conversation**: **The agent is no longer available. You can read the history, but not send messages.**
+- **New conversation** opens the start screen so you can choose another agent.
+
+If a message was sent just as the agent stopped being available, it is marked **Not sent**, with no option to retry, and you are told that **Your message wasn't sent because the agent is no longer available.**
 
 ## Writing {#escribir}
 
@@ -63,7 +68,7 @@ Click an image to enlarge it (**View larger image**) and download it with **Down
 
 ### What the agent did {#qué-hizo-el-agente}
 
-Above each answer, a line sums up what the agent did to answer: **Took 3 actions**, or the action itself if there was only one. While it answers, the line shows live what it is doing (**Searching the documents…**), and below it the stage is shown: **Thinking...**, **Reviewing sources…** while it reads what it found, **Generating image...** or **Generating audio...**. Clicking it shows the steps and, for each one, the **Query** and the **Result**; for web searches, the **Pages consulted**.
+Above each answer, a line sums up what the agent did to answer: **Took 3 actions**, or the action itself if there was only one. While it answers, the line shows live what it is doing (**Searching the documents…**), and below it the stage is shown: **Thinking...**, **Reviewing sources…** while it reads what it found, **Generating image...** or **Generating audio...**. Clicking it shows the steps and, for each one, what the agent asked for (**Query** or **Input**) and the **Result**; for web searches, the **Pages consulted**.
 
 | Action | When it appears |
 |---|---|
@@ -73,6 +78,9 @@ Above each answer, a line sums up what the agent did to answer: **Took 3 actions
 | **Looked up the data extracted from the documents** | It consulted data from [smart extraction](/centro-de-conocimiento/extraccion-inteligente) folders |
 | **Looked up the audio and video transcripts** | It consulted media files |
 | **Searched the documents for images** / **Shared images from the documents** | It used images from the documents |
+| **Generated an image** | It created a new image for the answer |
+| **Looked up "…" in "…"** | It consulted the data of an [integrated app](/control/estudio/agentes#consulta-y-escritura-de-datos). The steps show the **Data consulted** |
+| **Saved data in an app** / **Saved no data in the app** | It tried to save data in an integrated app. The details say which fields it saved, or that it saved none because someone had already changed those values or they couldn't be saved |
 | **Consulted "…"** | It consulted a [specialist](/control/estudio/especialistas) |
 | **Used the skill "…"**, **Read "…" from the skill "…"**, **Ran "…" from the skill "…"** | It used a [skill](/control/estudio/habilidades) |
 | **Checked the calendar availability** / **Scheduled "…"** | It used Google Calendar |
@@ -91,21 +99,26 @@ Actions on each answer:
 | **Translate message** | Translates the answer; **Show original** goes back to the original text |
 | **View sources** | Opens the message sources. Only if the agent consulted any |
 
-If a message is not sent, **Retry** tries again.
+If a message can't be sent, it stays in the conversation marked **Not sent**, and **Retry** sends it again.
 
 ### Message sources {#fuentes-del-mensaje}
 
-**Sources consulted** shows the information the agent consulted for that answer:
+**View sources** opens **Sources consulted**, with the information the agent consulted for that answer, grouped by type. If there is more than one type, filters at the top (**All**, **Documents**, **Folders**…) show just one, with the number of sources of each.
 
-<Screenshot src="/img/en/conversaciones/fuentes-del-mensaje.png" alt="Message Sources window in ConsulPoint Conversations" caption="Message Sources" maxWidth={560} />
+<Screenshot src="/img/en/conversaciones/fuentes-del-mensaje.png" alt="Sources consulted window in ConsulPoint Conversations" caption="Sources consulted" maxWidth={560} />
 
-| Type | What it is |
+| Group | What it shows |
 |---|---|
-| **Knowledge hub** / **Internal knowledge base** | Fragments of documents, with their relevance percentage and the search that found them |
-| **Web source** | Internet pages consulted. They open in a new tab |
-| **Verified source Cala AI** | Certified sources |
-| **Multimedia resource** | Video or audio transcripts |
-| **Processed documents** | Data extracted from documents with [Smart Extract](/centro-de-conocimiento/extraccion-inteligente) |
+| **Documents** | Each document consulted, with how many fragments were used and the highest relevance. Open it to see the fragments, each with its relevance; **Search details** shows **The agent searched for:**, with the search that found it |
+| **Folders** | Data extracted from [Smart Extract](/centro-de-conocimiento/extraccion-inteligente) folders, with the number of files |
+| **Multimedia** | Video or audio transcripts, by folder and resource |
+| **App data** | Data from [integrated apps](/control/estudio/agentes#consulta-y-escritura-de-datos), with the number of records found |
+| **Web sources** | Internet pages consulted. They open in a new tab |
+| **Certified sources from Cala AI** | Certified sources |
+
+**Relevance** shows how close the fragment is to what the agent searched for. It doesn't measure whether the information is correct.
+
+[Catalog agents](/control/estudio/agentes-del-catalogo) don't show their documents: you see the document's name with **This agent doesn't show the content of its documents**.
 
 It is the best way to check that the agent answers with your organization's documents and not with the model's general knowledge.
 
@@ -113,7 +126,7 @@ It is the best way to check that the agent answers with your organization's docu
 **Delete fragment** removes that fragment from the knowledge, for everyone and every conversation. If it comes from the Knowledge Hub, any agent that consults that document stops using it. It cannot be undone. Use it only to remove incorrect information. The original document does not change.
 :::
 
-**Delete fragment** only appears with edit permission on the module the source comes from: the **Knowledge Hub** for **Knowledge hub** sources, and **Studio** for the rest.
+**Delete fragment** is in each fragment's **⋮** menu and only appears with edit permission on the module the fragment comes from: the **Knowledge Hub** for Knowledge Hub documents, and **Studio** for the agent's own documents.
 
 ## What the agent remembers {#lo-que-recuerda-el-agente}
 
@@ -134,6 +147,8 @@ Each person can see what the agent saved about them, correct it or delete it. Yo
 - In the header menu, **Agent memory**.
 - In **Conversation details**, under **Capabilities**, **What it remembers about you**.
 - By clicking an answer's memory mark.
+
+If it doesn't remember anything yet, **Add what it should remember** lets you write it yourself.
 
 <Screenshot src="/img/en/conversaciones/que-recuerda-de-ti.png" alt="What it remembers about you window in ConsulPoint Conversations" caption="What it remembers about you" maxWidth={560} />
 
