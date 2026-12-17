@@ -29,7 +29,7 @@ La descripción decide si el agente usa la habilidad. Mejor «Revisa facturas de
 
 ## El contenido
 
-Además de las instrucciones, una habilidad puede llevar archivos. Se pueden subir al crearla, en **Contenido de la habilidad**, o después, en la pestaña **Contenido** de la habilidad, con **Agregar archivo**:
+Además de las instrucciones, una habilidad puede llevar archivos. Se pueden subir al crearla, en **Contenido de la habilidad**, o después, en la pestaña **Contenido** de la habilidad, con **Añadir archivo**:
 
 | Tipo | Para qué | Formatos |
 |---|---|---|

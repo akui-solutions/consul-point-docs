@@ -22,7 +22,7 @@ description: Solutions to the most common issues in ConsulPoint Conversations.
 | **Context window is almost full** | Open a new conversation |
 | Agents stop answering | The organization has run out of credits. Check the usage |
 | An image in the answer shows **External image from…** | It comes from another website and doesn't load on its own. Click **Show** |
-| **Delete this fragment** doesn't appear in the sources | You need edit permission on the Knowledge Hub or Studio, depending on where the source comes from |
+| **Delete fragment** doesn't appear in the sources | You need edit permission on the Knowledge Hub or Studio, depending on where the source comes from |
 | **Agent memory** doesn't appear | The agent has no memory, or the conversation is shared with other people. See [What the agent remembers](/conversaciones/conversar-con-un-agente#lo-que-recuerda-el-agente) |
 | **Memory full** on an answer | What the agent remembers reached its limit. In **Agent memory**, **Edit** and delete what's no longer useful |
 | **Memory not updated** on an answer | The agent couldn't save something. Ask again later |

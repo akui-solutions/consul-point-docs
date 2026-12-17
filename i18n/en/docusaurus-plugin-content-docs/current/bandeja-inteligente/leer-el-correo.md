@@ -27,7 +27,7 @@ When you open an email in the Smart Inbox, it is also marked as read in the emai
 | **Refresh** | Checks the account again |
 | **Split view** / **List view** | List and email side by side, or just the list |
 | **Show AI panel** | Opens the panel with the analysis of the selected email. See [AI analysis](/bandeja-inteligente/analisis-con-ia) |
-| **Rule selector** | Above the list. Shows **All rules** or only the emails a rule captures |
+| **Rule selector** | Above the list. Shows **All emails** or only the emails a rule captures |
 
 The list shows 25 emails per page (you can change it to 10, 50 or 100).
 
@@ -52,7 +52,7 @@ Next to each email there are icons showing what has been done with it. Hover ove
 
 | Icon | Meaning |
 |---|---|
-| **Filter rule** | The rule that captured the email (only with **All rules**) |
+| **Email rule** | The rule that captured the email (only with **All emails**) |
 | **Attachments saved** | The attachments were saved to the rule's folder |
 | **Failed to save the attachments** | They could not be saved. You can try again from the rule with **Process attachments** |
 | **Analyzing…** / **Analyzed and saved** / **Analysis failed** | The status of the AI analysis |

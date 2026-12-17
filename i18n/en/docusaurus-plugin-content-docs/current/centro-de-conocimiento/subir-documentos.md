@@ -43,10 +43,13 @@ If a file with the same name already exists in the folder, the new one is saved 
 |---|---|---|
 | PDF | `.pdf` | Yes |
 | Word | `.docx` | Yes |
-| Excel | `.xlsx`, `.xls` | Yes |
-| Text | `.txt` | Yes |
+| PowerPoint | `.pptx` | Yes |
+| Excel | `.xlsx` | Yes |
+| CSV | `.csv` | Yes |
 | Markdown | `.md` | Yes |
-| Images | `.png`, `.jpg`, `.jpeg` | No. They are stored, but agents do not read standalone images |
+| Older Word and Excel | `.doc`, `.xls` | No. They are stored, but convert them to `.docx` or `.xlsx` so agents can read them |
+| Text | `.txt` | No. It is stored; to let agents read it, save it as `.md` |
+| Images | `.png`, `.jpg`, `.jpeg` | No. They are stored, but agents don't read standalone images |
 
 [Smart Extract](/centro-de-conocimiento/extraccion-inteligente) folders accept PDF, images and Markdown. [Multimedia](/centro-de-conocimiento/multimedia) folders do not accept files: they work with YouTube links.
 

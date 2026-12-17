@@ -20,7 +20,7 @@ Conectar Google Calendar permite que los agentes **consulten la disponibilidad y
 
 <Screenshot src="/img/canales/google-calendar.png" alt="Tarjeta de Google Calendar conectada" caption="Google Calendar conectado (ejemplo)" maxWidth={520} />
 
-Cada organización conecta **un solo calendario**: el principal de esa cuenta de Google. Mientras está conectado, la opción **Google Calendar** de **Agregar integración** aparece desactivada.
+Cada organización conecta **un solo calendario**: el principal de esa cuenta de Google. Mientras está conectado, la opción **Google Calendar** de **Añadir integración** aparece desactivada.
 
 Si el enlace de conexión caduca (dura unos minutos) o se usa dos veces, la plataforma pide volver a intentarlo.
 

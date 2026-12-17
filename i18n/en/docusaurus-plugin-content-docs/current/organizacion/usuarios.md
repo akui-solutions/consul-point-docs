@@ -16,7 +16,7 @@ In **Settings → Users** you manage the people who have access to the organizat
 
 ## The list {#la-lista}
 
-Each person appears with their **Name**, **Email**, **Role**, **Status** and **Actions**. The **Search by name or last name** field filters the list.
+Each person appears with their **Name**, **Email**, **Role**, **Status** and **Actions**. The **Search by name or email** field filters the list.
 
 | Status | Meaning |
 |---|---|

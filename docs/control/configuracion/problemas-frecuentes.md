@@ -52,11 +52,11 @@ Qué hacer ante los avisos y situaciones más habituales al administrar una orga
 
 | Síntoma | Causa y solución |
 |---|---|
-| **La conexión falló** al probar un modelo | El motivo aparece debajo. Si **el proveedor rechazó la API Key**, usar **Cambiar API Key**; si **no reconoce este ID de modelo**, corregirlo con **Editar**. Ver [Proveedores de IA](/organizacion/proveedores-de-ia) |
+| **La conexión falló** al probar un modelo | El motivo aparece debajo. Si **el proveedor rechazó la clave de API**, usar **Cambiar clave de API**; si **no reconoce este ID de modelo**, corregirlo con **Editar**. Ver [Proveedores de IA](/organizacion/proveedores-de-ia) |
 | **La dirección no es válida** | La dirección del modelo tiene que ser HTTPS y pública |
 | No se puede eliminar un modelo | Hay agentes que lo usan. Asignarles otro modelo primero |
 | **Tu suscripción no incluye modelos de IA propios** | La suscripción no incluye esta función. Los modelos ya registrados se conservan pero no se pueden usar en agentes. Ver [Modelos propios](/organizacion/creditos-y-limites#modelos-propios) |
-| Los agentes avisan de que el modelo propio rechazó la API Key o se quedó sin saldo | La clave del proveedor caducó o la cuenta del proveedor necesita recarga. Se resuelve en el proveedor y, si cambió la clave, con **Cambiar API Key** |
+| Los agentes avisan de que el modelo propio rechazó la clave de API o se quedó sin saldo | La clave del proveedor caducó o la cuenta del proveedor necesita recarga. Se resuelve en el proveedor y, si cambió la clave, con **Cambiar clave de API** |
 
 ## Canales
 
@@ -69,10 +69,10 @@ Qué hacer ante los avisos y situaciones más habituales al administrar una orga
 | **Número creado sin asignar** | Asignar un agente o un equipo al número desde los detalles de la integración. Sin asignar, nadie responde |
 | WhatsApp: el número no envía ni recibe | Falta el PIN. **Introducir PIN** en la integración |
 | WhatsApp: la IA dejó de responder en una conversación | Alguien respondió desde la app WhatsApp Business: la IA se apaga en esa conversación. Ver [Modo del número](/organizacion/canales/whatsapp#modo-del-número) |
-| Telegram: **No se pudo crear el bot** | El token no es correcto. Copiarlo de nuevo desde BotFather. Si se regeneró allí, eliminar la integración y crearla otra vez. Ver [Telegram](/organizacion/canales/telegram) |
+| Telegram: **No se ha podido crear el bot** | El token no es correcto. Copiarlo de nuevo desde BotFather. Si se regeneró allí, eliminar la integración y crearla otra vez. Ver [Telegram](/organizacion/canales/telegram) |
 | Telegram: no se puede escribir a un contacto | El contacto tiene que escribir primero al bot |
 | Aplicación externa: **Sin conectar** | Falta la URL de entrega. **Editar** y completarla. Ver [Aplicación externa](/organizacion/canales/aplicacion-externa) |
-| Aplicación externa: el sistema externo deja de funcionar tras regenerar | Regenerar la API key o el secreto anula el anterior al momento. Entregar los nuevos al equipo del sistema externo |
+| Aplicación externa: el sistema externo deja de funcionar tras regenerar | Regenerar la clave de API o el secreto anula el anterior al momento. Entregar los nuevos al equipo del sistema externo |
 | Google Calendar: **El enlace de conexión caducó** | Volver a pulsar conectar y completar el proceso de Google sin demora. Ver [Google Calendar](/organizacion/canales/google-calendar) |
 | Google Calendar aparece desactivado al agregar integración | Ya hay un calendario conectado: solo se permite uno por organización |
 | Un canal no responde y la conversación pide atención humana | El agente no pudo responder. Revisar que queden [créditos](/organizacion/creditos-y-limites#sin-créditos) y, con modelo propio, su clave. Mientras tanto, el equipo puede responder desde [Conversaciones](/conversaciones/canales-y-atencion-humana) |
@@ -110,7 +110,7 @@ Qué hacer ante los avisos y situaciones más habituales al administrar una orga
 | Síntoma | Causa y solución |
 |---|---|
 | **Llegaste al tope de tu suscripción** al crear un espacio | Los espacios inactivos también cuentan. Ver [Espacios de trabajo](/modulos/espacios-de-trabajo#crear-un-espacio) |
-| **No se pudo enviar la invitación** | La persona ya es miembro del espacio, o hubo un problema puntual. Revisar la pestaña **Usuarios** |
+| **No se ha podido enviar la invitación** | La persona ya es miembro del espacio, o hubo un problema puntual. Revisar la pestaña **Usuarios** |
 | Una invitación aparece **Expirada** | Pasaron 7 días. **Reenviar** desde el menú de su fila |
 | Un espacio no aparece en el selector | Está inactivo: activarlo desde la lista de espacios. Si el selector no muestra ningún espacio, el rol no tiene acceso a **Espacios de trabajo** |
 | No aparece el engranaje **Gestionar espacios de trabajo** | Solo se muestra en la organización principal, no dentro de un espacio |

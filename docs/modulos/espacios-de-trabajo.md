@@ -40,7 +40,7 @@ La lista muestra el **Nombre**, la **Descripción**, el **Administrador**, el **
 
 ## Crear un espacio
 
-1. Pulsar **Agregar Espacio de Trabajo**.
+1. Pulsar **Crear espacio de trabajo**.
 2. Completar la ventana **Crear espacio de trabajo**:
 
    | Campo | Descripción |

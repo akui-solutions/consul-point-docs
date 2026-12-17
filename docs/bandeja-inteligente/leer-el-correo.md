@@ -27,7 +27,7 @@ Al abrir un correo en la Bandeja Inteligente, queda marcado como leído también
 | **Actualizar** | Vuelve a consultar la cuenta |
 | **Vista dividida** / **Vista de lista** | Lista y correo a la vez, o solo la lista |
 | **Mostrar panel IA** | Abre el panel con el análisis del correo seleccionado. Ver [Análisis con IA](/bandeja-inteligente/analisis-con-ia) |
-| **Selector de regla** | Encima de la lista. Muestra **Todas las reglas** o solo los correos que captura una regla |
+| **Selector de regla** | Encima de la lista. Muestra **Todos los correos** o solo los correos que captura una regla |
 
 La lista muestra 25 correos por página (se puede cambiar a 10, 50 o 100).
 
@@ -52,7 +52,7 @@ Junto a cada correo aparecen iconos con lo que se ha hecho con él. Al pasar el 
 
 | Icono | Significado |
 |---|---|
-| **Regla de filtrado** | La regla que capturó el correo (solo con **Todas las reglas**) |
+| **Regla de correo** | La regla que capturó el correo (solo con **Todos los correos**) |
 | **Adjuntos guardados** | Los adjuntos se guardaron en la carpeta de la regla |
 | **Error al guardar los adjuntos** | No se pudieron guardar. Se puede repetir desde la regla con **Procesar adjuntos** |
 | **Analizando…** / **Analizado y guardado** / **Análisis fallido** | El estado del análisis con IA |

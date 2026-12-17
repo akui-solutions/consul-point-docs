@@ -21,7 +21,7 @@ The agent is fixed once you send the first message: to talk to another agent, op
 
 ### If the agent is no longer available {#si-el-agente-ya-no-está-disponible}
 
-An agent from the [catalog](/control/estudio/agentes-del-catalogo) stops being available when its publisher withdraws it, or when your organization uninstalls or deactivates it. Its conversations are marked **Agent unavailable** and, instead of the message box, you see **This agent is no longer available. You can read the conversation, but not send messages.**
+An agent from the [catalog](/control/estudio/agentes-del-catalogo) stops being available when its publisher withdraws it, or when your organization uninstalls or deactivates it. Its conversations are marked **Agent unavailable** and, instead of the message box, you see **The agent is no longer available. You can read the history, but not send messages.**
 
 **New conversation** opens a new conversation so you can choose another agent. If a message was sent just as the agent stopped being available, it is marked **Not sent: agent unavailable**.
 
@@ -91,11 +91,11 @@ Actions on each answer:
 | **Translate message** | Translates the answer; **Show original** goes back to the original text |
 | **View sources** | Opens the message sources. Only if the agent consulted any |
 
-If a message is not sent, **Retry message** tries again.
+If a message is not sent, **Retry** tries again.
 
 ### Message sources {#fuentes-del-mensaje}
 
-**Message Sources** shows the information the agent consulted for that answer:
+**Sources consulted** shows the information the agent consulted for that answer:
 
 <Screenshot src="/img/en/conversaciones/fuentes-del-mensaje.png" alt="Message Sources window in ConsulPoint Conversations" caption="Message Sources" maxWidth={560} />
 
@@ -110,10 +110,10 @@ If a message is not sent, **Retry message** tries again.
 It is the best way to check that the agent answers with your organization's documents and not with the model's general knowledge.
 
 :::danger Deleting a fragment
-**Delete this fragment** removes that fragment from the knowledge, for everyone and every conversation. If it comes from the Knowledge Hub, any agent that consults that document stops using it. It cannot be undone. Use it only to remove incorrect information. The original document does not change.
+**Delete fragment** removes that fragment from the knowledge, for everyone and every conversation. If it comes from the Knowledge Hub, any agent that consults that document stops using it. It cannot be undone. Use it only to remove incorrect information. The original document does not change.
 :::
 
-**Delete this fragment** only appears with edit permission on the module the source comes from: the **Knowledge Hub** for **Knowledge hub** sources, and **Studio** for the rest.
+**Delete fragment** only appears with edit permission on the module the source comes from: the **Knowledge Hub** for **Knowledge hub** sources, and **Studio** for the rest.
 
 ## What the agent remembers {#lo-que-recuerda-el-agente}
 

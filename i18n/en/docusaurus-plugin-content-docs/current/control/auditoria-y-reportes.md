@@ -80,7 +80,7 @@ You can search for a person and narrow by dates; with no dates, it shows the who
 
 Each resource's usage against the subscription maximum. At the top, a summary with how many resources are **Over the limit**, how many have **No limit** and how many **Resource types** there are.
 
-Resources are sorted into two groups: **Resources that need attention** (near, at or over the limit) and **Other resources**. You can filter by **Status** (**Limit exceeded**, **With quota remaining**, **Needs attention**, **Unlimited**) and sort by **Highest usage first** or **Name (A–Z)**.
+Resources are sorted into two groups: **Resources that need attention** (near, at or over the limit) and **Other resources**. You can filter by **Status** (**Limit exceeded**, **With capacity remaining**, **Needs attention**, **Unlimited**) and sort by **Highest usage first** or **Name (A–Z)**.
 
 | State | Meaning |
 |---|---|

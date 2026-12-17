@@ -21,7 +21,7 @@ El agente queda fijado al enviar el primer mensaje: para hablar con otro agente 
 
 ### Si el agente ya no está disponible
 
-Un agente del [catálogo](/control/estudio/agentes-del-catalogo) deja de estar disponible cuando quien lo publica lo retira, o cuando la organización lo desinstala o lo desactiva. Sus conversaciones quedan marcadas con **Agente no disponible** y, en lugar del cuadro de mensaje, aparece **Este agente ya no está disponible. Puedes leer la conversación, pero no enviar mensajes.**
+Un agente del [catálogo](/control/estudio/agentes-del-catalogo) deja de estar disponible cuando quien lo publica lo retira, o cuando la organización lo desinstala o lo desactiva. Sus conversaciones quedan marcadas con **Agente no disponible** y, en lugar del cuadro de mensaje, aparece **El agente ya no está disponible. Puedes consultar el historial, pero no enviar mensajes.**
 
 **Nueva conversación** abre una conversación nueva para elegir otro agente. Si un mensaje llegó a enviarse justo cuando el agente dejó de estar disponible, se marca con **No enviado: agente no disponible**.
 
@@ -71,7 +71,7 @@ Encima de cada respuesta, una línea resume lo que hizo el agente para responder
 | **Buscó "…" en la web** / **Leyó una página web** | Usó la búsqueda web |
 | **Buscó en fuentes certificadas** | Usó las fuentes certificadas |
 | **Consultó los datos extraídos de los documentos** | Consultó datos de carpetas de [extracción inteligente](/centro-de-conocimiento/extraccion-inteligente) |
-| **Consultó las transcripciones de audio y video** | Consultó archivos multimedia |
+| **Consultó las transcripciones de audio y vídeo** | Consultó archivos multimedia |
 | **Buscó imágenes en los documentos** / **Compartió imágenes de los documentos** | Usó imágenes de los documentos |
 | **Consultó a "…"** | Consultó a un [especialista](/control/estudio/especialistas) |
 | **Usó la habilidad "…"**, **Leyó "…" de la habilidad "…"**, **Ejecutó "…" de la habilidad "…"** | Usó una [habilidad](/control/estudio/habilidades) |
@@ -91,11 +91,11 @@ Acciones de cada respuesta:
 | **Traducir mensaje** | Traduce la respuesta; **Ver original** vuelve al texto original |
 | **Ver fuentes** | Abre las fuentes del mensaje. Solo si el agente consultó alguna |
 
-Si un mensaje no se envía, **Reintentar mensaje** lo vuelve a intentar.
+Si un mensaje no se envía, **Reintentar** lo vuelve a intentar.
 
 ### Fuentes del mensaje
 
-**Fuentes del mensaje** muestra la información que consultó el agente para esa respuesta:
+**Fuentes consultadas** muestra la información que consultó el agente para esa respuesta:
 
 <Screenshot src="/img/conversaciones/fuentes-del-mensaje.png" alt="Ventana Fuentes del mensaje en Conversaciones de ConsulPoint" caption="Fuentes del mensaje" maxWidth={560} />
 
@@ -110,10 +110,10 @@ Si un mensaje no se envía, **Reintentar mensaje** lo vuelve a intentar.
 Es la mejor forma de comprobar que el agente responde con los documentos de la organización y no con conocimiento general del modelo.
 
 :::danger Eliminar un fragmento
-**Eliminar este fragmento** borra ese fragmento del conocimiento, para todas las personas y todas las conversaciones. Si viene del Centro de Conocimiento, deja de usarlo cualquier agente que consulte ese documento. No se puede deshacer. Solo debe usarse para retirar información incorrecta. El documento original no cambia.
+**Eliminar fragmento** borra ese fragmento del conocimiento, para todas las personas y todas las conversaciones. Si viene del Centro de Conocimiento, deja de usarlo cualquier agente que consulte ese documento. No se puede deshacer. Solo debe usarse para retirar información incorrecta. El documento original no cambia.
 :::
 
-**Eliminar este fragmento** solo aparece con permiso de edición sobre el módulo del que viene la fuente: el **Centro de Conocimiento** para las fuentes **Centro de conocimiento**, y el **Estudio** para las demás.
+**Eliminar fragmento** solo aparece con permiso de edición sobre el módulo del que viene la fuente: el **Centro de Conocimiento** para las fuentes **Centro de conocimiento**, y el **Estudio** para las demás.
 
 ## Lo que recuerda el agente
 

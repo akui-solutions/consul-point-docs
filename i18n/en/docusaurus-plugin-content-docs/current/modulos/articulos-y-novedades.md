@@ -69,7 +69,7 @@ A deleted article cannot be recovered.
 
 ## On Home {#en-inicio}
 
-The **Featured Article** carousel on [Home](/modulos/inicio) shows the 3 most recent articles, with their image, title and description. Clicking one opens it in full.
+The **Articles and news** carousel on [Home](/modulos/inicio) shows the 3 most recent articles, with their image, title and description. Clicking one opens it in full.
 
 ## In workspaces {#en-los-espacios-de-trabajo}
 

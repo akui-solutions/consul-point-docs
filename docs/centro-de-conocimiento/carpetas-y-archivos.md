@@ -50,7 +50,7 @@ En una carpeta compartida con un agente, **Editar carpeta** muestra además, en 
 - **Vistas**: cuadrícula o lista, con los botones de la barra superior. La lista muestra **Nombre**, **Propietario**, **Compartido con**, **Última modificación** y **Tamaño**.
 - **Ruta de navegación**: bajo el título, para volver a cualquier carpeta superior.
 - **Búsqueda**: **Buscar archivos y carpetas…** busca dentro de la carpeta abierta.
-- **Filtros**: en la raíz, por tipo de carpeta. Dentro de una carpeta, por tipo de archivo (**PDF**, **Documento**, **Hoja de cálculo**, **Presentación**, **Imagen**, **Audio**, **Video**, **Otro**) y, en **Mis documentos**, por **Propietario**.
+- **Filtros**: en la raíz, por tipo de carpeta. Dentro de una carpeta, por tipo de archivo (**PDF**, **Documento**, **Hoja de cálculo**, **Presentación**, **Imagen**, **Audio**, **Vídeo**, **Otro**) y, en **Mis documentos**, por **Propietario**.
 - **Ordenar por**: **Fecha**, **Nombre**, **Tamaño** o **Tipo**. Por defecto, los más recientes primero.
 
 ## Acciones sobre el contenido

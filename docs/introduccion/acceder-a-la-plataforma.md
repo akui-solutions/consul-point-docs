@@ -47,7 +47,7 @@ Cuando el registro está abierto, la pantalla de inicio de sesión muestra **¿N
 3. Pulsar **Crear organización**.
 4. Abrir el correo que llega a esa dirección y seguir el enlace para [crear la contraseña](#crear-la-contraseña).
 
-La organización empieza con un periodo de prueba. Si el correo ya tiene una cuenta, aparece **Este email ya tiene una cuenta.**: en ese caso basta con iniciar sesión.
+La organización empieza con un periodo de prueba. Si el correo ya tiene una cuenta, aparece **Este correo ya tiene una cuenta.**: en ese caso basta con iniciar sesión.
 
 ## Aceptar una invitación
 
@@ -86,7 +86,7 @@ Los enlaces de los correos caducan pasado un tiempo. Si aparece **Enlace de invi
 
 ## Recuperar la contraseña
 
-1. En la pantalla de inicio de sesión, pulsar **¿Olvidaste tu contraseña?**.
+1. En la pantalla de inicio de sesión, pulsar **¿Has olvidado tu contraseña?**.
 2. Escribir el **Correo electrónico** y pulsar **Enviar enlace**.
 3. Abrir el correo y seguir el enlace a **Restablece tu contraseña**.
 4. Escribir la contraseña nueva dos veces, con los mismos requisitos que al [crearla](#crear-la-contraseña), y pulsar **Restablecer contraseña**.

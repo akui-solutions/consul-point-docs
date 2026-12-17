@@ -55,10 +55,10 @@ En la vista de lista, la columna **Extracción inteligente** muestra el estado d
 | **Extrayendo datos** | En curso |
 | **Datos extraídos** | Terminada |
 | **Extraídos con avisos** | Terminada, pero los datos no cumplen el esquema de datos |
-| **No se pudo extraer** | Falló. Se puede reintentar desde la vista previa del archivo |
+| **No se ha podido extraer** | Falló. Se puede reintentar desde la vista previa del archivo |
 | **Duplicado** | El archivo repite el contenido de otro de la carpeta ya extraído, así que no se volvió a extraer |
 
-Cuando una extracción falla, al pasar el ratón por **No se pudo extraer**, y en la fila **Motivo** de la vista previa, se ve la causa:
+Cuando una extracción falla, al pasar el ratón por **No se ha podido extraer**, y en la fila **Motivo** de la vista previa, se ve la causa:
 
 | Causa | Qué hacer |
 |---|---|

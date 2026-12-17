@@ -35,7 +35,7 @@ Los [especialistas](/control/estudio/especialistas) que consulta el agente recib
 
 ## Activar la memoria
 
-- **Al crear el agente**: en **Capacidades**, **Agregar capacidad** y elegir **Memoria**. Ver [Crear un agente](/control/estudio/crear-un-agente#funciones-integradas).
+- **Al crear el agente**: en **Capacidades**, **Añadir capacidad** y elegir **Memoria**. Ver [Crear un agente](/control/estudio/crear-un-agente#funciones-integradas).
 - **Después**: en el detalle del agente, pestaña **Memoria**, **Activar memoria**.
 
 La pestaña **Memoria** muestra si está **Activada** o **Desactivada** y qué debe recordar el agente. **Editar** cambia lo que debe recordar, y el menú de la tarjeta tiene **Desactivar memoria**.

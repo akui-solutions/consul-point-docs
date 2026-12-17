@@ -25,7 +25,7 @@ En **Configuración → Conectores**, pulsar **Agregar integración → Aplicaci
 | **Nombre de la integración** | Obligatorio, entre 3 y 100 caracteres |
 | **Descripción** | Opcional; si se rellena, entre 10 y 500 caracteres |
 | **Tiempo sin actividad antes de abrir una conversación nueva (minutos)** | Obligatorio, de 1 a 10.080. Por defecto, 30. Si el usuario no escribe durante ese tiempo, su próximo mensaje abre una conversación nueva |
-| **Exigir firma a la plataforma externa** | Si se activa, el otro sistema tiene que firmar cada mensaje que envía, además de usar la API key |
+| **Exigir firma a la plataforma externa** | Si se activa, el otro sistema tiene que firmar cada mensaje que envía, además de usar la clave de API |
 
 Pulsar **Crear canal**.
 
@@ -33,9 +33,9 @@ Pulsar **Crear canal**.
 
 Primero se muestran las dos credenciales del canal:
 
-<Screenshot src="/img/canales/aplicacion-externa-credenciales.png" alt="Credenciales de una aplicación externa" caption="API key y secreto de firma (ejemplo)" maxWidth={600} />
+<Screenshot src="/img/canales/aplicacion-externa-credenciales.png" alt="Credenciales de una aplicación externa" caption="Clave de API y secreto de firma (ejemplo)" maxWidth={600} />
 
-- **API key**: la clave con la que el otro sistema envía los mensajes.
+- **Clave de API**: la clave con la que el otro sistema envía los mensajes.
 - **Secreto de firma**: sirve para firmar y comprobar los mensajes en los dos sentidos.
 
 :::danger Guardarlas ahora
@@ -45,7 +45,7 @@ Las dos se muestran **una sola vez**. Hay que copiarlas y entregarlas al equipo 
 Después, en **Entrega de respuestas (opcional)**, se indica dónde enviará ConsulPoint las respuestas:
 
 - **URL de entrega de respuestas**: la dirección HTTPS del otro sistema que recibe las respuestas.
-- **API Key de entrega**: una clave que el otro sistema comprobará en cada entrega.
+- **Clave de API de entrega**: una clave que el otro sistema comprobará en cada entrega.
 
 Se puede **Omitir** y completarlo después con **Editar**. Mientras no esté configurado, la tarjeta muestra **Sin conectar**: los mensajes llegan, pero las respuestas no salen.
 
@@ -56,7 +56,7 @@ Opcional: el **Responsable**, el **Agente de IA** y el equipo o las personas que
 Si se asigna un agente, responde automáticamente cada mensaje del usuario. El equipo sigue viendo la conversación y puede intervenir en cualquier momento.
 
 :::info El identificador del canal
-El otro sistema necesita, además de la API key, el identificador de este canal para enviar los mensajes. Por ahora no aparece en pantalla: hay que pedírselo a soporte de ConsulPoint.
+El otro sistema necesita, además de la clave de API, el identificador de este canal para enviar los mensajes. Por ahora no aparece en pantalla: hay que pedírselo a soporte de ConsulPoint.
 :::
 
 ## Después de crearlo
@@ -67,6 +67,6 @@ El detalle de la integración muestra **Conversación nueva tras inactividad**, 
 |---|---|
 | **Editar** | Cambia el nombre, la descripción, el tiempo sin actividad y la entrega de respuestas |
 | **Gestionar equipo** | Cambia el responsable, el agente y el equipo |
-| **Regenerar API key** | Crea una API key nueva y muestra la nueva una vez. La anterior deja de funcionar **en ese mismo momento**: hay que actualizar el otro sistema |
+| **Regenerar clave de API** | Crea una clave de API nueva y muestra la nueva una vez. La anterior deja de funcionar **en ese mismo momento**: hay que actualizar el otro sistema |
 | **Regenerar secreto de firma** | Crea un secreto nuevo. El anterior deja de valer en ese momento, sin periodo de solape: conviene coordinarlo antes con el otro sistema |
 | **Eliminar** | Elimina el canal |

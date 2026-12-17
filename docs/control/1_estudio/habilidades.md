@@ -47,7 +47,7 @@ Para crear una, ver [Crear una habilidad](/control/estudio/crear-una-habilidad).
 
 En el detalle del agente, la pestaña **Capacidades** muestra, debajo de las funciones integradas, las habilidades que tiene asignadas, con su uso en ese agente.
 
-1. Pulsar **Gestionar habilidades** (o **Agregar habilidades**, si todavía no tiene ninguna).
+1. Pulsar **Gestionar habilidades** (o **Añadir habilidades**, si todavía no tiene ninguna).
 2. Buscar las habilidades y añadirlas. Solo se pueden añadir habilidades activas.
 3. Guardar.
 

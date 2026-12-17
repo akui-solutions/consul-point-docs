@@ -25,7 +25,7 @@ Cualquier aplicación, sea cual sea su tipo, puede abrirse en su página propia 
 | Lugar | Qué aplicaciones muestra | Qué hay que configurar |
 |---|---|---|
 | **Página de la aplicación** | Todas | Nada. Se abre con **Abrir** desde el catálogo o con **Abrir aplicación** desde **Configuración → Aplicaciones** |
-| **Barra lateral** | Las que se fijen | **Configuración → Barra lateral → Fijar elemento**. Visible **Solo para mí** o **Para todos** (esta opción, solo administradores). Máximo 10 elementos |
+| **Barra lateral** | Las que se fijen | **Configuración → Barra lateral → Fijar elemento**. Visible **Solo para mí** o **Toda la organización** (esta opción, solo administradores). Máximo 10 elementos |
 | **Inicio**, widget **Mis aplicaciones** | Extensiones | Nada |
 | **Carpeta del Centro de Conocimiento**, panel lateral | Extensiones asignadas a la carpeta | En la carpeta, **Gestionar aplicaciones**. Hasta 7 por carpeta |
 | **Vista previa de un archivo**, pestaña **Vista de la app** | El visualizador de la carpeta | En la carpeta, activar **Extracción inteligente** y elegir **Aplicación (opcional)**. Una por carpeta |

@@ -38,7 +38,7 @@ La suscripción tiene que incluir **Modelos de IA propios**; si no, la pantalla 
    | **ID del modelo** | El identificador exacto que usa el proveedor, por ejemplo `gpt-4o`. No puede repetirse en la organización |
    | **Nombre visible (opcional)** | El nombre que se verá al elegir el modelo |
    | **Tipo** | **Texto**, **Multimodal** o **Código** |
-   | **API Key** | La clave de la cuenta de la organización en ese proveedor. Se guarda cifrada y no se vuelve a mostrar |
+   | **Clave de API** | La clave de la cuenta de la organización en ese proveedor. Se guarda cifrada y no se vuelve a mostrar |
    | **Dirección del servidor** | Solo para un servidor propio: una dirección HTTPS pública. No se admiten direcciones IP ni de redes internas |
    | **Temperatura** | De 0 a 1. Por defecto, 0,1 |
 
@@ -54,7 +54,7 @@ Los modelos propios tienen estas acciones:
 |---|---|
 | **Probar conexión** | Comprueba que el proveedor acepta la clave y reconoce el ID del modelo. Puede tardar hasta 15 segundos. Si falla, indica la causa: clave rechazada, ID desconocido, límite de peticiones, tiempo agotado o servidor inalcanzable |
 | **Editar** | Cambia el nombre, el tipo o la temperatura. El proveedor no se puede cambiar: para usar otro, se registra un modelo nuevo |
-| **Cambiar API Key** | Sustituye la clave guardada |
+| **Cambiar clave de API** | Sustituye la clave guardada |
 | **Eliminar** | Elimina el modelo. No es posible mientras algún agente lo use: hay que asignarles otro modelo antes |
 
 Los modelos de ConsulPoint no tienen acciones.

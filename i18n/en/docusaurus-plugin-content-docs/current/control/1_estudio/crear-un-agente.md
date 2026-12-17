@@ -135,7 +135,7 @@ Agents only.
 
 ### Knowledge documents {#documentos-de-conocimiento}
 
-Optional. The agent's own documents: PDF, DOCX, ODT or TXT, up to 30 MB per file. You can also add them later, from the agent's **Documents** tab.
+Optional. The agent's own documents: PDF, Word (`.docx`), Excel (`.xlsx`), PowerPoint (`.pptx`) or Markdown, up to 30 MB per file. You can also add them later, from the agent's **Documents** tab.
 
 For documents that several agents share, or that another team maintains, it's better to use [Knowledge Hub](/centro-de-conocimiento/conocimiento-de-los-agentes) folders.
 

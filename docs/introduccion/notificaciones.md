@@ -43,7 +43,7 @@ Cada persona recibe solo los avisos que le corresponden por lo que hace o admini
 | Notificación | Cuándo llega |
 |---|---|
 | **Procesando documentos** / **Documento listo** | Se están preparando los documentos de una carpeta para los agentes, o uno ya está disponible. Ver [Conocimiento de los agentes](/centro-de-conocimiento/conocimiento-de-los-agentes) |
-| **PDF convertido** / **No se pudo convertir el PDF** | Terminó la conversión de un PDF |
+| **PDF convertido** / **No se ha podido convertir el PDF** | Terminó la conversión de un PDF |
 | **Correos procesados** | La [Bandeja Inteligente](/modulos/bandeja-inteligente) revisó correos y guardó sus archivos |
 | **Nuevo mensaje** | Alguien escribió en una conversación compartida |
 | **Supervisión solicitada** / **Conversación sin atender** | Una conversación de un canal pide atención humana, o lleva tiempo sin respuesta. Ver [Canales y atención humana](/conversaciones/canales-y-atencion-humana) |

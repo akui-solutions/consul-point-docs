@@ -52,7 +52,7 @@ Los términos que aparecen en la plataforma y en esta documentación, en orden a
 
 - **Fragmento**: trozo de un documento en que la plataforma lo divide para que los agentes busquen en él. En cada pregunta, el agente recibe los fragmentos más relacionados, no el documento entero. Ver [Búsqueda de los agentes](/centro-de-conocimiento/busqueda-de-los-agentes).
 - **Fuentes certificadas**: función integrada que permite al agente usar fuentes de información verificadas. Se activa en cada conversación. Ver [Funciones integradas](/control/estudio/crear-un-agente#funciones-integradas).
-- **Fuentes del mensaje**: la información que se consultó para generar una respuesta: documentos del Centro de Conocimiento o páginas web. Se ve con **Ver fuentes**. Ver [Fuentes del mensaje](/conversaciones/conversar-con-un-agente#fuentes-del-mensaje).
+- **Fuentes consultadas**: la información que se consultó para generar una respuesta: documentos del Centro de Conocimiento o páginas web. Se ve con **Ver fuentes**. Ver [Fuentes del mensaje](/conversaciones/conversar-con-un-agente#fuentes-del-mensaje).
 
 - **Función integrada**: función de la plataforma que se activa en cada agente, como **Buscar en la web**, **Adjuntar archivos** o **Texto a voz**. Ver [Funciones integradas](/control/estudio/crear-un-agente#funciones-integradas).
 
