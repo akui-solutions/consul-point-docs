@@ -92,7 +92,7 @@ La aplicación actúa **en nombre de la persona que la usa**: además del permis
 
 Sin permiso, la API responde `403`. Conviene tratarlo como «no disponible» y seguir funcionando con el resto, no como un error de pantalla completa.
 
-Los permisos se conceden al [publicar](/aplicaciones-integradas/publicar) o al [administrar](/aplicaciones-integradas/instalar-y-administrar) la aplicación.
+Los permisos se conceden al [publicar](/aplicaciones-integradas/publicar) o al [administrar](/aplicaciones-integradas/administrar#permisos) la aplicación.
 
 ## Registrar actividad
 

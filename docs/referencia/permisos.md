@@ -27,7 +27,7 @@ En la pantalla de permisos de un rol, cada módulo tiene cuatro permisos: **Ver*
 | **Contactos** | [Contactos](/modulos/contactos) y [Tipos de contacto](/organizacion/tipos-de-contacto) |
 | **Etiquetas** | [Etiquetas](/organizacion/etiquetas) |
 | **Espacios de trabajo** | [Espacios de trabajo](/modulos/espacios-de-trabajo) |
-| **Aplicaciones** | [Aplicaciones integradas](/aplicaciones-integradas/instalar-y-administrar) |
+| **Aplicaciones** | [Administrar una aplicación](/aplicaciones-integradas/administrar) |
 | **Elementos fijados** | Las aplicaciones fijadas en el menú lateral. Ver [Barra lateral](/organizacion/barra-lateral) |
 | **Atajos** | Los accesos rápidos de [Inicio](/modulos/inicio) |
 | **Integraciones** | Los canales de [Integraciones y canales](/modulos/integraciones) |

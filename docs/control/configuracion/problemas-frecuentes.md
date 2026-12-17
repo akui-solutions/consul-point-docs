@@ -91,7 +91,7 @@ Qué hacer ante los avisos y situaciones más habituales al administrar una orga
 | No aparece la pestaña **Agentes** del catálogo | Hace falta permiso de ver sobre **Estudio** |
 | Al instalar un agente se pide que un administrador elija el modelo | Solo los administradores eligen el modelo de IA de un agente del catálogo |
 | Los botones de instalar o desinstalar no aparecen | Instalar y actualizar piden permiso de crear sobre el módulo; desinstalar, de eliminar |
-| Un cambio en los permisos de una aplicación no se nota | Tarda unos minutos en aplicarse. Ver [Instalar y administrar](/aplicaciones-integradas/instalar-y-administrar) |
+| Un usuario no ve los registros de una aplicación que otros sí ven | El modelo de datos limita quién ve cada registro y el usuario no tiene acceso asignado. Ver [Modelos y acceso a los datos](/aplicaciones-integradas/modelos-y-acceso-a-los-datos) |
 
 ## Claves de API y webhooks
 

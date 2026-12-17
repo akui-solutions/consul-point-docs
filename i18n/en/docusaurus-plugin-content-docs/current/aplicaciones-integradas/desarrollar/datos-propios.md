@@ -20,9 +20,9 @@ An app has no database of its own. To keep records (reviewed orders, incidents, 
 | **JSON Schema** | Shape of each record (optional) |
 | **Strict validation** | If on, records that do not match the schema are rejected |
 
-Models are defined in the app's **Models** tab, with **Add Model**. They must exist **before** the app tries to use them.
+Models are defined in the app's **Data models** tab, with **Add model**. They must exist **before** the app tries to use them.
 
-In an **Installed** app, the models are defined by whoever published it and cannot be modified.
+In a **From the catalog** app, the models are defined by whoever published it and cannot be modified.
 
 ## Who owns the data {#a-quién-pertenecen-los-datos}
 

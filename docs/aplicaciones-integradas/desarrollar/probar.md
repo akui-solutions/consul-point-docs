@@ -54,7 +54,7 @@ La sesión caduca a los 30 minutos y en local no se renueva, porque no hay plata
 Es la prueba que cuenta. El circuito más corto es el de una aplicación **Propia**:
 
 1. Publicar la versión desde la pestaña **Versiones**.
-2. Abrir la pestaña **Vista previa**.
+2. Activarla y pulsar **Abrir aplicación** en su detalle.
 3. Probarla también en los lugares que correspondan a su tipo. Consultar [Dónde aparecen](/aplicaciones-integradas/donde-aparecen).
 
 Cada cambio requiere publicar una versión nueva.

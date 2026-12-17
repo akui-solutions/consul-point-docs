@@ -38,7 +38,7 @@ The sections are grouped the same way as in the platform. In the **Who can see i
 | **AI Providers** | The available AI models and the organization's own models, if the subscription includes them. See [AI Providers](/organizacion/proveedores-de-ia) | Administrators |
 | **Connectors** | The channels (WhatsApp, Telegram, email, external apps) and the external tools for agents. See [Integrations and channels](/modulos/integraciones) and [Connectors](/organizacion/conectores) | Administrators |
 | **Email rules** | Which emails the Smart Inbox processes. See [Email rules](/bandeja-inteligente/reglas-de-correo) | Permission on **Smart Inbox** |
-| **Apps** | The installed integrated apps and the organization's own. See [Install and manage](/aplicaciones-integradas/instalar-y-administrar) | Permission on **Apps** |
+| **Apps** | The installed integrated apps and the organization's own. See [Manage an app](/aplicaciones-integradas/administrar) | Permission on **Apps** |
 
 ### Data {#datos}
 

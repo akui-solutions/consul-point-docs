@@ -86,7 +86,7 @@ The `src/services/` and `src/config/` folders contain the communication with the
 
 1. Run `yarn package`. It generates a ZIP file with `index.html` at the root.
 2. Create the app with the **Extension** type and upload the ZIP as its first version.
-3. In the **Models** tab, create the `appointment` model with the schema from the `MODELS.md` file.
+3. In the **Data models** tab, create the `appointment` model with the schema from the `MODELS.md` file.
 4. In the **Permissions** tab, grant read access on **Contacts**. This is optional: without that permission, the person's name is typed by hand.
 
 Each step is explained in detail in [Publish](/aplicaciones-integradas/publicar).

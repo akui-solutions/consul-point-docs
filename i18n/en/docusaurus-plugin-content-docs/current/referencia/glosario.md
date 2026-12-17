@@ -25,6 +25,7 @@ The terms that appear on the platform and in this documentation, in alphabetical
 - **Capabilities**: agent tab that brings together its **built-in functions** and its **skills**. See [Agents](/control/estudio/agentes#capacidades).
 - **Catalog agent**: ready-made agent the organization installs from the Integrations catalog. It's used and can be turned on or off, but not edited. See [Catalog agents](/control/estudio/agentes-del-catalogo).
 - **Certified sources**: built-in function that lets the agent use verified information sources. It is turned on in each conversation. See [Built-in functions](/control/estudio/crear-un-agente#funciones-integradas).
+- **Connection**: external service an integrated app communicates with. If it asks for a username and password or an API key, the organization enters the access details in the app's **Connections** tab. See [Connections](/aplicaciones-integradas/administrar#conexiones).
 - **Connector**: connection to an external tool that agents can use during a conversation. It is installed from the [Integrations catalog](/organizacion/catalogo-de-aplicaciones). It is not the same as an **integration**. See [Connectors](/organizacion/conectores).
 - **Contact**: person or entity the organization deals with, for example someone who writes through WhatsApp or Telegram. Contacts are classified with **contact types** and **tags**. See [Contacts](/modulos/contactos).
 - **Context window**: amount of conversation the model can take into account, measured in tokens. It depends on the model and cannot be configured. At 80% an indicator appears and at 90%, a warning. See [Context window](/conversaciones/conversar-con-un-agente#ventana-de-contexto).
@@ -35,6 +36,8 @@ The terms that appear on the platform and in this documentation, in alphabetical
 ## D {#d}
 
 - **Distributor**: organization that manages other ConsulPoint organizations and can publish agents to the catalog for them. See [Publish agents to the catalog](/control/estudio/publicar-agentes).
+- **Data access**: assignment of which records of a data model each user or role sees, when the model limits its records. See [Models and data access](/aplicaciones-integradas/modelos-y-acceso-a-los-datos).
+- **Data model**: collection where an integrated app saves its records, with its fields and who can see them. See [Models and data access](/aplicaciones-integradas/modelos-y-acceso-a-los-datos).
 - **Data schema**: structure that defines which data is extracted from a document and in what shape. See [Schema library](/control/estudio/esquemas-de-datos).
 
 ## E {#e}
@@ -47,7 +50,7 @@ The terms that appear on the platform and in this documentation, in alphabetical
 
 ## I {#i}
 
-- **Integrated app**: app with its own screen that is shown inside ConsulPoint and works with the organization's data. By origin, it is **Installed** (from the catalog) or **Custom**; by type, **Extension**, **Viewer** or **Filter**. See [Integrated apps](/aplicaciones-integradas).
+- **Integrated app**: app with its own screen that is shown inside ConsulPoint and works with the organization's data. By origin, it is **From the catalog** or **Custom**; by type, **Extension**, **Viewer** or **Filter**. See [Integrated apps](/aplicaciones-integradas).
 - **Integration**: connection of a channel to the platform: WhatsApp, Telegram, an email account or an external app. See [Integrations and channels](/modulos/integraciones).
 - **Integrations catalog**: place from which the organization installs ready-made apps, connectors, skills and agents. See [Integrations catalog](/organizacion/catalogo-de-aplicaciones).
 

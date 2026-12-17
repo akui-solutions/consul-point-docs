@@ -18,7 +18,7 @@ Common issues, ordered by when they appear. Each row gives the symptom, the most
 | When reading a file, the browser responds "Failed to fetch" | File storage does not accept requests from the apps' domain | Contact ConsulPoint support |
 | An app-not-available message appears | It is a draft, deactivated or has no published version | Activate it and check the **Versions** tab |
 | "This application is no longer available" | The publisher removed it from the catalog | Uninstall it from **Installed** |
-| It works in **Preview** but does not appear in Home or in Conversations | Its type does not match that place | See [Where they appear](/aplicaciones-integradas/donde-aparecen) |
+| It opens with **Open app** but does not appear in Home or in Conversations | Its type does not match that place | See [Where they appear](/aplicaciones-integradas/donde-aparecen) |
 | The **App view** tab does not appear on a file | The file has no extraction yet, or the folder has no app assigned | Check the folder's **Smart Extract** |
 | Opened directly in the browser, it loads no data | Outside ConsulPoint it gets no session | Always open it from the platform |
 
@@ -28,7 +28,8 @@ Common issues, ordered by when they appear. Each row gives the symptom, the most
 |---|---|---|
 | After half an hour, actions stop working | The app does not renew its session | Implement the renewal. See [Calling the API](/aplicaciones-integradas/desarrollar/api-y-sesion) |
 | A feature responds "no permission" | The app has not been granted that resource, or the person has no access through their role | Check the **Permissions** tab and the user's role |
-| A newly granted permission has no effect | Permissions take a while to apply | Wait up to 5 minutes |
+| A user does not see records that another user sees | The data model limits who sees each record and the user has no access assigned | Assign it in the **Data access** tab. See [Models and data access](/aplicaciones-integradas/modelos-y-acceso-a-los-datos) |
+| The app can't use an external service | The connection is **Not set up**, or the service rejected the access details (**Check the credentials**) | Set it up in the **Connections** tab. See [Connections](/aplicaciones-integradas/administrar#conexiones) |
 | A link opens nothing | The app tries to open a tab on its own | Use `OPEN_URL`. See [Communicating with the platform](/aplicaciones-integradas/desarrollar/comunicacion) |
 | A file cannot be read inside the app, although it can be downloaded | The link expired or was opened with headers | Request a new link and open it without headers |
 | The platform does not reflect a change made in the app | The change was not announced | Send `INVALIDATE_TAGS` |
@@ -39,7 +40,7 @@ Common issues, ordered by when they appear. Each row gives the symptom, the most
 
 | Symptom | Cause | Solution |
 |---|---|---|
-| Error saving to a model | The model does not exist yet | Create it in the **Models** tab before using it |
+| Error saving to a model | The model does not exist yet | Create it in the **Data models** tab before using it |
 | `409` when updating | Someone else modified the record | Read it again and repeat the change |
 | `422` when saving | The record does not match the schema | Check the fields the response points out |
 | `400` when updating | The record version (`_rev`) is missing | Send the one you got when reading it |
@@ -51,8 +52,17 @@ Common issues, ordered by when they appear. Each row gives the symptom, the most
 | The version ends up **Failed** | The package contains an unsupported file or exceeds a limit | Check the [package rules](/aplicaciones-integradas/publicar) |
 | The new version is **Published** but you still see the previous one | The browser keeps files for a few minutes | Reload the app after 5 minutes |
 | A version with a lower number replaces the current one | The latest one published by date is always used | Publish the correct version again |
-| **Publish version** does not appear | The app is **Installed**, or permission on **Apps** is missing | The versions of an installed app are published by whoever created it |
+| **Publish version** does not appear | The app is **From the catalog**, or permission on **Apps** is missing | The versions of an installed app are published by whoever created it |
 | Organizations do not get the new catalog version | Each organization decides when to update | Click **Update** in **Installed** |
+
+## When installing or updating from the catalog {#al-instalar-o-actualizar-desde-el-catálogo}
+
+| Symptom | Cause | Solution |
+|---|---|---|
+| **This application can't be installed** or **This application can't be updated**, with a list of **Affected models** | A data model of the app has an error | Give the models to support |
+| **This exceeds your subscription limit** | The resources the app creates don't fit in the subscription | Untick optional resources or use existing ones. See [Install, update and uninstall](/aplicaciones-integradas/instalar-y-administrar#recursos) |
+| The installation shows as **Incomplete installation** | A resource the app created was deleted | **Complete resources** in **Installed** |
+| The **Activity** tab says it's only available to those who can edit applications | The app limits who sees its records | Ask whoever manages the apps |
 
 ## When to ask for help {#cuándo-pedir-ayuda}
 

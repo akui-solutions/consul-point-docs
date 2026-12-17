@@ -1,109 +1,113 @@
 ---
 id: instalar-y-administrar
-title: Instalar y administrar
-sidebar_label: Instalar y administrar
+title: Instalar, actualizar y desinstalar
+sidebar_label: Instalar y actualizar
 sidebar_position: 6
-description: Cómo instalar, actualizar y desinstalar aplicaciones integradas en ConsulPoint, revisar sus permisos y consultar su actividad.
+description: Cómo instalar, actualizar y desinstalar aplicaciones integradas del Catálogo de integraciones en ConsulPoint, con sus recursos, conexiones y acceso a los datos.
 ---
 
-# Instalar y administrar
+# Instalar, actualizar y desinstalar
 
-<PageMeta route="/store/apps · /settings/applications">el que corresponda sobre **Aplicaciones**</PageMeta>
+<PageMeta route="/store/apps · /store/installed">crear (instalar, actualizar) o eliminar (desinstalar) sobre **Aplicaciones**</PageMeta>
 
-Las aplicaciones del [Catálogo de integraciones](/organizacion/catalogo-de-aplicaciones) se instalan en la organización con un clic. Una vez instaladas, se administran desde **Configuración → Aplicaciones**, junto con las aplicaciones propias.
+Las aplicaciones del [Catálogo de integraciones](/organizacion/catalogo-de-aplicaciones) se instalan en la organización desde su tarjeta o su detalle. Antes de aplicar nada, un diálogo resume lo que va a pasar: los recursos que se crean, los servicios externos con los que se conecta la aplicación y quién verá sus datos. Después se administran desde **Configuración → Aplicaciones**. Ver [Administrar una aplicación](/aplicaciones-integradas/administrar).
 
 Esta página no requiere conocimientos de programación.
 
-<Screenshot src="/img/aplicaciones-integradas/configuracion-aplicaciones.png" alt="Pantalla de Aplicaciones en la Configuración de ConsulPoint" caption="Pantalla de Aplicaciones, con una aplicación propia de ejemplo" />
-
 ## Instalar
 
-1. Abrir el **Catálogo de integraciones** y la pestaña **Aplicaciones**.
-2. Elegir la aplicación y pulsar **Instalar**.
-3. Si la aplicación incluye recursos (carpetas, microagentes o esquemas de datos), indicar para cada uno si se crea nuevo, se usa uno existente o se omite.
+1. Abrir **Catálogo de integraciones → Aplicaciones**.
+2. Pulsar **Instalar** en la tarjeta o en el detalle de la aplicación.
+3. Revisar el diálogo **Instalar aplicación** y confirmar.
 
-La aplicación queda disponible en los lugares que correspondan a su tipo. Consultar [Dónde aparecen](/aplicaciones-integradas/donde-aparecen).
+Si la aplicación no trae recursos, el diálogo es una confirmación corta. Si los trae, muestra cada parte que corresponda:
 
-:::info Recursos incluidos
-Los recursos que se crean al instalar cuentan para los límites de la suscripción de la organización.
+<Screenshot src="/img/aplicaciones-integradas/instalar-aplicacion.png" alt="Diálogo Instalar aplicación del Catálogo de integraciones" caption="Instalar una aplicación de ejemplo con sus recursos" maxWidth={640} />
+
+| Parte | Qué indica |
+|---|---|
+| **Recursos incluidos** | Las carpetas, microagentes, esquemas de datos, agentes o habilidades que la aplicación necesita. Ver [Recursos](#recursos) |
+| **Conexiones** | Los servicios externos con los que se comunica la aplicación. Los marcados **Requiere configuración** necesitan datos de acceso. Ver [Conexiones](#conexiones) |
+| **Esta aplicación limita quién ve sus datos** | Algunos modelos de datos solo muestran a cada usuario los registros que tiene asignados. Ver [Acceso a los datos](#acceso-a-los-datos) |
+| **Acceso rápido** | **Fijar en la barra lateral**, marcado por defecto. Los administradores eligen **Solo para mí** o **Toda la organización**. Solo se ofrece para aplicaciones de tipo **Extensión** |
+
+### Recursos
+
+Los recursos obligatorios llevan un candado; los opcionales, una casilla para incluirlos o no (con tres o más, **Seleccionar opcionales** o **Desmarcar opcionales** los cambia todos a la vez). Bajo cada recurso se indica qué pasará: **Se creará al instalar**, **Se usará uno que ya existe**, **Se recuperará el que había** o **No se instalará**.
+
+**Configurar** abre las opciones de un recurso:
+
+- **Crear nuevo** o **Usar existente**, cuando en la organización ya hay uno que sirve.
+- **Nombre**. Si ya existe uno igual, se propone otro que se puede cambiar.
+- En las carpetas, la **Ubicación** (**Cambiar**) y **Quién la ve**.
+- En los microagentes y agentes, el **Modelo de IA**. Solo lo puede elegir un administrador.
+
+El primer recurso que necesita atención se abre solo. Nada se crea hasta confirmar la instalación.
+
+:::info Límites de la suscripción
+Los recursos que se crean cuentan para los límites de la suscripción. Si se supera alguno, el diálogo muestra **Se supera el límite de tu suscripción** con el detalle, y no deja instalar hasta desmarcar opcionales o usar recursos existentes. Agentes y microagentes comparten el mismo límite; el de carpetas se cuenta por usuario. Ver [Créditos y límites](/organizacion/creditos-y-limites#límites-de-la-suscripción).
 :::
 
-## Estados en el catálogo
+### Conexiones
 
-| Indicador | Significado |
-|---|---|
-| **Instalada** | Ya está en la organización |
-| **Actualización disponible** | Hay una versión más reciente |
-| **Asignada a tu organización** | La instaló el equipo de ConsulPoint a petición de la organización |
-| **No disponible** | Quien la publica la retiró del catálogo |
+Una aplicación puede comunicarse con servicios externos, por ejemplo el sistema de pedidos de la organización. Los servicios públicos no necesitan nada; los que piden usuario y contraseña o una clave de API quedan pendientes hasta que alguien con permiso para editar aplicaciones introduce los datos de acceso.
+
+Al terminar, el aviso de instalación ofrece **Configurar conexión**, que lleva a la pestaña **Conexiones** de la aplicación. Hasta entonces, la aplicación no puede usar ese servicio. Ver [Conexiones](/aplicaciones-integradas/administrar#conexiones).
+
+### Acceso a los datos
+
+Si algún modelo de datos de la aplicación limita quién ve sus registros, hasta que se asignen accesos solo los verá quien puede editar aplicaciones. El aviso de instalación ofrece **Asignar accesos**, que lleva a la pestaña **Acceso a los datos**. Ver [Modelos y acceso a los datos](/aplicaciones-integradas/modelos-y-acceso-a-los-datos).
+
+### Cuando no se puede instalar
+
+Si un modelo de datos de la aplicación tiene un error, el diálogo muestra **No se puede instalar** con la lista de **Modelos afectados**. No hay nada que corregir en la organización: hay que indicárselo a soporte.
 
 ## Actualizar
 
-En la pestaña **Instaladas**, pulsar **Actualizar**. La actualización trae la versión nueva junto con sus permisos y modelos de datos.
+Cuando hay una versión nueva, la tarjeta y **Instaladas** muestran **Nueva versión**, y la pestaña **General** de la aplicación, **Actualización disponible**. Al pulsar **Actualizar**:
 
-| Qué ocurre con | Al actualizar |
+- Si la versión nueva solo cambia el código de la aplicación, se actualiza al momento.
+- Si cambia algo más, el diálogo **Actualizar aplicación** indica **De la versión … a la …** y lo que cambia.
+
+| Cambio | Qué se decide |
 |---|---|
-| Los datos guardados | Se conservan |
-| Los permisos | Se sustituyen por los de la versión nueva |
-| Los modelos de datos | Se añaden los nuevos; los existentes no pierden campos |
-| El nombre y el icono | Se actualizan con los de la versión nueva |
+| Recursos **Nuevo** | Se incluyen o no. Los opcionales empiezan desmarcados |
+| Recursos **Con cambios** | **Conservar actual** o **Aplicar cambios**. Si la organización modificó el recurso, se propone conservarlo |
+| Recursos que la versión ya no incluye | Nada: se conservan en la organización |
+| **Nuevas conexiones** | Después de actualizar hay que configurar sus datos de acceso |
+| **Conexiones que se eliminarán** | Se borran con sus datos de acceso guardados |
+| **Cambios en el acceso a los datos** | Para cada modelo, el campo o el acceso actual y el nuevo, y cuántas asignaciones de acceso se borrarán. Hay que marcar **Entiendo las consecuencias de los cambios en el acceso a los datos** |
 
-:::tip Antes de actualizar
-Conviene revisar los permisos de la versión nueva: pueden ser distintos de los que se aceptaron al instalar.
+Los registros que la aplicación ya guardó se conservan. Si un modelo de la versión nueva tiene un error, el diálogo muestra **No se puede actualizar** y la aplicación sigue en la versión instalada.
+
+:::tip Después de actualizar
+Si cambió el acceso a los datos, el aviso final ofrece **Revisar accesos**. Conviene revisar las asignaciones: las de los modelos que cambiaron de campo se borran.
 :::
+
+## Completar recursos
+
+Si se borra un recurso que creó la aplicación, por ejemplo una carpeta, la instalación queda **Incompleta**. **Completar recursos**, en el detalle o en el menú **⋯** de **Instaladas**, abre un diálogo para crearlo de nuevo o usar uno que ya exista.
 
 ## Desinstalar
 
-En **Instaladas**, abrir el menú **⋯** de la aplicación y pulsar **Desinstalar**. La confirmación permite borrar también los recursos que creó la aplicación; lo que no se marca se queda en la organización.
+En **Instaladas** o en el detalle, abrir el menú **⋯** y pulsar **Desinstalar**. El diálogo separa lo que se pierde siempre de lo que se puede elegir:
 
-| Qué ocurre con | Al desinstalar |
+| Qué | Al desinstalar |
 |---|---|
-| Los datos guardados por la aplicación | **Se eliminan y no se recuperan** al reinstalar |
-| Los recursos incluidos | Se conservan o se eliminan, a elección |
-| La actividad registrada | Se conserva, salvo que se borre en el mismo paso |
+| Registros de los modelos de datos | **Se eliminan siempre** y no se recuperan al reinstalar. Hay que marcar **Entiendo que perderé estos registros** |
+| Configuración, permisos, conexiones y asignaciones de acceso | Se eliminan |
+| Historial de actividad | Se conserva, salvo que se marque **Eliminar también el historial de actividad**. Si se conserva, vuelve a verse al reinstalar |
+| **Recursos asociados** | Empiezan sin marcar. Solo se borran los que se marquen; si una carpeta tiene documentos, hay que confirmarlo |
+| **Recursos que se conservarán** | Los que ya existían antes de instalar, los que usan otros elementos y los agentes con conversaciones |
+
+El pie del diálogo indica cuántas confirmaciones faltan.
 
 :::danger Datos de la aplicación
-Desinstalar elimina de forma definitiva los registros que la aplicación haya guardado. Conviene exportarlos antes si se van a necesitar.
+Desinstalar elimina de forma definitiva los registros que la aplicación guardó. Conviene exportarlos antes si se van a necesitar.
 :::
-
-## Revisar una aplicación
-
-En **Configuración → Aplicaciones**, cada aplicación muestra su origen (**Instalada** o **Propia**) y estas pestañas:
-
-| Pestaña | Contenido |
-|---|---|
-| **General** | Descripción, tipo, estado y, si es instalada, la versión instalada y la del catálogo |
-| **Permisos** | Recursos a los que accede y con qué operaciones |
-| **Modelos** | Colecciones donde guarda sus registros |
-| **Versiones** | Versiones publicadas y cuál está en uso |
-| **Vista previa** | La aplicación en funcionamiento |
-| **Actividad** | Quién hizo qué y cuándo dentro de la aplicación |
-
-En una aplicación **Instalada**, los permisos, los modelos y las versiones son de solo consulta: los define quien la publicó. En una aplicación **Propia** se pueden modificar. Consultar [Publicar](/aplicaciones-integradas/publicar).
-
-## Permisos de una aplicación
-
-Los permisos indican a qué puede acceder la aplicación, no quién puede usarla.
-
-<Screenshot src="/img/aplicaciones-integradas/aplicacion-permisos.png" alt="Pestaña Permisos de una aplicación en ConsulPoint" caption="Pestaña Permisos de una aplicación propia de ejemplo" />
-
-- La aplicación nunca hace más de lo que permite el rol de la persona que la usa, salvo en **Contactos**, donde basta el permiso de la aplicación.
-- **Contactos** y **Usuarios** son siempre de solo lectura.
-- Un cambio de permisos puede tardar hasta 5 minutos en aplicarse.
-
-## Aplicaciones retiradas
-
-| Situación | Efecto |
-|---|---|
-| Se retiró del catálogo | Sigue instalada y funcionando; no recibirá actualizaciones |
-| Se retiró y se desactivó | Ya no se puede abrir. Se puede desinstalar desde **Instaladas** |
 
 ## Buenas prácticas
 
 :::tip Revisar antes de instalar
-Conviene revisar los permisos que solicita una aplicación y comprobar que corresponden a lo que promete hacer.
-:::
-
-:::warning Borrar actividad
-**Borrar actividad** elimina el historial de la aplicación de forma definitiva y queda registrado quién lo hizo.
+Conviene revisar en el detalle **Qué incluye** y, después de instalar, los permisos de la aplicación: deben corresponder a lo que promete hacer.
 :::

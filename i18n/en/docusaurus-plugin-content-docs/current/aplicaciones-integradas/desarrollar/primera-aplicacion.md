@@ -86,7 +86,7 @@ The ZIP must contain the **contents** of the build folder, with `index.html` at 
 1. Open **Settings → Apps** and click **Create application**.
 2. Enter the name, a description and the **Extension** type.
 3. In the **Versions** tab, click **Publish version** and upload the ZIP.
-4. When the version shows as **Published**, open the **Preview** tab.
+4. When the version shows as **Published**, activate the app and click **Open app**.
 
 The app greets you in the language set in ConsulPoint.
 

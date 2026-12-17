@@ -91,7 +91,7 @@ What to do about the most common warnings and situations when administering an o
 | The catalog's **Agents** tab doesn't appear | You need view permission on **Studio** |
 | Installing an agent asks for an administrator to choose the model | Only administrators choose the AI model of a catalog agent |
 | The install or uninstall buttons do not appear | Installing and updating require the create permission on the module; uninstalling, the delete permission |
-| A change in an app's permissions does not take effect | It takes a few minutes to apply. See [Install and manage](/aplicaciones-integradas/instalar-y-administrar) |
+| A user does not see an app's records that others do see | The data model limits who sees each record and the user has no access assigned. See [Models and data access](/aplicaciones-integradas/modelos-y-acceso-a-los-datos) |
 
 ## API keys and webhooks {#claves-de-api-y-webhooks}
 
