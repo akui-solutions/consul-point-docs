@@ -18,19 +18,18 @@ The same app can be opened from several places in ConsulPoint. The app's **type*
 | **Viewer** | Showing the data extracted from a file | Knowledge Hub file preview |
 | **Filter** | Processing or filtering content | Its own page and the sidebar |
 
-Any app, whatever its type, can be opened on its own page and pinned to the sidebar.
+Extensions and filters can also be opened on their own page and pinned to the sidebar. A viewer is only used from the file preview.
 
 ## Places {#lugares}
 
 | Place | Which apps it shows | What to set up |
 |---|---|---|
-| **App page** | All | Nothing. It opens with **Open** from the catalog or with **Open app** from **Settings → Apps** |
-| **Sidebar** | The pinned ones | **Settings → Sidebar → Pin item**. Visible **Only for me** or **Whole organization** (this option, administrators only). Up to 10 items |
+| **App page** | All except viewers | Nothing. It opens with **Open** from the catalog or with **Open app** from **Settings → Apps** |
+| **Sidebar** | The pinned ones | When you install it from the catalog, with the pin button on its detail page (only for you) or in **Settings → Sidebar**, where administrators pin it for the **Whole organization**. Up to 10 items |
 | **Home**, **My Applications** widget | Extensions | Nothing |
 | **Knowledge Hub folder**, side panel | Extensions assigned to the folder | In the folder, **Manage apps**. Up to 7 per folder |
 | **File preview**, **App view** tab | The folder's viewer | In the folder, turn on **Smart Extract** and choose **App (optional)**. One per folder |
 | **Conversations**, side panel | Active extensions | Nothing |
-| **Settings → Apps**, **Preview** tab | The app you are viewing | Nothing. Only available if it is active |
 
 :::info App view tab
 The tab only appears when the file already has a data extraction. See [Knowledge Hub](/modulos/centro-de-conocimiento).

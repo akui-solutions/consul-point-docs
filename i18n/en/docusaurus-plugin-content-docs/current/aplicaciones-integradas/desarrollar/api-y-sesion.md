@@ -92,7 +92,7 @@ The app acts **on behalf of the person using it**: besides the app's permission,
 
 Without permission, the API responds `403`. Treat it as "unavailable" and keep the rest working, not as a full-screen error.
 
-Permissions are granted when you [publish](/aplicaciones-integradas/publicar) or [manage](/aplicaciones-integradas/instalar-y-administrar) the app.
+Permissions are granted when you [publish](/aplicaciones-integradas/publicar) or [manage](/aplicaciones-integradas/administrar#permisos) the app.
 
 ## Record activity {#registrar-actividad}
 

@@ -25,7 +25,7 @@ In **Settings → Apps**, click **Create application**.
 | **Application Type** | **Extension**, **Viewer** or **Filter**. Determines [where it appears](/aplicaciones-integradas/donde-aparecen) |
 | **Categories** | To classify it in listings |
 | **Access path** | Optional. Readable identifier, lowercase with hyphens |
-| **Visibility** | **Private** or **Public** |
+| **Visibility** | **Private**, **Public** or **Internal** |
 | **Data schema** | Optional. The shape of the data the app exchanges |
 | **Visual identity** | Icon and colors, or an image |
 | **First version** | Optional. If you attach the package when creating it, it's published as `1.0.0` |
@@ -47,11 +47,11 @@ In the **Versions** tab, click **Publish version**.
 
 | Status | Meaning |
 |---|---|
-| **Pending** · **Processing** | The package is being deployed |
+| **Pending** · **Publishing** | The package is being deployed |
 | **Published** | It's available |
 | **Failed** | The package wasn't valid. The previous version stays in use |
 
-The version in use shows as **Current**: it's always the latest **published** by date, not the highest number. Earlier versions are kept.
+The version in use shows as **In use**: it's always the latest **published** by date, not the highest number. Earlier versions are kept.
 
 ## Package rules {#reglas-del-paquete}
 
@@ -76,7 +76,7 @@ Only the `src`, `href` and `data-src` attributes of `index.html` are adapted. Pa
 
 | Tab | What for |
 |---|---|
-| **Models** | Define the collections where the app saves its records. See [Own data](/aplicaciones-integradas/desarrollar/datos-propios) |
+| **Data models** | Define the collections where the app saves its records and who sees each record. See [Own data](/aplicaciones-integradas/desarrollar/datos-propios) and [Models and data access](/aplicaciones-integradas/modelos-y-acceso-a-los-datos) |
 | **Permissions** | Specify which organization resources it accesses and with which operations. See [Calling the API](/aplicaciones-integradas/desarrollar/api-y-sesion) |
 
 Both must be set up before users open the app. To grant access to **Contacts** or **Users**, the person granting it must be an administrator or have read access on that module.

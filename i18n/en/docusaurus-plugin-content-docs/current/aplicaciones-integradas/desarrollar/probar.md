@@ -54,7 +54,7 @@ Don't commit `.env.local` to the repository or share it: it contains a session.
 This is the test that counts. The shortest loop is with a **Custom** app:
 
 1. Publish the version from the **Versions** tab.
-2. Open the **Preview** tab.
+2. Activate it and click **Open app** on its detail page.
 3. Also test it in the places that match its type. See [Where they appear](/aplicaciones-integradas/donde-aparecen).
 
 Every change requires publishing a new version.

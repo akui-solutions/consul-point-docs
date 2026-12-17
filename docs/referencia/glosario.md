@@ -12,10 +12,11 @@ Los términos que aparecen en la plataforma y en esta documentación, en orden a
 
 ## A
 
+- **Acceso a los datos**: asignación de qué registros de un modelo de datos ve cada usuario o rol, cuando el modelo limita sus registros. Ver [Modelos y acceso a los datos](/aplicaciones-integradas/modelos-y-acceso-a-los-datos).
 - **Agente**: asistente de IA que conversa con las personas, en la plataforma o en un canal conectado. Ver [Agentes](/control/estudio/agentes).
 - **Agente de búsqueda**: microagente que busca en los documentos de las carpetas con los criterios y la terminología de la organización. Se asigna a carpetas, no a agentes. Ver [Agente de búsqueda](/control/estudio/microagentes#agente-de-búsqueda).
 - **Agente del catálogo**: agente ya hecho que la organización instala desde el Catálogo de integraciones. Se usa y se puede activar o desactivar, pero no se edita. Ver [Agentes del catálogo](/control/estudio/agentes-del-catalogo).
-- **Aplicación integrada**: aplicación con pantalla propia que se muestra dentro de ConsulPoint y trabaja con los datos de la organización. Según su origen, es **Instalada** (del catálogo) o **Propia**; según su tipo, **Extensión**, **Visualizador** o **Filtro**. Ver [Aplicaciones integradas](/aplicaciones-integradas).
+- **Aplicación integrada**: aplicación con pantalla propia que se muestra dentro de ConsulPoint y trabaja con los datos de la organización. Según su origen, es **Del catálogo** o **Propia**; según su tipo, **Extensión**, **Visualizador** o **Filtro**. Ver [Aplicaciones integradas](/aplicaciones-integradas).
 - **Artículos y novedades**: módulo para publicar contenido para la organización, como comunicados o guías internas. Ver [Artículos y novedades](/modulos/articulos-y-novedades).
 
 ## B
@@ -30,6 +31,7 @@ Los términos que aparecen en la plataforma y en esta documentación, en orden a
 - **Centro de Conocimiento**: repositorio de documentos de la organización, del que leen los agentes. Ver [Centro de Conocimiento](/modulos/centro-de-conocimiento).
 - **Clave de API**: credencial con la que un sistema externo consulta los agentes de la organización. Ver [Claves de API](/organizacion/claves-de-api).
 - **Conector**: conexión con una herramienta externa que los agentes pueden usar durante una conversación. Se instala desde el [Catálogo de integraciones](/organizacion/catalogo-de-aplicaciones). No es lo mismo que una **integración**. Ver [Conectores](/organizacion/conectores).
+- **Conexión**: servicio externo con el que se comunica una aplicación integrada. Si pide usuario y contraseña o una clave de API, la organización introduce los datos de acceso en la pestaña **Conexiones** de la aplicación. Ver [Conexiones](/aplicaciones-integradas/administrar#conexiones).
 - **Contacto**: persona o entidad con la que se relaciona la organización, por ejemplo quien escribe por WhatsApp o Telegram. Se clasifican con **tipos de contacto** y **etiquetas**. Ver [Contactos](/modulos/contactos).
 - **Conversación**: intercambio de mensajes con un agente, en la plataforma o en un canal. Ver [Conversaciones](/modulos/conversaciones).
 - **Créditos**: saldo con el que la organización paga el uso de IA. Se reciben en **bonos de crédito**, que caducan. Si se acaban, los agentes dejan de responder. Ver [Créditos y límites](/organizacion/creditos-y-limites).
@@ -75,6 +77,7 @@ Los términos que aparecen en la plataforma y en esta documentación, en orden a
 - **Memoria**: función integrada con la que un agente recuerda lo relevante de cada persona o contacto entre conversaciones. Ver [Memoria de los agentes](/control/estudio/memoria).
 - **Microagente**: agente que hace una tarea concreta, como leer una factura, y devuelve los datos con una estructura fija. No conversa. Ver [Microagentes](/control/estudio/microagentes).
 - **Modelo**: motor de IA con el que funciona cada agente, de Google, OpenAI o Anthropic. Ver [Modelo](/control/estudio/crear-un-agente#modelo).
+- **Modelo de datos**: colección donde una aplicación integrada guarda sus registros, con sus campos y quién puede verlos. Ver [Modelos y acceso a los datos](/aplicaciones-integradas/modelos-y-acceso-a-los-datos).
 - **Modelo propio**: modelo de IA conectado con la cuenta de la propia organización, en **Configuración → Proveedores de IA**, si la suscripción lo incluye. Sus respuestas no consumen créditos.
 
 ## O

@@ -28,7 +28,9 @@ Understand what they are, install them and control what they can do.
 
 - [How they work](/aplicaciones-integradas/como-funcionan)
 - [Where they appear](/aplicaciones-integradas/donde-aparecen)
-- [Install and manage](/aplicaciones-integradas/instalar-y-administrar)
+- [Install, update and uninstall](/aplicaciones-integradas/instalar-y-administrar)
+- [Manage an app](/aplicaciones-integradas/administrar)
+- [Models and data access](/aplicaciones-integradas/modelos-y-acceso-a-los-datos)
 
 </div>
 <div className="same-tab">
@@ -79,7 +81,7 @@ flowchart LR
 
 | Origin | Who creates it | Who maintains it |
 |---|---|---|
-| **Installed** | It is published in the [Integrations catalog](/organizacion/catalogo-de-aplicaciones) and each organization installs it | Whoever published it: its versions, permissions and data models arrive with each update |
+| **From the catalog** | It is published in the [Integrations catalog](/organizacion/catalogo-de-aplicaciones) and each organization installs it | Whoever published it: its versions, permissions and data models arrive with each update |
 | **Custom** | The organization, from **Settings → Apps** | The organization itself |
 
 :::tip Before building from scratch

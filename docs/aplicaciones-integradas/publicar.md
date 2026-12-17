@@ -25,7 +25,7 @@ En **Configuración → Aplicaciones**, pulsar **Crear aplicación**.
 | **Tipo de aplicación** | **Extensión**, **Visualizador** o **Filtro**. Determina [dónde aparece](/aplicaciones-integradas/donde-aparecen) |
 | **Categorías** | Para clasificarla en los listados |
 | **Ruta de acceso** | Opcional. Identificador legible, en minúsculas con guiones |
-| **Visibilidad** | **Privada** o **Pública** |
+| **Visibilidad** | **Privada**, **Pública** o **Interna** |
 | **Esquema de datos** | Opcional. La forma de los datos que la aplicación intercambia |
 | **Identidad visual** | Icono y colores, o una imagen |
 | **Primera versión** | Opcional. Si se adjunta el paquete al crear, se publica como `1.0.0` |
@@ -47,11 +47,11 @@ En la pestaña **Versiones**, pulsar **Publicar versión**.
 
 | Estado | Significado |
 |---|---|
-| **Pendiente** · **Procesando** | El paquete se está desplegando |
+| **Pendiente** · **Publicando** | El paquete se está desplegando |
 | **Publicada** | Está disponible |
 | **Fallida** | El paquete no era válido. La versión anterior sigue en uso |
 
-La versión en uso figura como **Actual**: es siempre la última **publicada** por fecha, no la de número más alto. Las versiones anteriores se conservan.
+La versión en uso figura como **En uso**: es siempre la última **publicada** por fecha, no la de número más alto. Las versiones anteriores se conservan.
 
 ## Reglas del paquete
 
@@ -76,14 +76,14 @@ Solo se adaptan los atributos `src`, `href` y `data-src` de `index.html`. Las ru
 
 | Pestaña | Para qué |
 |---|---|
-| **Modelos** | Definir las colecciones donde la aplicación guarda sus registros. Consultar [Datos propios](/aplicaciones-integradas/desarrollar/datos-propios) |
+| **Modelos de datos** | Definir las colecciones donde la aplicación guarda sus registros y quién ve cada registro. Consultar [Datos propios](/aplicaciones-integradas/desarrollar/datos-propios) y [Modelos y acceso a los datos](/aplicaciones-integradas/modelos-y-acceso-a-los-datos) |
 | **Permisos** | Indicar a qué recursos de la organización accede y con qué operaciones. Consultar [Llamar a la API](/aplicaciones-integradas/desarrollar/api-y-sesion) |
 
 Ambos deben estar configurados antes de que los usuarios abran la aplicación. Para conceder acceso a **Contactos** o **Usuarios**, quien lo concede necesita ser administrador o tener lectura sobre ese módulo.
 
 ## Activar y desactivar
 
-Una aplicación solo puede abrirse cuando su estado es **Activo**. Con **Desactivar** deja de estar disponible sin perder su configuración. **Eliminar** solo se ofrece para aplicaciones desactivadas.
+Una aplicación solo puede abrirse cuando su estado es **Activa**. Con **Desactivar** deja de estar disponible sin perder su configuración. **Eliminar** solo se ofrece para aplicaciones desactivadas.
 
 ## Publicar en el catálogo
 

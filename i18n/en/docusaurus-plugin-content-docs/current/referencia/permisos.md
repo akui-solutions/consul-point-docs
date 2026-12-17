@@ -27,7 +27,7 @@ On a role's permissions screen, each module has four permissions: **View**, **Cr
 | **Contacts** | [Contacts](/modulos/contactos) and [Contact types](/organizacion/tipos-de-contacto) |
 | **Tags** | [Tags](/organizacion/etiquetas) |
 | **Workspaces** | [Workspaces](/modulos/espacios-de-trabajo) |
-| **Apps** | [Integrated apps](/aplicaciones-integradas/instalar-y-administrar) |
+| **Apps** | [Manage an app](/aplicaciones-integradas/administrar) |
 | **Pinned items** | The apps pinned to the side menu. See [Sidebar](/organizacion/barra-lateral) |
 | **Shortcuts** | The shortcuts on [Home](/modulos/inicio) |
 | **Integrations** | The channels in [Integrations and channels](/modulos/integraciones) |

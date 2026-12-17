@@ -86,7 +86,7 @@ La carpeta `src/services/` y `src/config/` contienen la comunicación con la pla
 
 1. Ejecutar `yarn package`. Genera un archivo ZIP con `index.html` en la raíz.
 2. Crear la aplicación con el tipo **Extensión** y subir el ZIP como su primera versión.
-3. En la pestaña **Modelos**, crear el modelo `appointment` con el esquema del archivo `MODELS.md`.
+3. En la pestaña **Modelos de datos**, crear el modelo `appointment` con el esquema del archivo `MODELS.md`.
 4. En la pestaña **Permisos**, conceder lectura sobre **Contactos**. Es opcional: sin ese permiso el nombre de la persona se escribe a mano.
 
 El detalle de cada paso está en [Publicar](/aplicaciones-integradas/publicar).

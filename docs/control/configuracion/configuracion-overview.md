@@ -38,7 +38,7 @@ Las secciones están agrupadas igual que en la plataforma. En la columna **Quié
 | **Proveedores de IA** | Los modelos de IA disponibles y los propios de la organización, si la suscripción los incluye. Ver [Proveedores de IA](/organizacion/proveedores-de-ia) | Administradores |
 | **Conectores** | Los canales (WhatsApp, Telegram, correo, aplicaciones externas) y las herramientas externas para los agentes. Ver [Integraciones y canales](/modulos/integraciones) y [Conectores](/organizacion/conectores) | Administradores |
 | **Reglas de correo** | Qué correos procesa la Bandeja Inteligente. Ver [Reglas de correo](/bandeja-inteligente/reglas-de-correo) | Permiso sobre **Bandeja Inteligente** |
-| **Aplicaciones** | Las aplicaciones integradas instaladas y las propias. Ver [Instalar y administrar](/aplicaciones-integradas/instalar-y-administrar) | Permiso sobre **Aplicaciones** |
+| **Aplicaciones** | Las aplicaciones integradas instaladas y las propias. Ver [Administrar una aplicación](/aplicaciones-integradas/administrar) | Permiso sobre **Aplicaciones** |
 
 ### Datos
 

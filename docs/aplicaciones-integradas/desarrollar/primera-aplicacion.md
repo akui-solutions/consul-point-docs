@@ -86,7 +86,7 @@ El ZIP debe contener el **contenido** de la carpeta compilada, con `index.html` 
 1. Abrir **Configuración → Aplicaciones** y pulsar **Crear aplicación**.
 2. Indicar el nombre, una descripción y el tipo **Extensión**.
 3. En la pestaña **Versiones**, pulsar **Publicar versión** y subir el ZIP.
-4. Cuando la versión figure como **Publicada**, abrir la pestaña **Vista previa**.
+4. Cuando la versión figure como **Publicada**, activar la aplicación y pulsar **Abrir aplicación**.
 
 La aplicación saluda en el idioma configurado en ConsulPoint.
 

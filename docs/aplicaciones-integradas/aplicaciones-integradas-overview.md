@@ -28,7 +28,9 @@ Entender qué son, instalarlas y controlar qué pueden hacer.
 
 - [Cómo funcionan](/aplicaciones-integradas/como-funcionan)
 - [Dónde aparecen](/aplicaciones-integradas/donde-aparecen)
-- [Instalar y administrar](/aplicaciones-integradas/instalar-y-administrar)
+- [Instalar, actualizar y desinstalar](/aplicaciones-integradas/instalar-y-administrar)
+- [Administrar una aplicación](/aplicaciones-integradas/administrar)
+- [Modelos y acceso a los datos](/aplicaciones-integradas/modelos-y-acceso-a-los-datos)
 
 </div>
 <div className="same-tab">
@@ -79,7 +81,7 @@ flowchart LR
 
 | Origen | Quién la crea | Quién la mantiene |
 |---|---|---|
-| **Instalada** | Se publica en el [Catálogo de integraciones](/organizacion/catalogo-de-aplicaciones) y cada organización la instala | Quien la publicó: sus versiones, permisos y modelos de datos llegan con cada actualización |
+| **Del catálogo** | Se publica en el [Catálogo de integraciones](/organizacion/catalogo-de-aplicaciones) y cada organización la instala | Quien la publicó: sus versiones, permisos y modelos de datos llegan con cada actualización |
 | **Propia** | La organización, desde **Configuración → Aplicaciones** | La propia organización |
 
 :::tip Antes de crear desde cero

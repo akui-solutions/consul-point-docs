@@ -20,9 +20,9 @@ Una aplicación no tiene base de datos propia. Para conservar registros (pedidos
 | **JSON Schema** | Forma de cada registro (opcional) |
 | **Validación estricta** | Si está activa, los registros que no cumplen el esquema se rechazan |
 
-Los modelos se definen en la pestaña **Modelos** de la aplicación, con **Añadir modelo**. Deben existir **antes** de que la aplicación intente usarlos.
+Los modelos se definen en la pestaña **Modelos de datos** de la aplicación, con **Añadir modelo**. Deben existir **antes** de que la aplicación intente usarlos.
 
-En una aplicación **Instalada**, los modelos los define quien la publicó y no se pueden modificar.
+En una aplicación **Del catálogo**, los modelos los define quien la publicó y no se pueden modificar.
 
 ## A quién pertenecen los datos
 
