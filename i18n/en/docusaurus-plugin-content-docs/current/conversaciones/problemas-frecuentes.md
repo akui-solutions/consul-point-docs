@@ -14,15 +14,17 @@ description: Solutions to the most common issues in ConsulPoint Conversations.
 |---|---|
 | It answers generically, without using the documents | Check **View sources**. If there are no sources, see [Common issues in Studio](/control/estudio/problemas-frecuentes#el-agente-responde-de-forma-genérica-sin-usar-los-documentos) |
 | An agent does not appear when starting the conversation | You do not have access to it. An administrator grants it, in the agent's **Access** tab |
-| **This agent is no longer available** or **Agent unavailable** | It's a catalog agent its publisher withdrew, or that your organization uninstalled or deactivated. The conversation can only be read; **New conversation** opens another one with an available agent. See [If the agent is no longer available](/conversaciones/conversar-con-un-agente#si-el-agente-ya-no-está-disponible) |
-| **Agents could not be loaded.** | Loading failed. Click **Retry** |
-| You cannot switch agents | The agent is fixed with the first message. Open a new conversation |
+| **Read-only conversation** or **Unavailable** next to the agent | It's a catalog agent its publisher withdrew, or that your organization uninstalled or deactivated. The conversation can only be read; **New conversation** opens another one with an available agent. See [If the agent is no longer available](/conversaciones/conversar-con-un-agente#si-el-agente-ya-no-está-disponible) |
+| **Agents could not be loaded** or **The other channels could not be loaded.** | Loading failed on the start screen. Click the retry button |
+| You cannot switch agents | **Change agent** is only available before the first message. After that, open a new conversation |
+| A message is marked **Not sent** | It couldn't be sent. **Retry** sends it again. If **Retry** doesn't appear, the agent is no longer available: open a new conversation with another agent |
 | **Web search**, **Attach files** or **Dictate** does not appear | The agent does not have that built-in function. It is turned on in Studio, in the agent's **Capabilities** tab |
 | **The response was interrupted** | Send the message again |
 | **Context window is almost full** | Open a new conversation |
 | Agents stop answering | The organization has run out of credits. Check the usage |
 | An image in the answer shows **External image from…** | It comes from another website and doesn't load on its own. Click **Show** |
-| **Delete fragment** doesn't appear in the sources | You need edit permission on the Knowledge Hub or Studio, depending on where the source comes from |
+| **Delete fragment** doesn't appear in the sources | You need edit permission on the Knowledge Hub or Studio, depending on where the document comes from |
+| The sources show **This agent doesn't show the content of its documents** | It's a catalog agent: you can see which documents it consulted, but not their content |
 | **Agent memory** doesn't appear | The agent has no memory, or the conversation is shared with other people. See [What the agent remembers](/conversaciones/conversar-con-un-agente#lo-que-recuerda-el-agente) |
 | **Memory full** on an answer | What the agent remembers reached its limit. In **Agent memory**, **Edit** and delete what's no longer useful |
 | **Memory not updated** on an answer | The agent couldn't save something. Ask again later |

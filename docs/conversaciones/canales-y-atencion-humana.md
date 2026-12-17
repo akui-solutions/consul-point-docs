@@ -61,14 +61,14 @@ Mientras nadie la atiende, el contacto recibe un mensaje inicial, recordatorios 
 
 ## Iniciar una conversación por WhatsApp o Telegram
 
-Desde **Nueva conversación** también se puede escribir primero a un contacto:
+En la pantalla de inicio de **Nueva conversación**, el **Canal de conversación** **WhatsApp** o **Telegram** permite escribir primero a un contacto:
 
 | Canal | Qué hace falta |
 |---|---|
 | **WhatsApp** | **Conexión de WhatsApp**, **Número de teléfono**, **Nombre del contacto (opcional)** y una **Plantilla aprobada**, con sus variables. WhatsApp solo permite iniciar conversaciones con plantillas aprobadas |
 | **Telegram** | Un **Contacto existente** o su **ID de chat de Telegram**, y el **Mensaje** |
 
-Cada opción solo aparece con permiso sobre las integraciones y con al menos una conexión de ese canal activa (en WhatsApp, además, sin vencer). Solo se pueden elegir las conexiones activas.
+Cada opción solo aparece con permiso sobre las integraciones y con al menos una conexión de ese canal activa (en WhatsApp, además, sin vencer). Se ofrecen todas las conexiones activas de ese canal, y el campo de la conexión permite buscarla por nombre. En Telegram, el contacto se busca entre todos los de la agenda.
 
 Algunas plantillas de WhatsApp todavía no se pueden enviar desde la plataforma y aparecen como **Todavía no se puede enviar desde aquí**: las que tienen una imagen, un vídeo, un documento o una ubicación en la cabecera, variables en la cabecera, o botones que llevan un dato propio (copiar un código, un código de verificación, un catálogo o un enlace con variable). Se pueden usar las que solo tienen texto, variables en el cuerpo y botones fijos.
 

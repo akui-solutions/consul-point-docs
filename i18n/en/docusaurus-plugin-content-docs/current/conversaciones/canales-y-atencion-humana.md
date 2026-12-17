@@ -61,14 +61,14 @@ While nobody is handling it, the contact gets an initial message, periodic remin
 
 ## Starting a conversation on WhatsApp or Telegram {#iniciar-una-conversación-por-whatsapp-o-telegram}
 
-From **New conversation** you can also write to a contact first:
+On the **New conversation** start screen, the **WhatsApp** or **Telegram** **Conversation channel** lets you write to a contact first:
 
 | Channel | What you need |
 |---|---|
 | **WhatsApp** | **WhatsApp connection**, **Phone number**, **Contact name (optional)** and an **Approved template**, with its variables. WhatsApp only allows starting conversations with approved templates |
 | **Telegram** | An **Existing contact** or their **Telegram chat ID**, and the **Message** |
 
-Each option only appears with permission on the integrations and with at least one active connection for that channel (on WhatsApp, also not expired). You can only choose active connections.
+Each option only appears with permission on the integrations and with at least one active connection for that channel (on WhatsApp, also not expired). All active connections for that channel are offered, and you can search the connection field by name. On Telegram, the contact is searched among all the contacts in your address book.
 
 Some WhatsApp templates can't be sent from the platform yet and show as **Can't be sent from here yet**: those with an image, a video, a document or a location in the header, variables in the header, or buttons that carry their own data (copy a code, a verification code, a catalog or a link with a variable). You can use the ones with only text, variables in the body and fixed buttons.
 

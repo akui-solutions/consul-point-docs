@@ -12,18 +12,23 @@ Cómo iniciar una conversación, escribir, adjuntar archivos, usar las herramien
 
 ## Iniciar una conversación
 
-1. Pulsar **Nueva conversación** en la lista.
-2. Elegir **Conversación interna** (las opciones **WhatsApp** y **Telegram** inician una conversación con un contacto externo; ver [Canales y atención humana](/conversaciones/canales-y-atencion-humana#iniciar-una-conversación-por-whatsapp-o-telegram)).
-3. Elegir un agente. **Ver todos los agentes** abre un buscador con todos los agentes a los que se tiene acceso.
-4. Escribir la primera pregunta, o pulsar uno de los **iniciadores de conversación** que ofrece el agente.
+Al entrar en Conversaciones, o al pulsar **Nueva conversación** en la lista, aparece la pantalla de inicio: **Hola, …** e **Inicia una nueva conversación**.
 
-El agente queda fijado al enviar el primer mensaje: para hablar con otro agente se abre una conversación nueva.
+1. En **Canal de conversación**, dejar **Conversación interna**. **WhatsApp** y **Telegram** inician una conversación con un contacto externo; ver [Canales y atención humana](/conversaciones/canales-y-atencion-humana#iniciar-una-conversación-por-whatsapp-o-telegram).
+2. En **¿Con qué agente quieres hablar?**, pulsar la tarjeta de un agente, con su nombre y su descripción. **Ver todos los agentes** abre un buscador con todos los agentes a los que se tiene acceso.
+3. Escribir la primera pregunta, o pulsar una de las **Ideas para empezar** que ofrece el agente (**Ver más ideas** muestra el resto).
+
+Hasta enviar el primer mensaje, **Cambiar agente** vuelve a la lista de agentes. Al enviarlo, el agente queda fijado: para hablar con otro se abre una conversación nueva.
 
 ### Si el agente ya no está disponible
 
-Un agente del [catálogo](/control/estudio/agentes-del-catalogo) deja de estar disponible cuando quien lo publica lo retira, o cuando la organización lo desinstala o lo desactiva. Sus conversaciones quedan marcadas con **Agente no disponible** y, en lugar del cuadro de mensaje, aparece **El agente ya no está disponible. Puedes consultar el historial, pero no enviar mensajes.**
+Un agente del [catálogo](/control/estudio/agentes-del-catalogo) deja de estar disponible cuando quien lo publica lo retira, o cuando la organización lo desinstala o lo desactiva. Sus conversaciones pasan a ser de solo lectura:
 
-**Nueva conversación** abre una conversación nueva para elegir otro agente. Si un mensaje llegó a enviarse justo cuando el agente dejó de estar disponible, se marca con **No enviado: agente no disponible**.
+- En la lista aparecen marcadas con **No disponible** junto al agente.
+- En lugar del cuadro de mensaje aparece **Conversación de solo lectura**: **El agente ya no está disponible. Puedes consultar el historial, pero no enviar mensajes.**
+- **Nueva conversación** abre la pantalla de inicio para elegir otro agente.
+
+Si un mensaje se envió justo cuando el agente dejó de estar disponible, queda marcado con **No enviado**, sin opción de reintentar, y la plataforma avisa de que **El mensaje no se ha enviado porque el agente ya no está disponible.**
 
 ## Escribir
 
@@ -63,7 +68,7 @@ Una imagen se amplía al pulsarla (**Ampliar imagen**) y se descarga con **Desca
 
 ### Qué hizo el agente
 
-Encima de cada respuesta, una línea resume lo que hizo el agente para responder: **Realizó 3 acciones**, o la acción misma si fue solo una. Mientras responde, la línea muestra en directo lo que está haciendo (**Buscando en los documentos…**), y debajo se indica la etapa: **Pensando...**, **Revisando las fuentes…** mientras lee lo que encontró, **Generando imagen...** o **Generando audio...**. Al pulsarla se ven los pasos y, en cada uno, la **Consulta** y el **Resultado**; en las búsquedas web, las **Páginas consultadas**.
+Encima de cada respuesta, una línea resume lo que hizo el agente para responder: **Realizó 3 acciones**, o la acción misma si fue solo una. Mientras responde, la línea muestra en directo lo que está haciendo (**Buscando en los documentos…**), y debajo se indica la etapa: **Pensando...**, **Revisando las fuentes…** mientras lee lo que encontró, **Generando imagen...** o **Generando audio...**. Al pulsarla se ven los pasos y, en cada uno, lo que el agente pidió (**Consulta** o **Entrada**) y el **Resultado**; en las búsquedas web, las **Páginas consultadas**.
 
 | Acción | Cuándo aparece |
 |---|---|
@@ -73,6 +78,9 @@ Encima de cada respuesta, una línea resume lo que hizo el agente para responder
 | **Consultó los datos extraídos de los documentos** | Consultó datos de carpetas de [extracción inteligente](/centro-de-conocimiento/extraccion-inteligente) |
 | **Consultó las transcripciones de audio y vídeo** | Consultó archivos multimedia |
 | **Buscó imágenes en los documentos** / **Compartió imágenes de los documentos** | Usó imágenes de los documentos |
+| **Generó una imagen** | Creó una imagen nueva para la respuesta |
+| **Consultó "…" de "…"** | Consultó los datos de una [aplicación integrada](/control/estudio/agentes#consulta-y-escritura-de-datos). Los pasos muestran los **Datos consultados** |
+| **Guardó datos en una aplicación** / **No guardó datos en la aplicación** | Intentó guardar datos en una aplicación integrada. El detalle indica qué campos guardó, o que no guardó ninguno porque una persona ya había cambiado esos valores o no se podían guardar |
 | **Consultó a "…"** | Consultó a un [especialista](/control/estudio/especialistas) |
 | **Usó la habilidad "…"**, **Leyó "…" de la habilidad "…"**, **Ejecutó "…" de la habilidad "…"** | Usó una [habilidad](/control/estudio/habilidades) |
 | **Revisó la disponibilidad de la agenda** / **Agendó "…"** | Usó Google Calendar |
@@ -91,21 +99,26 @@ Acciones de cada respuesta:
 | **Traducir mensaje** | Traduce la respuesta; **Ver original** vuelve al texto original |
 | **Ver fuentes** | Abre las fuentes del mensaje. Solo si el agente consultó alguna |
 
-Si un mensaje no se envía, **Reintentar** lo vuelve a intentar.
+Si un mensaje no se puede enviar, queda en la conversación marcado con **No enviado**, y **Reintentar** lo vuelve a enviar.
 
 ### Fuentes del mensaje
 
-**Fuentes consultadas** muestra la información que consultó el agente para esa respuesta:
+**Ver fuentes** abre **Fuentes consultadas**, con la información que consultó el agente para esa respuesta, agrupada por tipo. Si hay más de un tipo, unos filtros arriba (**Todas**, **Documentos**, **Carpetas**…) muestran solo uno, con el número de fuentes de cada uno.
 
-<Screenshot src="/img/conversaciones/fuentes-del-mensaje.png" alt="Ventana Fuentes del mensaje en Conversaciones de ConsulPoint" caption="Fuentes del mensaje" maxWidth={560} />
+<Screenshot src="/img/conversaciones/fuentes-del-mensaje.png" alt="Ventana Fuentes consultadas en Conversaciones de ConsulPoint" caption="Fuentes consultadas" maxWidth={560} />
 
-| Tipo | Qué es |
+| Grupo | Qué muestra |
 |---|---|
-| **Centro de conocimiento** / **Base de conocimiento interna** | Fragmentos de documentos, con su porcentaje de relevancia y la búsqueda con la que se encontraron |
-| **Fuente web** | Páginas de internet consultadas. Se abren en una pestaña nueva |
-| **Fuente certificada Cala AI** | Fuentes certificadas |
-| **Recurso multimedia** | Transcripciones de vídeos o audios |
-| **Documentos procesados** | Datos extraídos de documentos con [extracción inteligente](/centro-de-conocimiento/extraccion-inteligente) |
+| **Documentos** | Cada documento consultado, con cuántos fragmentos se usaron y la relevancia más alta. Al abrirlo se ven los fragmentos, cada uno con su relevancia; **Detalles de búsqueda** muestra **El agente buscó:**, con la búsqueda que lo encontró |
+| **Carpetas** | Datos extraídos de carpetas con [extracción inteligente](/centro-de-conocimiento/extraccion-inteligente), con el número de archivos |
+| **Multimedia** | Transcripciones de vídeos o audios, por carpeta y recurso |
+| **Datos de aplicaciones** | Datos de [aplicaciones integradas](/control/estudio/agentes#consulta-y-escritura-de-datos), con el número de registros encontrados |
+| **Fuentes web** | Páginas de internet consultadas. Se abren en una pestaña nueva |
+| **Fuentes certificadas de Cala AI** | Fuentes certificadas |
+
+La **Relevancia** indica cuánto se parece el fragmento a lo que buscó el agente. No mide si la información es correcta.
+
+Los [agentes del catálogo](/control/estudio/agentes-del-catalogo) no enseñan sus documentos: se ve el nombre del documento con **Este agente no muestra el contenido de sus documentos**.
 
 Es la mejor forma de comprobar que el agente responde con los documentos de la organización y no con conocimiento general del modelo.
 
@@ -113,7 +126,7 @@ Es la mejor forma de comprobar que el agente responde con los documentos de la o
 **Eliminar fragmento** borra ese fragmento del conocimiento, para todas las personas y todas las conversaciones. Si viene del Centro de Conocimiento, deja de usarlo cualquier agente que consulte ese documento. No se puede deshacer. Solo debe usarse para retirar información incorrecta. El documento original no cambia.
 :::
 
-**Eliminar fragmento** solo aparece con permiso de edición sobre el módulo del que viene la fuente: el **Centro de Conocimiento** para las fuentes **Centro de conocimiento**, y el **Estudio** para las demás.
+**Eliminar fragmento** está en el menú **⋮** de cada fragmento y solo aparece con permiso de edición sobre el módulo del que viene el fragmento: el **Centro de Conocimiento** para los documentos del Centro de Conocimiento, y el **Estudio** para los documentos propios del agente.
 
 ## Lo que recuerda el agente
 
@@ -134,6 +147,8 @@ Cada persona puede ver lo que el agente guardó de ella, corregirlo o borrarlo. 
 - En el menú de la cabecera, **Memoria del agente**.
 - En **Detalles de la conversación**, en **Capacidades**, **Qué recuerda de ti**.
 - Pulsando la marca de memoria de una respuesta.
+
+Si todavía no recuerda nada, **Añadir lo que debe recordar** permite escribirlo directamente.
 
 <Screenshot src="/img/conversaciones/que-recuerda-de-ti.png" alt="Ventana Qué recuerda de ti en Conversaciones de ConsulPoint" caption="Qué recuerda de ti" maxWidth={560} />
 

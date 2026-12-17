@@ -51,7 +51,7 @@ Muestra el agente o el contacto, la fecha del último mensaje y, si corresponde:
 |---|---|
 | Punto de **no leídos** | Hay mensajes sin leer |
 | **Requiere atención**, **La estás atendiendo**, **La atiende…** | Estado de la [atención humana](/conversaciones/canales-y-atencion-humana#atención-humana) |
-| **Agente no disponible** | El agente ya no está disponible: la conversación se puede leer, pero no continuar. Ver [Conversar con un agente](/conversaciones/conversar-con-un-agente#si-el-agente-ya-no-está-disponible) |
+| **No disponible** (junto al agente) | El agente ya no está disponible: la conversación se puede leer, pero no continuar. Ver [Conversar con un agente](/conversaciones/conversar-con-un-agente#si-el-agente-ya-no-está-disponible) |
 | **Grupo** | Es un grupo de Telegram. El título es el nombre del grupo |
 
 ## Qué conversaciones ve cada persona

@@ -51,7 +51,7 @@ It shows the agent or the contact, the date of the last message and, when releva
 |---|---|
 | **Unread** dot | There are unread messages |
 | **Needs attention**, **You're handling this**, **Handled by…** | The [human support](/conversaciones/canales-y-atencion-humana#atención-humana) status |
-| **Agent unavailable** | The agent is no longer available: you can read the conversation, but not continue it. See [Talking to an agent](/conversaciones/conversar-con-un-agente#si-el-agente-ya-no-está-disponible) |
+| **Unavailable** (next to the agent) | The agent is no longer available: you can read the conversation, but not continue it. See [Talking to an agent](/conversaciones/conversar-con-un-agente#si-el-agente-ya-no-está-disponible) |
 | **Group** | It's a Telegram group. The title is the group's name |
 
 ## Which conversations each person sees {#qué-conversaciones-ve-cada-persona}
