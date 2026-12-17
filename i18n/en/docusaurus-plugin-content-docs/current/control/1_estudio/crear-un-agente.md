@@ -102,7 +102,7 @@ What the agent can do besides talking: the platform's **built-in functions** and
 
 If you don't have access to skills, you only see the functions, with **Add function**.
 
-This section only appears when you create the agent: afterwards, you change functions and skills on the agent's [Capabilities](/control/estudio/agentes#capacidades) tab, and memory on its **Memory** tab.
+This section only appears when you create the agent: afterwards, you change functions and skills on the agent's [Capabilities](/control/estudio/agentes#capacidades) tab, and memory on its **Memory** tab. The integrated app data it can look up or save is also assigned afterwards, in [Capabilities](/control/estudio/agentes#consulta-y-escritura-de-datos).
 
 #### Built-in functions {#funciones-integradas}
 

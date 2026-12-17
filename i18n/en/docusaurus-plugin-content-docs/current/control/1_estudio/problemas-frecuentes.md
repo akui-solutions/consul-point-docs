@@ -42,10 +42,20 @@ description: Solutions to the most common issues when creating and using agents,
 | Cause | Solution |
 |---|---|
 | It's a specialist or a micro-agent | Only agents have memory |
-| It's a catalog agent | Memory is decided by whoever publishes it. See [Catalog agents](/control/estudio/memoria#agentes-del-catálogo) |
+| It's a catalog agent | Memory is decided by whoever publishes it. The tab only appears to administrators, and only if the agent uses memory. See [Catalog agents](/control/estudio/memoria#agentes-del-catálogo) |
 | **Whoever manages the agent can turn it on.** appears | You need permission to edit **Studio** |
 | Turning it on or saving isn't allowed | On the agent you need the **Can edit** level or higher. An administrator grants it on the **Access** tab |
 | **Delete a person's memory…** doesn't appear | It's for administrators only |
+
+## The agent doesn't look up or save an app's data {#el-agente-no-consulta-o-no-guarda-datos-de-una-aplicación}
+
+| Cause | Solution |
+|---|---|
+| The model isn't assigned to the agent | Agent's **Capabilities** tab → **Data queries** or **Data writes** → **Manage access**. See [Data queries and writes](/control/estudio/agentes#consulta-y-escritura-de-datos) |
+| The model doesn't appear when you search for it | The model doesn't allow queries or writes from agents. You turn that on in the model. See [Data for agents](/aplicaciones-integradas/modelos-y-acceso-a-los-datos#datos-para-los-agentes) |
+| The model shows **Needs setup** or **Unavailable** | Fix the model as the reason says, or remove it from the agent |
+| **Manage access** doesn't appear | You need edit permission on **Studio** and view and edit permission on **Apps** |
+| The agent saves to a different record than expected | It keeps one record per conversation or per contact, depending on the model. It doesn't overwrite values a person wrote |
 
 ## You can't create one {#no-se-puede-crear}
 

@@ -58,7 +58,7 @@ When you publish, the agent's documents are prepared so organizations can look t
    - **Automatic**: they're applied on their own in every organization.
 4. Click **Publish**.
 
-Publishing can take a few minutes. A tray at the bottom right shows the progress and, when it's done, **Version … published**. If the agent uses connectors or shared folders, the tray says which ones organizations will have to connect or aren't included. If something fails, **See why** explains it.
+Publishing runs in the background and can take a few minutes: you can keep working, and even reload the page, without interrupting it. A tray at the bottom right shows which stage it's at (**Queued**, **Preparing the documents…**, **Vectorizing the documents…**), how many documents were vectorized or reused from the previous version and, when it's done, **Version … published**. If the agent uses connectors or shared folders, the tray says which ones organizations will have to connect or aren't included. If something fails, **See why** explains it.
 
 The distributor keeps using its original agent; organizations receive a copy.
 

@@ -110,4 +110,4 @@ La pestaña **Acceso de agentes** define qué pueden hacer los agentes con los r
 | **Consultar datos** | Elegir hasta 30 campos que los agentes pueden leer y, si se quiere, limitar los registros con condiciones (hasta 10, que deben cumplirse todas) |
 | **Guardar datos** | Que el agente guarde información en un registro, **Un registro por conversación** o **Un registro por contacto**, con hasta 30 campos. Los valores que una persona escribió o corrigió nunca se sobrescriben |
 
-Ampliar lo que pueden consultar o guardar los agentes pide confirmación. Después, cada agente recibe en el Estudio los modelos que puede usar. Ver [Crear un agente](/control/estudio/crear-un-agente).
+Ampliar lo que pueden consultar o guardar los agentes pide confirmación. Después, en el Estudio, se elige qué agentes usan cada modelo, en la pestaña **Capacidades** del agente. Ver [Consulta y escritura de datos](/control/estudio/agentes#consulta-y-escritura-de-datos).

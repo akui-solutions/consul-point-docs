@@ -40,7 +40,7 @@ The [specialists](/control/estudio/especialistas) the agent consults receive wha
 
 The **Memory** tab shows whether it's **On** or **Off** and what the agent should remember. **Edit** changes what it should remember, and the card menu has **Turn off memory**.
 
-Turning it on, changing it or turning it off requires permission to edit **Studio** and, on the agent, the **Can edit** level or higher (see [Access](/control/estudio/agentes#acceso)). Without permission on Studio, the tab says **Whoever manages the agent can turn it on.**
+Turning it on, changing it or turning it off requires permission to edit **Studio** and, on the agent, the **Can edit** level or higher (see [Access](/control/estudio/agentes#acceso)). Without that permission, the tab only shows the status and **Whoever manages the agent can turn it on.**, without **Edit**, **Turn on memory** or **Turn off memory**.
 
 <Screenshot src="/img/en/estudio/memoria-agente.png" alt="Memory tab in a ConsulPoint agent's detail" caption="Agent detail → Memory" />
 
@@ -64,6 +64,12 @@ Turning it on, changing it or turning it off requires permission to edit **Studi
 ```
 
 If you leave it empty, the agent remembers what's in the example for platform users and, for channel contacts, their name, language, previous requests and what's pending.
+
+### Contacts it remembers {#contactos-que-recuerda}
+
+Below, for administrators only, the **Contacts it remembers** card lists the people who write to the agent on WhatsApp, Telegram or an external app and about whom it keeps something. Each one shows their channel (or **Channel deleted**) and the date of the last update, and you can search them by name.
+
+When you open a contact you see **What it remembers about this contact**, with a link to their card in Contacts. **Delete memory** deletes it after you confirm.
 
 ### Turn off memory {#desactivar-la-memoria}
 
@@ -91,7 +97,7 @@ What the agent remembers about a person is private.
 |---|---|---|---|
 | A person in the organization | Only that person | View, correct and delete | In the conversation, **Agent memory**. See [What the agent remembers](/conversaciones/conversar-con-un-agente#lo-que-recuerda-el-agente) |
 | A person in the organization, by an administrator | Nobody else: the administrator only sees whether it exists and when it was last updated | Delete | Agent's **Memory** tab → **Delete a person's memory…** |
-| A channel contact | Administrators | View and delete | In the channel conversation, **Agent memory**. See [Channels and human support](/conversaciones/canales-y-atencion-humana#memoria-del-contacto) |
+| A channel contact | Administrators | View and delete | In the channel conversation, **Agent memory** (see [Channels and human support](/conversaciones/canales-y-atencion-humana#memoria-del-contacto)), or on the agent's **Memory** tab, in [Contacts it remembers](#contactos-que-recuerda) |
 | An API user | The integrator, with the API key | View and delete | See [Agents API](/api-agentes#memoria-por-usuario-final) |
 
 ### Delete a person's memory {#borrar-la-memoria-de-una-persona}
@@ -100,7 +106,7 @@ For when someone leaves the organization or asks for their data to be deleted. A
 
 1. In the agent's detail, **Memory** tab, open the menu and pick **Delete a person's memory…**.
 2. Search for the person by name or email. The window says whether the agent keeps anything about them and the date of the last update.
-3. Click **Delete memory**.
+3. Click **Delete memory** and confirm.
 
 :::danger Immediate deletion
 The memory is deleted as soon as you click **Delete memory** and can't be recovered. In their next conversation, the agent starts from scratch with that person.
@@ -131,7 +137,7 @@ With one of the organization's [own models](/organizacion/proveedores-de-ia), me
 
 In an agent installed from the [Integrations catalog](/organizacion/catalogo-de-aplicaciones), memory is decided by whoever publishes it: the organization can't turn it on or off, or see what it should remember. If the agent uses it, it appears as **Memory** in the **What it can do** card on the **General** tab.
 
-An administrator can delete a person's memory from that same card's menu.
+Administrators also see the **Memory** tab, which says **It remembers what the agent's publisher set.** and includes [Contacts it remembers](#contactos-que-recuerda). From there, or from the **What it can do** card's menu, they can delete a person's memory.
 
 ## Best practices {#buenas-prácticas}
 

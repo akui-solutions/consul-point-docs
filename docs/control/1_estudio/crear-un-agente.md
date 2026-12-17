@@ -102,7 +102,7 @@ Lo que el agente puede hacer además de conversar: **funciones integradas** de l
 
 Quien no tiene acceso a las habilidades ve solo las funciones, con **Añadir función**.
 
-Esta sección solo aparece al crear el agente: después, las funciones y habilidades se cambian en la pestaña [Capacidades](/control/estudio/agentes#capacidades) del agente, y la memoria en su pestaña **Memoria**.
+Esta sección solo aparece al crear el agente: después, las funciones y habilidades se cambian en la pestaña [Capacidades](/control/estudio/agentes#capacidades) del agente, y la memoria en su pestaña **Memoria**. Los datos de aplicaciones integradas que puede consultar o guardar se asignan también después, en [Capacidades](/control/estudio/agentes#consulta-y-escritura-de-datos).
 
 #### Funciones integradas
 

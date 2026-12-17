@@ -42,10 +42,20 @@ description: Soluciones a los problemas más habituales al crear y usar agentes,
 | Causa | Solución |
 |---|---|
 | Es un especialista o un microagente | Solo los agentes tienen memoria |
-| Es un agente del catálogo | La memoria la decide quien lo publica. Ver [Agentes del catálogo](/control/estudio/memoria#agentes-del-catálogo) |
+| Es un agente del catálogo | La memoria la decide quien lo publica. La pestaña solo aparece a los administradores, y solo si el agente usa memoria. Ver [Agentes del catálogo](/control/estudio/memoria#agentes-del-catálogo) |
 | Aparece **Quien administra el agente puede activarla.** | Hace falta permiso de editar sobre el **Estudio** |
 | Al activarla o guardar, la plataforma no lo permite | En el agente hace falta el nivel **Puede editar** o superior. Lo da un administrador en la pestaña **Acceso** |
 | No aparece **Borrar la memoria de una persona…** | Es solo para administradores |
+
+## El agente no consulta o no guarda datos de una aplicación
+
+| Causa | Solución |
+|---|---|
+| El modelo no está asignado al agente | Pestaña **Capacidades** del agente → **Consulta de datos** o **Escritura de datos** → **Gestionar acceso**. Ver [Consulta y escritura de datos](/control/estudio/agentes#consulta-y-escritura-de-datos) |
+| El modelo no aparece al buscarlo | El modelo no permite la consulta o la escritura desde agentes. Se activa en el modelo. Ver [Datos para los agentes](/aplicaciones-integradas/modelos-y-acceso-a-los-datos#datos-para-los-agentes) |
+| El modelo muestra **Requiere configuración** o **No disponible** | Corregir el modelo según el motivo, o quitarlo del agente |
+| No aparece **Gestionar acceso** | Hace falta permiso de editar sobre **Estudio** y de ver y editar sobre **Aplicaciones** |
+| El agente guarda en un registro distinto del esperado | Guarda un registro por conversación o por contacto, según el modelo. Los valores que escribió una persona no los sobrescribe |
 
 ## No se puede crear
 

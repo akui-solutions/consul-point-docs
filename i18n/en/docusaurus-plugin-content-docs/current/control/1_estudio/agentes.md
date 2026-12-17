@@ -35,16 +35,41 @@ Specialists have fewer tabs: **General**, **Capabilities**, **Documents** and **
 
 ### Capabilities {#capacidades}
 
-Brings together in one place what the agent can do:
+Brings together what the agent can do, in a list of sections on the left, each with how many items it has:
 
 - **Built-in functions**: the platform functions turned on for the agent, such as **Web search** or **Attach files**. Memory doesn't appear here: it has its own tab. You change them with **Manage functions** (or **Enable functions**, if it has none), with permission to edit **Studio**. The full list is in [Create an agent](/control/estudio/crear-un-agente#funciones-integradas).
 - **Skills**: the procedures the agent applies when it needs them. You assign them with **Manage skills**. See [Skills](/control/estudio/habilidades#asignar-habilidades-a-un-agente).
+- **Data queries**: the data models of [integrated apps](/aplicaciones-integradas) the agent can read to answer. See below.
+- **Data writes**: the models where the agent can save information from the conversation. See below.
 
 <Screenshot src="/img/en/estudio/capacidades-agente.png" alt="Capabilities tab in an agent's detail" caption="Agent detail → Capabilities" />
 
+#### Data queries and writes {#consulta-y-escritura-de-datos}
+
+An agent can work with the records of your organization's integrated apps: for example, look up the status of an order or save the delivery address a customer gives. Each data model first decides which fields agents can read or fill in (see [Data for agents](/aplicaciones-integradas/modelos-y-acceso-a-los-datos#datos-para-los-agentes)); then, in these sections, you choose which agents use them.
+
+1. In **Data queries** or **Data writes**, click **Manage access**.
+2. Search by model or app. Results are grouped by app; only models that allow queries, or writes, from agents appear.
+3. Add the models and click **Save changes**. **Remove access** takes one off the list.
+
+<Screenshot src="/img/en/estudio/datos-agente.png" alt="Data queries section on an agent's Capabilities tab" caption="Capabilities → Data queries, with sample models" />
+
+Each assigned model shows its app, how many fields the agent can look up or fill in and, for writes, whether it keeps **One record per conversation** or **One record per contact**. An agent can have up to 50 models in each section.
+
+| Notice on a model | What it means |
+|---|---|
+| **Needs setup** | Something in the model stops the agent from using it, with the reason. You fix it on the model, in **Settings → Apps** |
+| **Unavailable** | The model no longer allows queries or writes from agents, or it was deleted. It stays assigned, but the agent can't use it |
+
+Changing these sections requires edit permission on **Studio** and view and edit permission on **Apps**. Without it, you see the assigned models, without **Manage access**. The sections only appear if your role has access to **Apps** or the agent already uses a model.
+
+:::warning What the agent looks up, it can tell
+The agent looks up the data to answer anyone who talks to it, including channel contacts. It doesn't apply the restrictions on [who sees each record](/aplicaciones-integradas/modelos-y-acceso-a-los-datos#quién-ve-cada-registro). Only assign models whose fields anyone talking to the agent may know.
+:::
+
 ### Documents {#documentos}
 
-The documents uploaded when the agent was created, or with **Add document**. Each one shows whether it's **Vectorized** (ready for the agent to read), **Not vectorized** or **Processing**, and you can prepare it again or remove it.
+The documents uploaded when the agent was created, or with **Add document**. Each one shows whether it's **Vectorized** (ready for the agent to read) or **Not vectorized**, and you can prepare it again or remove it. While it's being prepared it goes through **Preparing…** and **Vectorizing…**; if it fails, it shows **Couldn't vectorize** with the reason.
 
 These documents belong to the agent only. Documents shared between several agents are managed in the [Knowledge Hub](/centro-de-conocimiento/conocimiento-de-los-agentes).
 

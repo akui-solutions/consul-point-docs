@@ -58,7 +58,7 @@ Al publicar, los documentos del agente se preparan para que las organizaciones p
    - **Automáticas**: se aplican solas en todas las organizaciones.
 4. Pulsar **Publicar**.
 
-La publicación puede tardar unos minutos. Una bandeja abajo a la derecha muestra el avance y, al terminar, **Versión … publicada**. Si el agente usa conectores o carpetas compartidas, la bandeja indica cuáles tendrán que conectar las organizaciones o no se incluyen. Si algo falla, **Ver motivo** explica por qué.
+La publicación sigue en segundo plano y puede tardar unos minutos: se puede seguir trabajando, e incluso recargar la página, sin interrumpirla. Una bandeja abajo a la derecha muestra en qué fase está (**En cola**, **Preparando los documentos…**, **Vectorizando los documentos…**), cuántos documentos se vectorizaron o se reutilizaron de la versión anterior y, al terminar, **Versión … publicada**. Si el agente usa conectores o carpetas compartidas, la bandeja indica cuáles tendrán que conectar las organizaciones o no se incluyen. Si algo falla, **Ver motivo** explica por qué.
 
 La distribuidora sigue usando su agente original; las organizaciones reciben una copia.
 
