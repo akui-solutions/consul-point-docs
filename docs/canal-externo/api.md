@@ -31,11 +31,11 @@ Un administrador de la organización crea el canal y entrega:
 | Dato | Para qué |
 |---|---|
 | **Identificador del canal** (`integrationId`) | Va en la ruta de cada petición. Por ahora se pide a soporte de ConsulPoint |
-| **API key** | Autentica cada petición, en la cabecera `x-api-key` |
+| **Clave de API** | Autentica cada petición, en la cabecera `x-api-key` |
 | **Secreto de firma** | Firma los mensajes que se envían (si la firma es obligatoria) y permite comprobar la firma de las respuestas |
 | **Dirección de la API** | La misma que usa la plataforma; la indica soporte junto con el identificador |
 
-Y el sistema externo aporta su **URL de entrega** (HTTPS, en un dominio público, sin redirecciones) y una **API Key de entrega**, que el administrador configura en el canal.
+Y el sistema externo aporta su **URL de entrega** (HTTPS, en un dominio público, sin redirecciones) y una **Clave de API de entrega**, que el administrador configura en el canal.
 
 Las rutas de esta página son relativas a la dirección de la API.
 
@@ -47,7 +47,7 @@ POST /webhooks/external-app/inbound/{integrationId}
 
 | Cabecera | Obligatoria | Contenido |
 |---|---|---|
-| `x-api-key` | Sí | La API key del canal |
+| `x-api-key` | Sí | La clave de API del canal |
 | `Content-Type` | Sí | `application/json` |
 | `x-signature` | Solo con firma obligatoria | Firma del cuerpo (ver [Firma](#firma)) |
 | `x-signature-timestamp` | Solo con firma obligatoria | Momento del envío, en segundos Unix |
@@ -90,7 +90,7 @@ POST /webhooks/external-app/inbound/{integrationId}
 |---|---|
 | `200` | Aceptado. Se procesa después: no significa que ya se vea en el panel |
 | `401` | Firma ausente, caducada o incorrecta (con firma obligatoria) |
-| `403` | API key ausente o incorrecta |
+| `403` | Clave de API ausente o incorrecta |
 | `429` | Más de 120 peticiones por minuto en el canal |
 
 ### Mensajes repetidos
@@ -118,7 +118,7 @@ Si el agente tiene [memoria](/control/estudio/memoria), el `externalUserId` tamb
 
 ## Recibir las respuestas
 
-Cada vez que el agente o el equipo responde, ConsulPoint hace un `POST` a la URL de entrega, con la **API Key de entrega** en `x-api-key` y la firma en `x-signature` y `x-signature-timestamp`:
+Cada vez que el agente o el equipo responde, ConsulPoint hace un `POST` a la URL de entrega, con la **Clave de API de entrega** en `x-api-key` y la firma en `x-signature` y `x-signature-timestamp`:
 
 ```json
 {
@@ -191,7 +191,7 @@ function firmaValida(cuerpoCrudo, cabeceras, secreto) {
 GET /webhooks/external-app/{integrationId}/messages?externalUserId={id}&limit=50&cursor={cursor}
 ```
 
-Con la misma API key (y la firma, si es obligatoria; en ese caso se firma la ruta con sus parámetros). Devuelve todos los mensajes del usuario, de todas sus conversaciones, del más antiguo al más reciente:
+Con la misma clave de API (y la firma, si es obligatoria; en ese caso se firma la ruta con sus parámetros). Devuelve todos los mensajes del usuario, de todas sus conversaciones, del más antiguo al más reciente:
 
 ```json
 {
@@ -211,7 +211,7 @@ Con la misma API key (y la firma, si es obligatoria; en ese caso se firma la rut
 
 ## Antes de salir a producción
 
-- [ ] La API key y el secreto de firma se guardan como contraseñas, nunca en el código ni en registros.
+- [ ] La clave de API y el secreto de firma se guardan como contraseñas, nunca en el código ni en registros.
 - [ ] Cada mensaje lleva un `externalMessageId` único.
 - [ ] La URL de entrega es HTTPS, pública, sin redirecciones, y responde `2xx`.
 - [ ] La entrega no duplica respuestas con el mismo `messageId`.

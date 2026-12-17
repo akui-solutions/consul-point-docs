@@ -22,16 +22,16 @@ Cada clave muestra su **Nombre**, la **Clave API** (solo los últimos caracteres
 
 ## Crear una clave
 
-1. Pulsar **Crear API Key**.
+1. Pulsar **Crear clave de API**.
 2. Completar:
 
    | Campo | Contenido |
    |---|---|
-   | **Nombre de la API Key** | Obligatorio, entre 3 y 50 caracteres |
+   | **Nombre de la clave de API** | Obligatorio, entre 3 y 50 caracteres |
    | **Fecha de expiración (opcional)** | Una fecha futura. Si se deja en blanco, la clave no caduca |
    | **Agentes** | Obligatorio. Los agentes que se podrán consultar con esta clave (hasta 20) |
 
-3. Pulsar **Crear API Key**. La plataforma muestra la clave completa en **Tu API Key**, con un botón para copiarla.
+3. Pulsar **Crear clave de API**. La plataforma muestra la clave completa en **Tu clave de API**, con un botón para copiarla.
 
 :::danger La clave se ve una sola vez
 Hay que copiarla en ese momento y guardarla como una contraseña. Después solo se ven sus últimos caracteres; si se pierde, hay que regenerarla.
@@ -67,7 +67,7 @@ Las consultas que recibe cada agente también se ven en su pestaña **Consultas 
 **Conectar herramienta externa** muestra lo que pide una herramienta compatible con OpenAI (por ejemplo, un editor de código):
 
 - **URL base**: la dirección de la API de agentes. No hay que añadirle `/chat/completions`.
-- **API Key**: la clave.
+- **Clave de API**: la clave.
 - **Nombre del modelo**: el nombre de uno de los agentes de la clave.
 
 Si dos agentes de la clave tienen el mismo nombre, hay que usar su identificador en lugar del nombre.

@@ -29,7 +29,7 @@ Al pie del formulario, **Resumen de la regla** explica en una frase lo que hará
 | Campo | Descripción |
 |---|---|
 | **Nombre de la regla** | Obligatorio, entre 3 y 100 caracteres |
-| **Prioridad** | **Más alta**, **Alta**, **Media** (por defecto), **Baja** o **Más baja** |
+| **Prioridad** | **Máxima**, **Alta**, **Media** (por defecto), **Baja** o **Mínima** |
 | **Descripción (opcional)** | Hasta 500 caracteres |
 
 Si un correo cumple varias reglas, se aplica la de mayor prioridad.

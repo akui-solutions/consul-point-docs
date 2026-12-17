@@ -17,7 +17,7 @@ Sin ninguna cuenta conectada, la Bandeja Inteligente muestra **No hay cuentas de
 ## Gmail u Outlook
 
 1. Ir a **Configuración → Conectores**.
-2. Pulsar **Agregar integración** → **Email**.
+2. Pulsar **Añadir integración** → **Email**.
 3. Elegir **Gmail** u **Outlook**, y completar:
    - **Nombre de la integración**, obligatorio;
    - **Descripción**, opcional (si se rellena, al menos 10 caracteres);
@@ -31,7 +31,7 @@ La plataforma pide permiso para leer y gestionar el correo, porque al abrir un c
 
 ## IMAP
 
-1. Ir a **Configuración → Conectores** → **Agregar integración** → **Email** → **IMAP**.
+1. Ir a **Configuración → Conectores** → **Añadir integración** → **Email** → **IMAP**.
 2. Completar **Conectar cuenta de correo IMAP**:
 
    | Campo | Descripción |

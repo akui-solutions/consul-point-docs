@@ -16,7 +16,7 @@ En **Configuración → Usuarios** se gestionan las personas que tienen acceso a
 
 ## La lista
 
-Cada persona aparece con su **Nombre**, **Correo electrónico**, **Rol**, **Estado** y **Acciones**. El campo **Buscar por nombre o apellido** filtra la lista.
+Cada persona aparece con su **Nombre**, **Correo electrónico**, **Rol**, **Estado** y **Acciones**. El campo **Buscar por nombre o correo** filtra la lista.
 
 | Estado | Significado |
 |---|---|
@@ -31,7 +31,7 @@ Cada persona aparece con su **Nombre**, **Correo electrónico**, **Rol**, **Esta
 2. Rellenar los cuatro campos, todos obligatorios:
    - **Nombre** y **Apellidos**: entre 2 y 64 caracteres, solo letras y espacios.
    - **Correo electrónico**.
-   - **Seleccione rol**: debajo se muestra la descripción del rol elegido. Ver [Roles](/organizacion/roles).
+   - **Selecciona un rol**: debajo se muestra la descripción del rol elegido. Ver [Roles](/organizacion/roles).
 3. Pulsar **Enviar invitación**.
 
 <Screenshot src="/img/configuracion/invitar-usuario.png" alt="Diálogo Invitar nuevo usuario" caption="Invitar nuevo usuario" maxWidth={560} />

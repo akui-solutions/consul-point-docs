@@ -26,7 +26,7 @@ La ventana se cierra y el progreso se sigue en una bandeja en la esquina de la p
 | **Subido** | Terminado |
 | **Supera el tamaño máximo** | El archivo pasa de 150 MB |
 | **Formato no admitido** | El tipo de archivo no se acepta |
-| **No se pudo subir** | Otro error. Se puede **Reintentar** desde la bandeja |
+| **No se ha podido subir** | Otro error. Se puede **Reintentar** desde la bandeja |
 | **Cancelado** | Se canceló desde la bandeja |
 
 Si ya existe un archivo con el mismo nombre en la carpeta, el nuevo se guarda con un número al final, por ejemplo `manual (1).pdf`.
@@ -43,9 +43,12 @@ Si ya existe un archivo con el mismo nombre en la carpeta, el nuevo se guarda co
 |---|---|---|
 | PDF | `.pdf` | Sí |
 | Word | `.docx` | Sí |
-| Excel | `.xlsx`, `.xls` | Sí |
-| Texto | `.txt` | Sí |
+| PowerPoint | `.pptx` | Sí |
+| Excel | `.xlsx` | Sí |
+| CSV | `.csv` | Sí |
 | Markdown | `.md` | Sí |
+| Word y Excel antiguos | `.doc`, `.xls` | No. Se guardan, pero conviene convertirlos a `.docx` o `.xlsx` para que los agentes los lean |
+| Texto | `.txt` | No. Se guarda; para que los agentes lo lean, conviene guardarlo como `.md` |
 | Imágenes | `.png`, `.jpg`, `.jpeg` | No. Se guardan, pero los agentes no leen imágenes sueltas |
 
 Las carpetas de [Extracción inteligente](/centro-de-conocimiento/extraccion-inteligente) admiten PDF, imágenes y Markdown. Las carpetas [Multimedia](/centro-de-conocimiento/multimedia) no admiten archivos: trabajan con enlaces de YouTube.

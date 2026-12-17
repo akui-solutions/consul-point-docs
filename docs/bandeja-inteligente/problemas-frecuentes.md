@@ -15,7 +15,7 @@ description: Soluciones a los problemas más habituales de la Bandeja Inteligent
 | No aparece el icono de la Bandeja Inteligente | El rol no tiene permiso sobre ella. Con los roles predeterminados, solo los administradores |
 | **No hay cuentas de correo conectadas** | Conectar una cuenta en **Configuración → Conectores**. Ver [Conectar una cuenta](/bandeja-inteligente/conectar-una-cuenta) |
 | No aparece una cuenta que sí está conectada | La cuenta es **Privada** y está asignada a otro usuario, o está inactiva |
-| **No se pudieron cargar los correos** | Falló la conexión con la cuenta. Pulsar **Reintentar** y, si persiste, revisar la cuenta en **Configuración → Conectores** |
+| **No se han podido cargar los correos** | Falló la conexión con la cuenta. Pulsar **Reintentar** y, si persiste, revisar la cuenta en **Configuración → Conectores** |
 | No se puede conectar una cuenta IMAP | **Probar conexión** debe dar **Conexión verificada**. Revisar el servidor, el puerto y, en Yahoo o iCloud, usar una contraseña de aplicación |
 | La Bandeja Inteligente no aparece dentro de un espacio de trabajo | Solo está disponible en la organización principal |
 

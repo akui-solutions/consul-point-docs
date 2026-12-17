@@ -30,7 +30,7 @@ En **Configuración → Conectores**, pulsar **Agregar integración → Telegram
 | **Descripción** | Opcional, hasta 500 caracteres |
 | **Token del bot** | Obligatorio. El que entregó @BotFather |
 
-Pulsar **Crear bot**. La plataforma comprueba el token con Telegram y deja el bot listo para recibir mensajes. Si el token no es válido, muestra **No se pudo crear el bot**.
+Pulsar **Crear bot**. La plataforma comprueba el token con Telegram y deja el bot listo para recibir mensajes. Si el token no es válido, muestra **No se ha podido crear el bot**.
 
 **2. Asignar agente**
 

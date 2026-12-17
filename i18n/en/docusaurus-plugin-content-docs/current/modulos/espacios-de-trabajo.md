@@ -40,7 +40,7 @@ The list shows each workspace's **Name**, **Description**, **Admin**, **Status**
 
 ## Create a workspace {#crear-un-espacio}
 
-1. Click **Add Workspace**.
+1. Click **Create workspace**.
 2. Fill in the **Create workspace** window:
 
    | Field | Description |

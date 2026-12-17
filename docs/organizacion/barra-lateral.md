@@ -20,7 +20,7 @@ En **Configuración → Barra lateral** se eligen las [aplicaciones integradas](
 2. Buscar la aplicación y pulsar el botón para fijarla.
 3. Los administradores eligen además a quién se muestra:
    - **Solo para mí**: solo en su barra lateral (es la opción por defecto, y la única para quien no es administrador);
-   - **Para todos**: en la barra lateral de toda la organización.
+   - **Toda la organización**: en la barra lateral de toda la organización.
 
 En la lista, las fijadas para todos llevan la etiqueta **Global**. Cada persona ve las aplicaciones fijadas para todos más las suyas, **hasta 10** en total.
 

@@ -20,7 +20,7 @@ In **Settings → Sidebar** you choose the [integrated apps](/aplicaciones-integ
 2. Search for the app and click the button to pin it.
 3. Administrators also choose who sees it:
    - **Only for me**: only in their own sidebar (this is the default, and the only option for non-administrators);
-   - **For everyone**: in the sidebar of the whole organization.
+   - **Whole organization**: in the sidebar of the whole organization.
 
 In the list, apps pinned for everyone carry the **Global** label. Each person sees the apps pinned for everyone plus their own, **up to 10** in total.
 

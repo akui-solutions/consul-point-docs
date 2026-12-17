@@ -25,7 +25,7 @@ En **Configuración → Aplicaciones**, pulsar **Crear aplicación**.
 | **Tipo de aplicación** | **Extensión**, **Visualizador** o **Filtro**. Determina [dónde aparece](/aplicaciones-integradas/donde-aparecen) |
 | **Categorías** | Para clasificarla en los listados |
 | **Ruta de acceso** | Opcional. Identificador legible, en minúsculas con guiones |
-| **Visibilidad** | **Privado** o **Público** |
+| **Visibilidad** | **Privada** o **Pública** |
 | **Esquema de datos** | Opcional. La forma de los datos que la aplicación intercambia |
 | **Identidad visual** | Icono y colores, o una imagen |
 | **Primera versión** | Opcional. Si se adjunta el paquete al crear, se publica como `1.0.0` |

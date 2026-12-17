@@ -44,7 +44,7 @@ Reúne en un solo lugar lo que el agente puede hacer:
 
 ### Documentos
 
-Los documentos que se subieron al crear el agente, o con **Agregar documento**. Cada uno muestra si está **Vectorizado** (preparado para que el agente lo lea), **Sin vectorizar** o **Procesando**, y se puede volver a preparar o retirar.
+Los documentos que se subieron al crear el agente, o con **Añadir documento**. Cada uno muestra si está **Vectorizado** (preparado para que el agente lo lea), **Sin vectorizar** o **Procesando**, y se puede volver a preparar o retirar.
 
 Estos documentos son solo del agente. Los documentos compartidos entre varios agentes se gestionan en el [Centro de Conocimiento](/centro-de-conocimiento/conocimiento-de-los-agentes).
 

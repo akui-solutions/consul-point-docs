@@ -69,7 +69,7 @@ Un artículo eliminado no se recupera.
 
 ## En Inicio
 
-El carrusel **Artículo Destacado** de [Inicio](/modulos/inicio) muestra los 3 artículos más recientes, con su imagen, título y descripción. Al pulsar uno se abre completo.
+El bloque **Artículos y novedades** de [Inicio](/modulos/inicio) muestra los 3 artículos más recientes, con su imagen, título y descripción. Al pulsar uno se abre completo.
 
 ## En los espacios de trabajo
 

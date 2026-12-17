@@ -25,7 +25,7 @@ Any app, whatever its type, can be opened on its own page and pinned to the side
 | Place | Which apps it shows | What to set up |
 |---|---|---|
 | **App page** | All | Nothing. It opens with **Open** from the catalog or with **Open app** from **Settings → Apps** |
-| **Sidebar** | The pinned ones | **Settings → Sidebar → Pin item**. Visible **Only for me** or **For everyone** (this option, administrators only). Up to 10 items |
+| **Sidebar** | The pinned ones | **Settings → Sidebar → Pin item**. Visible **Only for me** or **Whole organization** (this option, administrators only). Up to 10 items |
 | **Home**, **My Applications** widget | Extensions | Nothing |
 | **Knowledge Hub folder**, side panel | Extensions assigned to the folder | In the folder, **Manage apps**. Up to 7 per folder |
 | **File preview**, **App view** tab | The folder's viewer | In the folder, turn on **Smart Extract** and choose **App (optional)**. One per folder |

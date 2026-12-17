@@ -73,6 +73,6 @@ Si el documento está disponible y el agente sigue sin usarlo, el problema suele
 
 | Estado | Solución |
 |---|---|
-| **No se pudo extraer** | En la vista previa del archivo, **Reintentar**. Si se repite, revisar la configuración del microagente |
+| **No se ha podido extraer** | En la vista previa del archivo, **Reintentar**. Si se repite, revisar la configuración del microagente |
 | **Extraídos con avisos** | Revisar **Ver problemas** y ajustar el esquema de datos o las instrucciones del microagente |
 | **Duplicado** | El contenido ya se extrajo de otro archivo de la carpeta. No requiere acción |

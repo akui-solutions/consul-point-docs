@@ -98,9 +98,9 @@ Algunos modelos más recientes ajustan su razonamiento por sí mismos e ignoran 
 
 ### Capacidades
 
-Lo que el agente puede hacer además de conversar: **funciones integradas** de la plataforma y [habilidades](/control/estudio/habilidades). Se eligen con **Agregar capacidad**, en una ventana con una sección para cada tipo. Las elegidas aparecen juntas, cada una con su etiqueta **Función** o **Habilidad**, y se guardan al crear el agente.
+Lo que el agente puede hacer además de conversar: **funciones integradas** de la plataforma y [habilidades](/control/estudio/habilidades). Se eligen con **Añadir capacidad**, en una ventana con una sección para cada tipo. Las elegidas aparecen juntas, cada una con su etiqueta **Función** o **Habilidad**, y se guardan al crear el agente.
 
-Quien no tiene acceso a las habilidades ve solo las funciones, con **Agregar función**.
+Quien no tiene acceso a las habilidades ve solo las funciones, con **Añadir función**.
 
 Esta sección solo aparece al crear el agente: después, las funciones y habilidades se cambian en la pestaña [Capacidades](/control/estudio/agentes#capacidades) del agente, y la memoria en su pestaña **Memoria**.
 
@@ -135,7 +135,7 @@ Solo para agentes.
 
 ### Documentos de conocimiento
 
-Opcional. Documentos propios del agente: PDF, DOCX, ODT o TXT, hasta 30 MB por archivo. También se pueden añadir después, desde la pestaña **Documentos** del agente.
+Opcional. Documentos propios del agente: PDF, Word (`.docx`), Excel (`.xlsx`), PowerPoint (`.pptx`) o Markdown, hasta 30 MB por archivo. También se pueden añadir después, desde la pestaña **Documentos** del agente.
 
 Para documentos que comparten varios agentes, o que mantiene otro equipo, es mejor usar carpetas del [Centro de Conocimiento](/centro-de-conocimiento/conocimiento-de-los-agentes).
 
