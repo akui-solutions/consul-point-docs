@@ -19,7 +19,7 @@ description: Soluciones a los problemas más habituales en Conversaciones de Con
 | No se puede cambiar de agente | **Cambiar agente** solo está disponible antes del primer mensaje. Después, abrir una conversación nueva |
 | Un mensaje queda marcado con **No enviado** | No se pudo enviar. **Reintentar** lo vuelve a enviar. Si no aparece **Reintentar**, el agente ya no está disponible: abrir una conversación nueva con otro agente |
 | No aparece **Búsqueda web**, **Adjuntar archivos** o **Dictar** | El agente no tiene esa función integrada. Se activa en el Estudio, en la pestaña **Capacidades** del agente |
-| **La respuesta se interrumpió** | Volver a enviar el mensaje |
+| **La respuesta se interrumpió** | Volver a enviar el mensaje. Si el modelo falló, la respuesta muestra el motivo: ver [Errores del modelo](#errores-del-modelo) |
 | **La ventana de contexto está casi llena** | Abrir una conversación nueva |
 | Los agentes dejan de responder | Se acabaron los créditos de la organización. Revisar el consumo |
 | Una imagen de la respuesta muestra **Imagen externa de…** | Viene de otro sitio web y no se carga sola. Pulsar **Mostrar** |
@@ -31,6 +31,21 @@ description: Soluciones a los problemas más habituales en Conversaciones de Con
 | **La memoria de los agentes no está disponible en este momento** | Intentarlo más tarde |
 | **Este agente tiene la memoria desactivada, así que no se puede editar** | Quien administra el agente la desactivó. Lo que recuerda se puede seguir viendo y borrar |
 
+## Errores del modelo
+
+Cuando el modelo del agente no puede responder, la respuesta indica por qué:
+
+| Mensaje | Qué hacer |
+|---|---|
+| **El proveedor recibió demasiadas solicitudes.** | Volver a intentarlo en unos minutos |
+| **El modelo tardó demasiado en responder.** o **No se ha podido contactar con el modelo.** | Volver a intentarlo |
+| **El proveedor del modelo no está disponible en este momento.** | Intentarlo más tarde |
+| **La conversación es demasiado larga para este modelo.** | Abrir una conversación nueva o reducir el contenido |
+| **Este modelo no admite las herramientas que usa el agente.** o **El modelo no admite una de las opciones configuradas en el agente.** | Quien administra el agente debe cambiar su modelo o sus capacidades en el [Estudio](/control/estudio/agentes) |
+| **El modelo no pudo autenticarse con su proveedor.** o **El modelo configurado no está disponible.** | Contactar con soporte |
+
+Si el agente usa un [modelo propio de la organización](/organizacion/proveedores-de-ia), el mensaje habla de ese modelo: la clave de API rechazada, un ID de modelo que el proveedor no reconoce o un servidor que no responde. Los administradores ven además **Revisar modelo**, que lleva a **Proveedores de IA**.
+
 ## Archivos
 
 | Síntoma | Causa y solución |
@@ -38,7 +53,7 @@ description: Soluciones a los problemas más habituales en Conversaciones de Con
 | Un archivo **no se puede adjuntar en esta conversación** | Su tipo no se admite en ese canal |
 | **Supera el tamaño permitido** | En conversaciones internas, hasta 10 MB por archivo |
 | No deja adjuntar más | Hasta 5 archivos por mensaje |
-| **Archivos no soportados por** un proveedor | El modelo del agente no lee ese tipo de archivo. Convertirlo a PDF o texto |
+| **Este modelo no admite el tipo de contenido enviado, por ejemplo imágenes o archivos.** | El modelo del agente no lee ese tipo de archivo. Convertirlo a PDF o texto, o usar un agente con otro modelo |
 
 ## Conversaciones
 

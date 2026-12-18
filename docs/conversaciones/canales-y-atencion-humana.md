@@ -99,7 +99,9 @@ Un bot de Telegram conectado también se puede añadir a un grupo. Cada grupo es
 
 Si el agente tiene [memoria](/control/estudio/memoria), recuerda lo relevante de cada contacto de WhatsApp, Telegram o una aplicación externa: su nombre, su idioma, sus pedidos anteriores y lo que quedó pendiente. Lo usa cada vez que el contacto le escribe.
 
-Los administradores pueden consultarla desde la conversación: en **Más opciones**, **Memoria del agente**, o en **Detalles de la conversación**, **Ver lo que recuerda**. La ventana **Qué recuerda de este contacto** muestra el texto y la fecha de la última actualización.
+Los administradores pueden consultarla desde la conversación: en **Más opciones**, **Memoria del agente**, en **Detalles de la conversación**, **Ver lo que recuerda**, o pulsando la marca de memoria de una respuesta, que nombra al contacto. También desde su ficha en Contactos, en la pestaña [Actividad](/modulos/contactos#actividad). La ventana **Qué recuerda de este contacto** muestra el texto y la fecha de la última actualización.
+
+Si el agente no pudo guardar algo, la marca de la respuesta (**Memoria llena** o **Memoria sin actualizar**) explica el motivo al pasar sobre ella, y la ventana de la memoria lo repite.
 
 **Borrar memoria** hace que el agente olvide todo lo que guardó del contacto y empiece de cero en su próxima conversación. No se puede deshacer. La memoria de un contacto no se puede editar.
 

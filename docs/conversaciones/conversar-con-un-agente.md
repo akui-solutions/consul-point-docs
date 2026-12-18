@@ -15,7 +15,7 @@ Cómo iniciar una conversación, escribir, adjuntar archivos, usar las herramien
 Al entrar en Conversaciones, o al pulsar **Nueva conversación** en la lista, aparece la pantalla de inicio: **Hola, …** e **Inicia una nueva conversación**.
 
 1. En **Canal de conversación**, dejar **Conversación interna**. **WhatsApp** y **Telegram** inician una conversación con un contacto externo; ver [Canales y atención humana](/conversaciones/canales-y-atencion-humana#iniciar-una-conversación-por-whatsapp-o-telegram).
-2. En **¿Con qué agente quieres hablar?**, pulsar la tarjeta de un agente, con su nombre y su descripción. **Ver todos los agentes** abre un buscador con todos los agentes a los que se tiene acceso.
+2. En **¿Con qué agente quieres hablar?**, pulsar la tarjeta de un agente, con su nombre y su descripción. **Ver todos los agentes** abre **Seleccionar agente**, con un buscador y las tarjetas de todos los agentes a los que se tiene acceso.
 3. Escribir la primera pregunta, o pulsar una de las **Ideas para empezar** que ofrece el agente (**Ver más ideas** muestra el resto).
 
 Hasta enviar el primer mensaje, **Cambiar agente** vuelve a la lista de agentes. Al enviarlo, el agente queda fijado: para hablar con otro se abre una conversación nueva.

@@ -19,7 +19,7 @@ description: Solutions to the most common issues in ConsulPoint Conversations.
 | You cannot switch agents | **Change agent** is only available before the first message. After that, open a new conversation |
 | A message is marked **Not sent** | It couldn't be sent. **Retry** sends it again. If **Retry** doesn't appear, the agent is no longer available: open a new conversation with another agent |
 | **Web search**, **Attach files** or **Dictate** does not appear | The agent does not have that built-in function. It is turned on in Studio, in the agent's **Capabilities** tab |
-| **The response was interrupted** | Send the message again |
+| **The response was interrupted** | Send the message again. If the model failed, the answer shows why: see [Model errors](#errores-del-modelo) |
 | **Context window is almost full** | Open a new conversation |
 | Agents stop answering | The organization has run out of credits. Check the usage |
 | An image in the answer shows **External image from…** | It comes from another website and doesn't load on its own. Click **Show** |
@@ -31,6 +31,21 @@ description: Solutions to the most common issues in ConsulPoint Conversations.
 | **Agent memory isn't available right now** | Try again later |
 | **This agent has memory turned off, so it can't be edited** | Whoever manages the agent turned it off. You can still see and delete what it remembers |
 
+## Model errors {#errores-del-modelo}
+
+When the agent's model can't answer, the response says why:
+
+| Message | What to do |
+|---|---|
+| **The provider received too many requests.** | Try again in a few minutes |
+| **The model took too long to respond.** or **Couldn't reach the model.** | Try again |
+| **The model's provider is unavailable right now.** | Try again later |
+| **The conversation is too long for this model.** | Open a new conversation or reduce the content |
+| **This model doesn't support the tools the agent uses.** or **The model doesn't support one of the options configured in the agent.** | Whoever manages the agent must change its model or its capabilities in [Studio](/control/estudio/agentes) |
+| **The model couldn't authenticate with its provider.** or **The configured model is not available.** | Contact support |
+
+If the agent uses [your organization's own model](/organizacion/proveedores-de-ia), the message refers to that model: a rejected API key, a model ID the provider doesn't recognize or a server that doesn't respond. Administrators also see **Review model**, which takes them to **AI Providers**.
+
 ## Files {#archivos}
 
 | Symptom | Cause and solution |
@@ -38,7 +53,7 @@ description: Solutions to the most common issues in ConsulPoint Conversations.
 | A file **can't be attached in this conversation** | Its type is not supported in that channel |
 | **Is larger than allowed** | In internal conversations, up to 10 MB per file |
 | It won't let you attach more | Up to 5 files per message |
-| **Files not supported by** a provider | The agent's model cannot read that file type. Convert it to PDF or text |
+| **This model doesn't support the type of content sent, such as images or files.** | The agent's model cannot read that file type. Convert it to PDF or text, or use an agent with another model |
 
 ## Conversations {#conversaciones}
 

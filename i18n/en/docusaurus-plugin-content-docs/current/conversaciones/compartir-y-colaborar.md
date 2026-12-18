@@ -51,10 +51,10 @@ Clicking the conversation title opens its details:
 
 | Section | Content |
 |---|---|
-| **Agent Information** | Its model, its **Capabilities**, **Specialists** and **Connectors**. If the agent is no longer available, it says so |
+| **Agent Information** | Its model; its **Capabilities**, with the built-in functions and [skills](/control/estudio/habilidades) together in one list; **Specialists** and **Connectors**. If the agent has memory, the list offers **What it remembers about you** (or **See what it remembers**, in channel conversations). If the agent is no longer available, it says so |
 | **Conversation Information** | Type, channel, participants, who created it and when. In a Telegram group, also the **Group name** |
 | **Contact information** | In channel conversations: the number or identifier and the linked contact. **View contact** only appears with permission to view **Contacts**. It doesn't appear in Telegram groups |
-| **Files shared in this conversation** | The attached files, to download them |
+| **Shared files** | The attached files, to download them |
 
 ## Deleting a conversation {#eliminar-una-conversación}
 
