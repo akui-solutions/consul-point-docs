@@ -78,7 +78,7 @@ Read the invoice and return the supplier, their tax ID, the issue date, the invo
 
 ### Mail Reader {#lector-de-correo}
 
-It reads the emails a [Smart Inbox rule](/bandeja-inteligente/reglas-de-correo) captures and saves the result to the rule's folder. The **Result** is chosen when it is created and stays fixed:
+It reads the emails a [Smart Inbox rule](/bandeja-inteligente/reglas-de-correo) captures, and their attachments too if the rule says so, and saves the result to the rule's folder. In the rule, you choose it in the **Extractor** field. The **Result** is chosen when it is created and stays fixed:
 
 | Result | What it saves | Schema step |
 |---|---|---|

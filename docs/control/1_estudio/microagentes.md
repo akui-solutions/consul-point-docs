@@ -78,7 +78,7 @@ Lee la factura y devuelve el proveedor, su NIF, la fecha de emisión, el número
 
 ### Lector de correo
 
-Lee los correos que captura una [regla de la Bandeja Inteligente](/bandeja-inteligente/reglas-de-correo) y guarda el resultado en la carpeta de la regla. Al crearlo se elige el **Resultado**, que queda fijo:
+Lee los correos que captura una [regla de la Bandeja Inteligente](/bandeja-inteligente/reglas-de-correo), y si la regla lo indica también sus adjuntos, y guarda el resultado en la carpeta de la regla. En la regla se elige en el campo **Extractor**. Al crearlo se elige el **Resultado**, que queda fijo:
 
 | Resultado | Qué guarda | Paso de esquema |
 |---|---|---|
