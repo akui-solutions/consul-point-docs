@@ -23,28 +23,64 @@ El módulo tiene dos pestañas:
 | **Personas** | Nombre, correo, teléfono, entidad, tipos de contacto, etiquetas y responsable. Las personas que también son usuarios de la plataforma llevan la marca **Usuario** | Búsqueda por nombre, correo o teléfono; **Tipo de contacto**, **Entidad**, **Responsable**, **Tipo de ficha** (**Usuarios** o **Contactos**) y **Etiqueta** |
 | **Entidades** | Nombre legal, CIF, número de miembros, tipos de contacto, etiquetas y responsable | Búsqueda por nombre legal, nombre comercial o CIF; **Tipo de contacto**, **Responsable** y **Etiqueta** |
 
+Si hay filtros que no caben en la barra, **Más filtros** muestra el resto. Si un filtro no encuentra nada, la tabla ofrece limpiarlos.
+
+En cada tabla, **Columnas** elige qué columnas se ven y **Densidad** cambia entre **Cómoda** y **Compacta**. La elección se guarda en el navegador, para cada tabla. En el teléfono, las columnas se ajustan solas al tamaño de la pantalla.
+
 Los tipos de contacto y las etiquetas se gestionan en Configuración. Ver [Tipos de contacto](/organizacion/tipos-de-contacto) y [Etiquetas](/organizacion/etiquetas).
 
 ## Crear un contacto
 
-**Crear** ofrece tres opciones:
+**Crear** ofrece tres opciones. Solo aparece con permiso para crear en **Contactos**.
 
 - **Nuevo contacto**: una persona. Basta con el nombre o los apellidos; además se pueden añadir documento, entidades, datos de contacto (correo, teléfono, WhatsApp, Telegram…), direcciones, tipos de contacto, etiquetas, responsable y notas.
-- **Desde un usuario**: crea la ficha a partir de un usuario de la plataforma.
-- **Nueva entidad**: una empresa u organización, a la que después se asocian personas.
+- **Contacto desde usuario**: crea la ficha a partir de un usuario de la plataforma.
+- **Nueva entidad**: una empresa u organización, a la que después se vinculan personas.
 
 Al crear un contacto, si se parece a otro ya existente, la plataforma avisa con **Es posible que ya exista**.
 
 ## La ficha
 
-Al abrir un contacto se ven dos pestañas:
+Al abrir un contacto se ven tres pestañas: **Datos**, **Actividad** e **Historial**. La cabecera muestra su nombre, **Editar contacto** y, en el menú de más acciones, **Eliminar**. Al eliminar un contacto también se borra lo que los agentes recuerdan de esa persona.
 
-- **Datos**: documento, responsable, tipos de contacto y etiquetas; datos de contacto; canales de mensajería; entidades a las que pertenece; direcciones y notas. Cada bloque se edita por separado.
-- **Actividad**: las conversaciones del contacto, con su canal (**Interno**, **WhatsApp**, **Telegram** o **Aplicación externa**; **Telegram · Grupo** si es un grupo) y su estado (**Pendiente**, **En atención** o **Resuelto**), y los equipos que lo atienden.
+### Datos
+
+Los datos se ordenan en tarjetas, en dos columnas:
+
+| Columna | Tarjetas |
+|---|---|
+| Izquierda | **Información general** (documento, tipos de contacto, etiquetas y responsable), **Canales de mensajería** (cada canal con su número de conversaciones y su última actividad), **Entidades** a las que pertenece, con su puesto, y **Equipos**, si el contacto es un usuario de la plataforma |
+| Derecha | **Datos de contacto**, **Direcciones** y **Notas** |
+
+Cada tarjeta se edita por separado. Una tarjeta vacía lo indica en una línea y ofrece **Añadir**. En **Entidades**, **Añadir entidad** vincula otra, y el menú de cada una ofrece **Editar relación** y **Desvincular**: ni el contacto ni la entidad se borran. Para editar hace falta permiso de edición sobre **Contactos**.
 
 <Screenshot src="/img/contactos/ficha.png" alt="Ficha de un contacto" caption="Ficha de un contacto → Datos" />
 
-La ficha de una entidad muestra sus **Datos** y sus **Miembros**. Al eliminar una entidad, sus personas siguen existiendo.
+### Actividad
+
+- **Conversaciones**: las del contacto en todos los canales, de 10 en 10 (**Cargar más**). Cada una muestra su canal (**Interno**, **WhatsApp**, **Telegram** o **Aplicación externa**; **Telegram · Grupo** si es un grupo), el agente que la atendió, la fecha y el estado (**Pendiente**, **En atención** o **Resuelta**).
+- **Memoria de agentes**, solo para administradores: los agentes con [memoria](/control/estudio/memoria) que atendieron al contacto, por canal. Cada uno indica **Con datos** o **Sin datos**, la fecha de la última actualización y, si el agente se desactivó o se retiró, **Desactivado**. Al abrir uno se ve lo que ese agente recuerda del contacto, y **Borrar memoria** lo borra después de confirmar. Lo que recuerda un agente se borra solo tras mucho tiempo sin mensajes con él.
+
+<Screenshot src="/img/contactos/ficha-actividad.png" alt="Pestaña Actividad de la ficha de un contacto" caption="Ficha de un contacto → Actividad" />
+
+### Historial
+
+Los cambios que hicieron las [aplicaciones integradas](/aplicaciones-integradas) en el contacto, del más reciente al más antiguo: **Creado desde "…"** o **Actualizado desde "…"**, quién lo hizo (**Por …**), cuándo y qué cambió (nombre, datos de contacto, **Tipos de contacto añadidos** o **quitados**, **Etiquetas añadidas** o **quitadas**). Las ediciones hechas a mano en la ficha no aparecen aquí.
+
+<Screenshot src="/img/contactos/ficha-historial.png" alt="Pestaña Historial de la ficha de un contacto" caption="Ficha de un contacto → Historial" />
+
+Las aplicaciones solo completan los datos que estaban vacíos y solo asignan los tipos de contacto y las etiquetas que la organización les permite. Ver [Tipos de contacto y etiquetas](/aplicaciones-integradas/administrar#tipos-de-contacto-y-etiquetas).
+
+### La ficha de una entidad
+
+Tiene dos pestañas:
+
+- **Datos**: **Información general** a la izquierda, y sus datos de contacto, direcciones y notas a la derecha.
+- **Miembros**: una tabla con los contactos vinculados y su puesto, con búsqueda. El nombre de cada uno abre su ficha. Con permiso de edición, **Vincular contacto** añade uno, y el menú de cada fila ofrece **Editar puesto** y **Desvincular**: ni el contacto ni la entidad se borran.
+
+<Screenshot src="/img/contactos/entidad-miembros.png" alt="Pestaña Miembros de la ficha de una entidad" caption="Ficha de una entidad → Miembros" />
+
+Al eliminar una entidad, sus personas siguen existiendo.
 
 ## Contactos y conversaciones
 

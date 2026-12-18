@@ -28,8 +28,12 @@ Pulsar **Nuevo tipo** y completar:
 | Campo | Contenido |
 |---|---|
 | **Nombre** | Obligatorio, hasta 100 caracteres, sin repetir el de otro tipo |
-| **Color** | El color con el que se muestra |
-| **Orden** | Posición en la lista, de menor a mayor |
+| **Color** | Uno de la paleta o un **Color personalizado**. Identifica el tipo en los listados y las fichas |
+| **Ubicación en la lista** | En **Más opciones**: **Antes de "…"** otro tipo o **Al final**. Así aparece en los selectores y en la tabla |
+
+La **Vista previa** muestra cómo se verá el tipo. **Crear tipo** lo guarda. Los tipos propios se editan desde el menú de su fila, con los mismos campos.
+
+La tabla muestra el **Nombre**, la **Vista previa** y el **Origen** de cada tipo.
 
 ## Eliminar un tipo
 
