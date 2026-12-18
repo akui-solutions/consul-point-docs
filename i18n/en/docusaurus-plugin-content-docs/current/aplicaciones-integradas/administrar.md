@@ -109,7 +109,7 @@ To set up a connection:
 
 Access details are stored encrypted and are never shown again. When editing them, leaving the fields empty keeps the saved ones. **Disconnect**, in the **⋮** menu, deletes the access details and the app can no longer use the service.
 
-Setting up and testing require update permission on **Apps**; disconnecting requires delete permission. In custom apps, **Add connection** also declares a new service. See [Calling the API](/aplicaciones-integradas/desarrollar/api-y-sesion).
+Setting up and testing require update permission on **Apps**; disconnecting requires delete permission. In custom apps, **Add connection** also declares a new service. See [External connections](/aplicaciones-integradas/desarrollar/conexiones-externas).
 
 :::warning Changing a connection's definition
 Changing the authentication method, the address or the key header of a custom connection deletes the saved access details. The dialog asks you to confirm with **Save and delete access details**.

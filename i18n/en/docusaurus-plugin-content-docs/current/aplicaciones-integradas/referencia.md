@@ -3,7 +3,7 @@ id: referencia
 title: Reference
 sidebar_label: Technical reference
 sidebar_position: 7
-description: Technical reference for ConsulPoint integrated apps. Context parameters, messages, API paths, limits and response codes.
+description: Technical reference for ConsulPoint integrated apps. Context parameters, messages, API paths, external connections, limits and response codes.
 ---
 
 # Reference
@@ -24,6 +24,8 @@ Lookup tables for developers. Each topic is explained on its own page; here you 
 | `id` | File preview | Extraction identifier |
 | `chatId` | Conversations | Conversation identifier |
 | `aiResponseEnabled` | Conversations | `"true"` · `"false"` |
+| `contactId` | Conversations, if a contact is linked | Contact identifier |
+| `lastMessageAt` | Conversations, if there are messages | Date of the last message (ISO 8601) |
 
 ## Messages to the platform {#mensajes-hacia-la-plataforma}
 
@@ -32,9 +34,11 @@ All of them carry `source: 'aku-iframe'` and are sent with target `'*'`.
 | `type` | Fields | Response |
 |---|---|---|
 | `INVALIDATE_TAGS` | `api`, `tags[]` | — |
-| `NAVIGATE` | `path` | — |
+| `NAVIGATE` | `path`: under `/smart-inbox`, `/contacts`, `/conversations` or `/knowledge-hub` | — |
+| `OPEN_APP_SETTINGS` | `section` (optional): `connections` | — |
 | `OPEN_URL` | `url` (`https` only) | `OPEN_URL_RESULT` |
 | `PREVIEW_EMAIL` | `integrationId`, `messageId` | `PREVIEW_EMAIL_RESULT` |
+| `CREATE_CONTACT` | `requestId`, `prefill` (`firstName`, `lastName`, `phone`, `email`) | `CREATE_CONTACT_RESULT` |
 | `INSERT_MESSAGE_TEXT` | `chatId`, `text` | — |
 | `REFRESH_SESSION` | — | `SESSION_REFRESHED` · `SESSION_REFRESH_FAILED` |
 
@@ -46,6 +50,9 @@ All of them carry `source: 'aku-iframe'` and are sent with target `'*'`.
 | `conversations` | Conversations changed |
 | `applications` | The list of apps changed |
 | `dashboard` | The Home widgets changed |
+| `studio` · `agentContent` | Studio agents changed |
+| `workspaces` | Workspaces changed |
+| `posts` | Articles or news changed |
 | `users` · `roles` · `organization` | Users, roles or organization data changed |
 | `notifications` | Notifications were generated |
 
@@ -59,7 +66,10 @@ All of them carry `source: 'aku-parent'`.
 | `SESSION_REFRESH_FAILED` | — | The session could not be renewed |
 | `OPEN_URL_RESULT` | `ok`, `reason` | After `OPEN_URL` |
 | `PREVIEW_EMAIL_RESULT` | `ok`, `reason` | After `PREVIEW_EMAIL` |
+| `CREATE_CONTACT_RESULT` | `requestId`, `status` (`opened` · `created` · `cancelled` · `rejected`), `contact`, `reason` | After `CREATE_CONTACT`, several times |
 | `CHAT_AI_RESPONSE_STATUS` | `chatId`, `aiResponseEnabled` | When the conversation's automatic replies are turned on or off |
+| `CHAT_CONTACT` | `chatId`, `contactId` | On load and when the contact linked to the conversation changes |
+| `CHAT_ACTIVITY` | `chatId`, `lastMessageAt` | On load and with each new message in the conversation |
 
 In responses, `ok: true` means the platform accepted the request; `ok: false` with `reason: 'invalid'` means the data was not valid.
 
@@ -71,17 +81,26 @@ All are relative to `apiBaseUrl` and require the `Authorization` and `X-Mini-App
 |---|---|---|
 | `GET /mini-apps/v2/{miniAppId}/session` | Identity of the person using the app | — |
 | `…/mini-apps/{miniAppId}/models/{name}/data` | Own records | — |
+| `POST …/data/query` · `POST …/data/count` | Search and count own records | — |
 | `GET` · `POST /mini-app-runtime/activity` | Activity | — |
+| `GET /mini-app-runtime/pack-resources` | Resources installed with the app | — |
+| `GET /mini-app-runtime/external-connections` | External connections and their status | — |
+| `POST /mini-app-runtime/external-connections/{key}/requests` | Request a call to an external service | — |
+| `GET /mini-app-runtime/external-connections/requests[/{id}]` · `POST …/requests/{id}/retry` | History, status and retry of calls | — |
 | `GET /knowledge-hub/directories/own` · `/shared` | Folders | Knowledge Hub |
-| `GET /knowledge-hub-api/documents/{folderId}/extractions` | Extractions of a folder | Knowledge Hub |
+| `GET /knowledge-hub-api/documents/{folderId}/extractions` | Extractions of a folder, with or without subfolders | Knowledge Hub |
 | `GET /knowledge-hub/documents/{folderId}/files/{fileId}` | Temporary link to a file | Knowledge Hub |
 | `POST /knowledge-hub/documents/{folderId}/files` | Upload files | Knowledge Hub |
 | `GET /inbox/integrations` | Connected email accounts | Smart Inbox |
 | `GET` · `PUT` · `DELETE /inbox/filter-rules/{id}` · `POST /inbox/{integrationId}/filter-rules` | Rules that save emails to a folder | Smart Inbox |
 | `GET` · `POST /inbox/filter-rules/{id}/process` | Process a rule's emails and check the progress | Smart Inbox |
-| `GET /consult-point/chat-ai/{chatId}/analysis` | Analysis of a conversation | Conversations |
-| `GET /contacts` · `/contacts/{id}` | People | Contacts |
-| `GET /companies` · `/companies/{id}` · `/companies/{id}/members` | Companies | Contacts |
+| `GET /consult-point/chat-ai/{chatId}/analysis` | Analysis of a conversation | Conversations (read) |
+| `POST /consult-point/chat-ai/{chatId}/analysis/regenerate` | Regenerate the analysis | Conversations (create) |
+| `GET /contacts` · `/contacts/{id}` · `/contacts/{id}/image` | People | Contacts |
+| `POST /contacts/mini-app/upsert` | Create or update people by phone number | Contacts (read, and create or update) |
+| `GET /contacts/mini-app/allowed-options` | Tags and contact types it can assign | Contacts |
+| `GET /companies` · `/companies/{id}` · `/companies/{id}/members` · `/companies/{id}/image` | Companies | Contacts |
+| `GET /users` · `/users/{id}` | The organization's users | Users |
 
 ## Limits {#límites}
 
@@ -92,7 +111,15 @@ All are relative to `apiBaseUrl` and require the `Authorization` and `X-Mini-App
 | ZIP package | 50 MB · 10 MB per file · 2,000 files |
 | File upload | 150 MB per file · 6 per request |
 | Extractions per page | 100 |
+| Extractions with subfolders | 200 folders · 20,000 extractions |
 | Own records per page | 500 (25 by default) |
+| Conditions in a record search | 10 · 50 values in `in` · 100 characters in `contains` |
+| Record count | Stops at 10,000 |
+| Contacts per create or update request | 100 |
+| Calls to external services | 50 pending per app · 200 per organization · 60 per minute |
+| Body of a call to an external service | 1 MB as JSON · 10 files of 10 MB, 25 MB in total |
+| Manual retries of a call | 3 |
+| Messages to the platform | 30 per second |
 | Activity per query | 100 |
 | Apps per folder | 7 |
 | Pinned items in the sidebar | 10 |
@@ -103,13 +130,13 @@ All are relative to `apiBaseUrl` and require the `Authorization` and `X-Mini-App
 | Code | Usual meaning | What to do |
 |---|---|---|
 | `401` | The session expired | Renew it and repeat the request once |
-| `403` | A permission is missing, or the path is not open to apps | Show the feature as unavailable |
-| `404` | The resource does not exist or does not belong to the organization | Treat it as nonexistent |
-| `409` | Someone else modified the record | Read it again and retry |
-| `413` | The file exceeds the allowed size | Warn before sending |
+| `400` | Invalid data. With `code`, the specific cause | Fix the request; retrying it unchanged doesn't help |
+| `403` | A permission is missing, the path is not open to apps or the record has limited access (`MINI_APP_RECORD_ACCESS_DENIED`) | Show the feature as unavailable |
+| `404` | The resource does not exist, does not belong to the organization or the person has no access to it | Treat it as nonexistent |
+| `409` | Depending on `code`: someone else modified the record (`MINI_APP_RECORD_CONFLICT`), the model's schema has an error (`MODEL_SCHEMA_UNUSABLE`) or the external connection isn't ready (`failureCode`) | Read it again and retry only in the first case |
+| `413` | The file or the body exceeds the allowed size | Warn before sending |
 | `422` | The record does not match the model's schema | Fix the fields listed |
-| `429` | Too many requests | Wait and retry |
+| `429` | Too many requests. On external connections, the `Retry-After` header says how long to wait | Wait and retry |
+| `503` | A call to an external service couldn't be queued | Retry in a few seconds |
 
-:::info Resources in the Permissions tab
-**Schema Library** appears in the list of resources, but it offers no paths for apps.
-:::
+The response codes for each topic are in [Own data](/aplicaciones-integradas/desarrollar/datos-propios#respuestas-que-conviene-manejar) and [External connections](/aplicaciones-integradas/desarrollar/conexiones-externas#respuestas-y-fallos).

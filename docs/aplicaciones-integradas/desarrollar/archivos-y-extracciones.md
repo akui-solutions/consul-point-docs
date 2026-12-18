@@ -30,7 +30,17 @@ Los datos extraídos de los documentos de una carpeta se consultan por páginas:
 GET /knowledge-hub-api/documents/{folderId}/extractions?page=1&limit=100
 ```
 
-El máximo es 100 por página. Cada extracción trae los datos del documento y el resultado con la forma definida en el esquema de datos de la carpeta.
+El máximo es 100 por página, de la más reciente a la más antigua. Cada extracción trae los datos del documento y el resultado con la forma definida en el esquema de datos de la carpeta.
+
+| Parámetro | Para qué |
+|---|---|
+| `includeSubfolders=true` | Incluir también las extracciones de todas las subcarpetas. El total y las páginas cubren el conjunto |
+| `receivedFrom` | Solo los correos recibidos desde esa fecha, incluida |
+| `receivedTo` | Solo los correos recibidos antes de esa fecha, no incluida |
+
+Las fechas se escriben como `2026-12-01` (medianoche UTC) o con hora y zona, como `2026-12-01T00:00:00+01:00`. Con un filtro de fecha, la lista se ordena por la fecha de recepción del correo y quedan fuera las extracciones que no vienen de un correo.
+
+Con subcarpetas, la consulta admite hasta 200 carpetas y 20.000 extracciones en total. Si se supera alguno, responde `400`: hay que elegir una carpeta más concreta o acotar por fechas.
 
 ## Obtener un archivo
 

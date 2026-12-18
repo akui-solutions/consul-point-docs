@@ -59,6 +59,8 @@ This is the test that counts. The shortest loop is with a **Custom** app:
 
 Every change requires publishing a new version.
 
+Keep the browser console open: resources or calls that the [content security](/aplicaciones-integradas/como-funcionan#seguridad-del-contenido) doesn't allow show up there as warnings.
+
 ## Checklist {#lista-de-comprobación}
 
 **Behavior**
@@ -75,6 +77,8 @@ Every change requires publishing a new version.
 - [ ] External links open with `OPEN_URL`; there's no `window.open` and no unhandled new-tab links.
 - [ ] Internal navigation uses `#` routes and none of the app's own pages opens in a new tab.
 - [ ] After changing data, the platform is notified with `INVALIDATE_TAGS`.
+- [ ] External services are called through their [connections](/aplicaciones-integradas/desarrollar/conexiones-externas), and the app explains what to do if one isn't ready.
+- [ ] The console shows no content security warnings: no scripts, styles or images are loaded from other domains.
 
 **Security**
 

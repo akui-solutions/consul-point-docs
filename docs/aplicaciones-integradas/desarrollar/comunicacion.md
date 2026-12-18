@@ -3,7 +3,7 @@ id: comunicacion
 title: Comunicarse con la plataforma
 sidebar_label: Comunicarse con la plataforma
 sidebar_position: 6
-description: Mensajes que una aplicación integrada intercambia con ConsulPoint para actualizar datos, navegar, abrir enlaces o mostrar un correo.
+description: Mensajes que una aplicación integrada intercambia con ConsulPoint para actualizar datos, navegar, abrir enlaces, mostrar un correo, crear contactos o seguir la conversación abierta.
 ---
 
 # Comunicarse con la plataforma
@@ -46,8 +46,10 @@ No utilizar la dirección de la propia aplicación (`window.location.origin`) co
 |---|---|---|
 | `INVALIDATE_TAGS` | Avisar de que la aplicación cambió datos que la plataforma también muestra | — |
 | `NAVIGATE` | Abrir una página de ConsulPoint | — |
+| `OPEN_APP_SETTINGS` | Abrir la configuración de la propia aplicación | — |
 | `OPEN_URL` | Abrir un enlace externo en una pestaña nueva | `OPEN_URL_RESULT` |
 | `PREVIEW_EMAIL` | Mostrar un correo de la Bandeja Inteligente sobre la aplicación | `PREVIEW_EMAIL_RESULT` |
+| `CREATE_CONTACT` | Abrir el formulario de nuevo contacto de la plataforma | `CREATE_CONTACT_RESULT` |
 | `INSERT_MESSAGE_TEXT` | Escribir un texto en el cuadro de mensaje de la conversación abierta | — |
 | `REFRESH_SESSION` | Renovar la sesión | `SESSION_REFRESHED` · `SESSION_REFRESH_FAILED` |
 
@@ -69,7 +71,17 @@ sendToPlatform({
 sendToPlatform({ type: 'NAVIGATE', path: '/contacts/<id>' });
 ```
 
-Solo se siguen las rutas permitidas: la Bandeja Inteligente (`/smart-inbox`) y Contactos (`/contacts`). Al navegar, la aplicación se cierra.
+Solo se siguen las rutas que empiezan por la Bandeja Inteligente (`/smart-inbox`), Contactos (`/contacts`), Conversaciones (`/conversations`) o el Centro de Conocimiento (`/knowledge-hub`). Cualquier otra ruta se ignora. Al navegar, la aplicación se cierra. La página de destino comprueba el acceso de la persona como siempre.
+
+### Abrir la configuración de la aplicación
+
+```ts
+sendToPlatform({ type: 'OPEN_APP_SETTINGS', section: 'connections' });
+```
+
+Abre la aplicación en **Configuración → Aplicaciones**: con `section: 'connections'`, en la pestaña **Conexiones**; sin `section`, en **General**. Sirve, por ejemplo, para que una persona configure una [conexión externa](/aplicaciones-integradas/desarrollar/conexiones-externas) que no está lista. Al navegar, la aplicación se cierra.
+
+Quien no tiene acceso a **Aplicaciones** ve un aviso de acceso denegado, así que conviene ofrecer este botón con un texto que lo explique, por ejemplo «Pedir a un administrador que configure la conexión».
 
 ### Abrir un enlace externo
 
@@ -91,6 +103,34 @@ sendToPlatform({ type: 'PREVIEW_EMAIL', integrationId, messageId });
 
 La plataforma abre el correo en un panel sobre la aplicación, sin salir de ella.
 
+### Crear un contacto
+
+La aplicación puede abrir el formulario de nuevo contacto de ConsulPoint sobre ella misma, con los datos que ya conoce. La persona los revisa y decide si lo guarda.
+
+```ts
+sendToPlatform({
+  type: 'CREATE_CONTACT',
+  requestId: 'contacto-1',
+  prefill: { firstName: 'Laura', lastName: 'Méndez', phone: '+34600111222', email: 'laura.mendez@ejemplo.com' },
+});
+```
+
+| Campo | Contenido |
+|---|---|
+| `requestId` | Lo elige la aplicación: letras, números, `-` y `_`, hasta 64 caracteres. La respuesta lo repite |
+| `prefill` | Opcional. `firstName` y `lastName` (hasta 100 caracteres), `phone` (con prefijo internacional, por ejemplo `+34600111222`) y `email` |
+
+La plataforma responde con varios `CREATE_CONTACT_RESULT` con el mismo `requestId`:
+
+| `status` | Cuándo |
+|---|---|
+| `opened` | El formulario se abrió |
+| `created` | La persona guardó el contacto. Incluye `contact` con `id`, `name`, `phone` y `email` |
+| `cancelled` | La persona cerró el formulario sin guardar |
+| `rejected` | No se abrió. `reason`: `invalid` (datos no válidos), `forbidden` (la persona no puede crear contactos) o `busy` (ya hay un formulario abierto) |
+
+El contacto se crea con los permisos de la persona, no con los de la aplicación. Para crear o actualizar contactos sin formulario, ver [Llamar a la API](/aplicaciones-integradas/desarrollar/api-y-sesion#crear-y-actualizar-contactos).
+
 ### Escribir en la conversación
 
 Disponible cuando la aplicación se abre en el panel lateral de Conversaciones:
@@ -101,6 +141,24 @@ sendToPlatform({ type: 'INSERT_MESSAGE_TEXT', chatId, text: 'Texto sugerido' });
 
 El texto sustituye lo que hubiera en el cuadro de mensaje. La persona decide si lo envía.
 
+## Mensajes desde la plataforma
+
+Además de las respuestas, en el panel lateral de Conversaciones la plataforma avisa de los cambios de la conversación abierta sin recargar la aplicación:
+
+| Mensaje | Campos | Cuándo llega |
+|---|---|---|
+| `CHAT_AI_RESPONSE_STATUS` | `chatId`, `aiResponseEnabled` | Al activar o desactivar las respuestas automáticas |
+| `CHAT_CONTACT` | `chatId`, `contactId` | Al cargar la aplicación y cada vez que cambia el contacto vinculado. `contactId` es `null` si no hay ninguno |
+| `CHAT_ACTIVITY` | `chatId`, `lastMessageAt` | Al cargar la aplicación y con cada mensaje nuevo. `lastMessageAt` es una fecha ISO 8601, o `null` si no hay mensajes |
+
+```ts
+onPlatformMessage('CHAT_CONTACT', ({ chatId, contactId }) => {
+  if (chatId === getConfig().chatId) mostrarContacto(contactId);
+});
+```
+
+Conviene comprobar que `chatId` es el de la conversación que muestra la aplicación.
+
 ## Buenas prácticas
 
 :::tip Esperar con límite
@@ -108,5 +166,5 @@ Al esperar una respuesta, fijar un tiempo máximo y retirar la escucha cuando ll
 :::
 
 :::info Frecuencia
-La plataforma descarta los mensajes de una aplicación que envíe demasiados por segundo. No enviar mensajes en bucle.
+La plataforma descarta sin aviso los mensajes de una aplicación que envíe más de 30 por segundo. No enviar mensajes en bucle.
 :::

@@ -61,7 +61,8 @@ Al abrir una aplicación, la plataforma crea para ella una **sesión temporal**,
 
 - leer y guardar los datos para los que tenga permiso;
 - guardar registros propios en sus [modelos de datos](/aplicaciones-integradas/desarrollar/datos-propios);
-- pedir a la plataforma que actualice lo que muestra, abra una de sus páginas, abra un enlace externo o muestre un correo;
+- pedir a la plataforma que actualice lo que muestra, abra una de sus páginas o su propia configuración, abra un enlace externo, muestre un correo, abra el formulario de nuevo contacto o escriba en la conversación abierta;
+- comunicarse con servicios externos a través de sus [conexiones](/aplicaciones-integradas/desarrollar/conexiones-externas), sin conocer los datos de acceso de la organización;
 - registrar en la actividad quién hizo qué.
 
 ## Qué no puede hacer
@@ -70,6 +71,7 @@ Al abrir una aplicación, la plataforma crea para ella una **sesión temporal**,
 - usar datos para los que no tenga permiso, aunque la persona sí lo tenga;
 - actuar por encima del rol de la persona que la usa, con la excepción de **Contactos**, donde basta el permiso de la aplicación;
 - abrir ventanas o pestañas por su cuenta;
+- llamar directamente a servicios externos, salvo a los declarados como conexión sin credenciales;
 - funcionar fuera de ConsulPoint: abierta directamente en el navegador no recibe sesión.
 
 De forma conceptual:
@@ -83,3 +85,16 @@ Permisos de la aplicación
 :::warning Almacenamiento del navegador
 El almacenamiento del navegador sirve solo para preferencias de interfaz. Todas las aplicaciones integradas se sirven desde el mismo dominio, así que `localStorage`, `sessionStorage`, IndexedDB y las cookies son **compartidos con las demás aplicaciones**, también de otras organizaciones. Los datos que deban conservarse o protegerse se guardan en la plataforma, no en el navegador.
 :::
+
+## Seguridad del contenido
+
+Cada aplicación se sirve con una política de seguridad que limita desde dónde puede cargar archivos y a qué direcciones puede conectarse:
+
+| Se permite | Se bloquea o se avisa |
+|---|---|
+| Los archivos del propio paquete | Scripts, estilos e imágenes de otros dominios, como bibliotecas desde una CDN |
+| La API de ConsulPoint y el almacenamiento de archivos de la organización | Llamadas a servicios externos no declarados |
+| Google Fonts | Objetos incrustados (`<object>`, `<embed>`) |
+| Los servicios declarados como conexión **Sin credenciales** con **Dirección fija** | Registrar un *service worker* |
+
+Las cargas que no cumplen la política aparecen como avisos en la consola del navegador y pueden bloquearse. Por eso conviene incluir en el paquete todo lo que la aplicación necesita y [revisar la consola](/aplicaciones-integradas/desarrollar/probar#dentro-de-consulpoint) antes de publicar.
