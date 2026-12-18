@@ -59,3 +59,15 @@ The **Administrator** role has all permissions and cannot be edited.
 :::note Effective availability
 A permission only takes effect if the module is included in the organization's subscription. A person with permissions on a module the subscription does not include will not see it in the menu.
 :::
+
+## When a permission is missing {#cuando-falta-un-permiso}
+
+Buttons and menu options the role has no permission for do not appear. If an action still reaches the platform without permission, for example from a saved link, the **Access Denied** notice opens, with the error code and a link to contact support. **Return** closes it.
+
+Some rejections have their own notice instead of this one:
+
+| Reason | Notice |
+|---|---|
+| The organization has no active subscription | **An active subscription is required**. See [Credits and limits](/organizacion/creditos-y-limites#sin-suscripción-activa) |
+| The subscription's maximum was reached | **You've reached your subscription's limit**. See [Credits and limits](/organizacion/creditos-y-limites#límites-de-la-suscripción) |
+| The module is not included in the subscription | **This module is not available** |

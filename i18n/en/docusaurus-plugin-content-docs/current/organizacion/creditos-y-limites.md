@@ -24,7 +24,7 @@ A notice appears at the top of the platform depending on the situation:
 | The trial ended | **Your *name* trial has ended** |
 | The subscription expired | **Your *name* subscription has expired** |
 | During the grace days | **Your subscription expires on *date***: you can keep working as usual until then |
-| A subscription request is under review | **Your subscription request is under review** |
+| A subscription request is under review, including the renewal request the platform opens 7 days before the end of the period | **Your subscription request is under review** |
 
 Administrators see the **View subscriptions** button; everyone else is told to talk to an administrator.
 
@@ -52,7 +52,7 @@ Each subscription sets a maximum for resources such as users, roles, agents, con
 
 When you reach a maximum, only creating more is blocked; what already exists is kept. The platform shows **You've reached your subscription's limit**, with the **Upgrade subscription** option, which takes you to [Subscriptions](/organizacion/suscripcion#suscripciones). Before you reach it, administrators receive the **Limit almost reached** notice.
 
-You can see each resource's usage against its maximum in [Audit & Reports](/control/auditoria-y-reportes#límites).
+You can see each resource's usage against its maximum in [Subscription → My subscription → View details](/organizacion/suscripcion#detalles-de-la-suscripción), which flags the resources close to the limit or over it, and in [Audit & Reports](/control/auditoria-y-reportes#límites).
 
 ### Own models {#modelos-propios}
 

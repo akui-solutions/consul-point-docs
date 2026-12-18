@@ -32,7 +32,7 @@ Quien tiene acceso ve los datos de **toda la organización**, salvo **Mi consumo
 | **Créditos usados** | Los créditos ya usados del saldo activo |
 | **Porcentaje del saldo usado** | Qué parte del saldo activo se ha usado |
 
-El saldo activo es la suma de los [bonos de crédito](/organizacion/suscripcion#bonos-de-crédito) vigentes.
+El saldo activo es la suma de los [bonos de crédito](/organizacion/suscripcion#bonos-de-créditos) vigentes.
 
 ### Mi consumo
 

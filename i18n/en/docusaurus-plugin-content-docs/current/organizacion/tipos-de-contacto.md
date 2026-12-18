@@ -18,7 +18,7 @@ Types classify the people and entities in [Contacts](/modulos/contactos): **Clie
 
 | Origin | Types |
 |---|---|
-| **Built-in** | **Client**, **Lead**, **Supplier**, **Partner** and **Collaborator**. They are always available and cannot be edited or deleted |
+| **Built-in** | **Client**, **Lead**, **Supplier**, **Partner** and **Collaborator**. They are always available and cannot be edited or deleted: they show a padlock instead of the menu |
 | **Custom** | The ones your organization creates |
 
 ## Create a type {#crear-un-tipo}
@@ -37,4 +37,10 @@ The table shows each type's **Name**, **Preview** and **Origin**.
 
 ## Delete a type {#eliminar-un-tipo}
 
-You can use **Delete** even if the type is in use: the contacts and entities that had it lose it and keep their other types. If you later create a type with the same name, it is restored.
+**Delete**, from the row's menu, asks for confirmation. You can use it even if the type is in use: the contacts and entities that had it lose it and keep their other types. If you later create a type with the same name, it is restored.
+
+## Permissions {#permisos}
+
+Creating, editing and deleting types depends on the role's permissions on **Contacts**, and each button only appears with the matching permission.
+
+[Integrated apps](/aplicaciones-integradas) with permission on Contacts only assign the types your organization allows them. See [Contact types and tags](/aplicaciones-integradas/administrar#tipos-de-contacto-y-etiquetas).

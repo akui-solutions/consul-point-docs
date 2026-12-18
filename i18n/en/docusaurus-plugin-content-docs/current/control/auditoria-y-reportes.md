@@ -32,7 +32,7 @@ Anyone with access sees the data for the **whole organization**, except **My usa
 | **Credits used** | The credits already used from the active balance |
 | **Share of balance used** | How much of the active balance has been used |
 
-The active balance is the sum of the [credit vouchers](/organizacion/suscripcion#bonos-de-crédito) in force.
+The active balance is the sum of the [credit vouchers](/organizacion/suscripcion#bonos-de-créditos) in force.
 
 ### My usage {#mi-consumo}
 

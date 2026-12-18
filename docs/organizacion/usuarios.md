@@ -55,7 +55,7 @@ Las acciones de cada persona dependen de su estado:
 | **Activar usuario** | Inactivo | Vuelve a permitir la entrada |
 | **Enviar recordatorio** | Pendiente | Vuelve a enviar el correo de invitación |
 | **Reenviar invitación** | Expirado | Envía una invitación nueva |
-| **Eliminar usuario** | Pendiente o expirado | Retira la invitación |
+| **Eliminar usuario** | Pendiente o expirado | Retira la invitación, tras confirmar en **¿Eliminar a este usuario?** |
 
 Las personas que ya aceptaron la invitación no se eliminan: se desactivan.
 

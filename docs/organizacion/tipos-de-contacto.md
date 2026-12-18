@@ -18,7 +18,7 @@ Los tipos clasifican a las personas y entidades de [Contactos](/modulos/contacto
 
 | Origen | Tipos |
 |---|---|
-| **Predefinido** | **Cliente**, **Cliente potencial**, **Proveedor**, **Socio** y **Colaborador**. Están siempre disponibles y no se pueden editar ni eliminar |
+| **Predefinido** | **Cliente**, **Cliente potencial**, **Proveedor**, **Socio** y **Colaborador**. Están siempre disponibles y no se pueden editar ni eliminar: llevan un candado en lugar del menú |
 | **Personalizado** | Los que crea la organización |
 
 ## Crear un tipo
@@ -37,4 +37,10 @@ La tabla muestra el **Nombre**, la **Vista previa** y el **Origen** de cada tipo
 
 ## Eliminar un tipo
 
-**Eliminar** se puede usar aunque el tipo esté en uso: los contactos y entidades que lo tenían lo pierden y conservan sus demás tipos. Si después se crea un tipo con el mismo nombre, se recupera.
+**Eliminar**, desde el menú de la fila, pide confirmación. Se puede usar aunque el tipo esté en uso: los contactos y entidades que lo tenían lo pierden y conservan sus demás tipos. Si después se crea un tipo con el mismo nombre, se recupera.
+
+## Permisos
+
+Crear, editar y eliminar tipos depende de los permisos del rol sobre **Contactos**, y cada botón solo aparece con el permiso correspondiente.
+
+Las [aplicaciones integradas](/aplicaciones-integradas) con permiso sobre Contactos solo asignan los tipos que la organización les permite. Ver [Tipos de contacto y etiquetas](/aplicaciones-integradas/administrar#tipos-de-contacto-y-etiquetas).
