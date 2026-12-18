@@ -59,6 +59,8 @@ Es la prueba que cuenta. El circuito más corto es el de una aplicación **Propi
 
 Cada cambio requiere publicar una versión nueva.
 
+Conviene tener abierta la consola del navegador: los recursos o las llamadas que no permite la [seguridad del contenido](/aplicaciones-integradas/como-funcionan#seguridad-del-contenido) aparecen ahí como avisos.
+
 ## Lista de comprobación
 
 **Funcionamiento**
@@ -75,6 +77,8 @@ Cada cambio requiere publicar una versión nueva.
 - [ ] Los enlaces externos se abren con `OPEN_URL`; no hay `window.open` ni enlaces en pestaña nueva sin tratar.
 - [ ] La navegación interna usa rutas con `#` y ninguna página propia se abre en pestaña nueva.
 - [ ] Tras modificar datos, se avisa a la plataforma con `INVALIDATE_TAGS`.
+- [ ] Los servicios externos se llaman a través de sus [conexiones](/aplicaciones-integradas/desarrollar/conexiones-externas), y la aplicación explica qué hacer si una no está lista.
+- [ ] La consola no muestra avisos de seguridad del contenido: no se cargan scripts, estilos ni imágenes de otros dominios.
 
 **Seguridad**
 

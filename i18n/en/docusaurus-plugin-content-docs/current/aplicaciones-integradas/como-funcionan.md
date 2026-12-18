@@ -61,7 +61,8 @@ When an app is opened, the platform creates a **temporary session** for it, sepa
 
 - read and save the data it has permission for;
 - save its own records in its [data models](/aplicaciones-integradas/desarrollar/datos-propios);
-- ask the platform to refresh what it shows, open one of its pages, open an external link or show an email;
+- ask the platform to refresh what it shows, open one of its pages or its own settings, open an external link, show an email, open the new contact form or write in the open conversation;
+- communicate with external services through its [connections](/aplicaciones-integradas/desarrollar/conexiones-externas), without knowing the organization's access details;
 - record in the activity who did what.
 
 ## What it cannot do {#qué-no-puede-hacer}
@@ -70,6 +71,7 @@ When an app is opened, the platform creates a **temporary session** for it, sepa
 - use data it does not have permission for, even if the person does;
 - act beyond the role of the person using it, except for **Contacts**, where the app's permission is enough;
 - open windows or tabs on its own;
+- call external services directly, except those declared as a connection with no credentials;
 - work outside ConsulPoint: opened directly in the browser, it gets no session.
 
 Conceptually:
@@ -83,3 +85,16 @@ App permissions
 :::warning Browser storage
 Browser storage is only for interface preferences. All integrated apps are served from the same domain, so `localStorage`, `sessionStorage`, IndexedDB and cookies are **shared with the other apps**, including those of other organizations. Data that must be kept or protected is saved on the platform, not in the browser.
 :::
+
+## Content security {#seguridad-del-contenido}
+
+Each app is served with a security policy that limits where it can load files from and which addresses it can connect to:
+
+| Allowed | Blocked or warned about |
+|---|---|
+| The package's own files | Scripts, styles and images from other domains, such as libraries from a CDN |
+| The ConsulPoint API and the organization's file storage | Calls to undeclared external services |
+| Google Fonts | Embedded objects (`<object>`, `<embed>`) |
+| Services declared as a connection with **No credentials needed** and a **Fixed address** | Registering a *service worker* |
+
+Loads that don't comply with the policy show up as warnings in the browser console and may be blocked. That's why you should include everything the app needs in the package and [check the console](/aplicaciones-integradas/desarrollar/probar#dentro-de-consulpoint) before publishing.

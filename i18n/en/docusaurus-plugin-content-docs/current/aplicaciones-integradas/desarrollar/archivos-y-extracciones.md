@@ -30,7 +30,17 @@ The data extracted from the documents in a folder is read page by page:
 GET /knowledge-hub-api/documents/{folderId}/extractions?page=1&limit=100
 ```
 
-The maximum is 100 per page. Each extraction includes the document's data and the result, with the shape defined in the folder's data schema.
+The maximum is 100 per page, from most recent to oldest. Each extraction includes the document's data and the result, with the shape defined in the folder's data schema.
+
+| Parameter | Used for |
+|---|---|
+| `includeSubfolders=true` | Also include the extractions from all subfolders. The total and the pages cover the whole set |
+| `receivedFrom` | Only emails received from that date on, inclusive |
+| `receivedTo` | Only emails received before that date, not inclusive |
+
+Write dates as `2026-12-01` (midnight UTC) or with a time and time zone, such as `2026-12-01T00:00:00+01:00`. With a date filter, the list is sorted by the email's received date and extractions that don't come from an email are left out.
+
+With subfolders, the query allows up to 200 folders and 20,000 extractions in total. If either is exceeded, it responds `400`: choose a more specific folder or narrow it down by dates.
 
 ## Get a file {#obtener-un-archivo}
 

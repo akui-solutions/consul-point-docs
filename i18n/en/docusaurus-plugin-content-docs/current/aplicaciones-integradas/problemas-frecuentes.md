@@ -15,7 +15,9 @@ Common issues, ordered by when they appear. Each row gives the symptom, the most
 | Symptom | Cause | Solution |
 |---|---|---|
 | The frame stays blank | The package has no `index.html` at the root, or a style or code file cannot be found | Check the ZIP contents and that the references in `index.html` start with `/`, not `./`. See [Publish](/aplicaciones-integradas/publicar) |
-| When reading a file, the browser responds "Failed to fetch" | File storage does not accept requests from the apps' domain | Contact ConsulPoint support |
+| A call responds "Failed to fetch" and the console shows a content security warning | The app calls an undeclared external service directly | Call it through an [external connection](/aplicaciones-integradas/desarrollar/conexiones-externas). See [Content security](/aplicaciones-integradas/como-funcionan#seguridad-del-contenido) |
+| When reading a file, the browser responds "Failed to fetch" without a security warning | File storage does not accept requests from the apps' domain | Contact ConsulPoint support |
+| Styles, scripts or images loaded from another domain are missing | Content security doesn't allow loading them | Include them in the package |
 | An app-not-available message appears | It is a draft, deactivated or has no published version | Activate it and check the **Versions** tab |
 | "This application is no longer available" | The publisher removed it from the catalog | Uninstall it from **Installed** |
 | It opens with **Open app** but does not appear in Home or in Conversations | Its type does not match that place | See [Where they appear](/aplicaciones-integradas/donde-aparecen) |
@@ -29,11 +31,12 @@ Common issues, ordered by when they appear. Each row gives the symptom, the most
 | After half an hour, actions stop working | The app does not renew its session | Implement the renewal. See [Calling the API](/aplicaciones-integradas/desarrollar/api-y-sesion) |
 | A feature responds "no permission" | The app has not been granted that resource, or the person has no access through their role | Check the **Permissions** tab and the user's role |
 | A user does not see records that another user sees | The data model limits who sees each record and the user has no access assigned | Assign it in the **Data access** tab. See [Models and data access](/aplicaciones-integradas/modelos-y-acceso-a-los-datos) |
-| The app can't use an external service | The connection is **Not set up**, or the service rejected the access details (**Check the credentials**) | Set it up in the **Connections** tab. See [Connections](/aplicaciones-integradas/administrar#conexiones) |
+| The app can't use an external service | The connection is **Not set up**, the service rejected the access details (**Check the credentials**) or its address hasn't been confirmed yet (**Confirm the address**) | Set it up in the **Connections** tab. See [Connections](/aplicaciones-integradas/administrar#conexiones) |
+| A call to an external service ends up `FAILED` | The service responded with an error or didn't respond | Check `failureCode`. See [External connections](/aplicaciones-integradas/desarrollar/conexiones-externas#respuestas-y-fallos) |
 | A link opens nothing | The app tries to open a tab on its own | Use `OPEN_URL`. See [Communicating with the platform](/aplicaciones-integradas/desarrollar/comunicacion) |
 | A file cannot be read inside the app, although it can be downloaded | The link expired or was opened with headers | Request a new link and open it without headers |
 | The platform does not reflect a change made in the app | The change was not announced | Send `INVALIDATE_TAGS` |
-| The app restarts when the language, theme or folder changes | This is the expected behavior | Save on the platform whatever must be kept |
+| The app restarts when the language, theme, folder or conversation changes | This is the expected behavior | Save on the platform whatever must be kept |
 | Saved data disappears | It was saved in the browser, or the app was uninstalled | Save it in [data models](/aplicaciones-integradas/desarrollar/datos-propios) |
 
 ## When saving data {#al-guardar-datos}
@@ -41,7 +44,10 @@ Common issues, ordered by when they appear. Each row gives the symptom, the most
 | Symptom | Cause | Solution |
 |---|---|---|
 | Error saving to a model | The model does not exist yet | Create it in the **Data models** tab before using it |
-| `409` when updating | Someone else modified the record | Read it again and repeat the change |
+| `409` with `MINI_APP_RECORD_CONFLICT` when updating or deleting | Someone else modified the record | Read it again and repeat the change |
+| `409` with `MODEL_SCHEMA_UNUSABLE` when saving | The model's schema has an error | Fix the schema in the **Data models** tab |
+| `400` when creating a record | The body doesn't carry the record inside `data` | Send `{ "data": { … } }` |
+| `403` with `MINI_APP_RECORD_ACCESS_DENIED` | The record has access field values the person hasn't been assigned | Assign them in **Data access**, or don't offer the action |
 | `422` when saving | The record does not match the schema | Check the fields the response points out |
 | `400` when updating | The record version (`_rev`) is missing | Send the one you got when reading it |
 

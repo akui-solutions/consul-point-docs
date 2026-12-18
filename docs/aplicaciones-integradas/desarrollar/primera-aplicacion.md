@@ -98,6 +98,7 @@ La aplicación saluda en el idioma configurado en ConsulPoint.
 | Consultar datos de la organización | [Llamar a la API](/aplicaciones-integradas/desarrollar/api-y-sesion) |
 | Guardar registros propios | [Datos propios](/aplicaciones-integradas/desarrollar/datos-propios) |
 | Trabajar con documentos | [Archivos y extracciones](/aplicaciones-integradas/desarrollar/archivos-y-extracciones) |
+| Comunicarse con servicios externos | [Conexiones externas](/aplicaciones-integradas/desarrollar/conexiones-externas) |
 | Pedir acciones a la plataforma | [Comunicarse con la plataforma](/aplicaciones-integradas/desarrollar/comunicacion) |
 
 :::tip Gestor de paquetes

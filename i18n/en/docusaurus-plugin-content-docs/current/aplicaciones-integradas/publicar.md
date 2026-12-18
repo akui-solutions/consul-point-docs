@@ -72,14 +72,15 @@ References to styles, code and images from `index.html` must use paths starting 
 Only the `src`, `href` and `data-src` attributes of `index.html` are adapted. Paths that the code builds at runtime, or `url(/…)` inside stylesheets, aren't adapted: in those cases, use paths relative to the code or style file itself.
 :::
 
-## Models and permissions {#modelos-y-permisos}
+## Models, permissions and connections {#modelos-permisos-y-conexiones}
 
 | Tab | What for |
 |---|---|
 | **Data models** | Define the collections where the app saves its records and who sees each record. See [Own data](/aplicaciones-integradas/desarrollar/datos-propios) and [Models and data access](/aplicaciones-integradas/modelos-y-acceso-a-los-datos) |
 | **Permissions** | Specify which organization resources it accesses and with which operations. See [Calling the API](/aplicaciones-integradas/desarrollar/api-y-sesion) |
+| **Connections** | Declare the external services it communicates with. See [External connections](/aplicaciones-integradas/desarrollar/conexiones-externas) |
 
-Both must be set up before users open the app. To grant access to **Contacts** or **Users**, the person granting it must be an administrator or have read access on that module.
+They must be set up before users open the app. To grant access to **Contacts** or **Users**, the person granting it must be an administrator or have read access on that module.
 
 ## Activate and deactivate {#activar-y-desactivar}
 
@@ -91,8 +92,10 @@ Publishing in the [Integrations catalog](/organizacion/catalogo-de-aplicaciones)
 
 - the ZIP package and its version number;
 - the type, description and icon;
-- the data models it uses;
-- the permissions it needs, with their justification.
+- the data models it uses, with their access field and what agents can look up and save, if applicable;
+- the permissions it needs, with their justification;
+- the external connections it uses: service, authentication and address;
+- the folders, extractors and schemas it must create when installed, if it needs them.
 
 A new version in the catalog doesn't reach organizations on its own: each one decides when to **Update**.
 

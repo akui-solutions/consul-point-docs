@@ -3,7 +3,7 @@ id: api-y-sesion
 title: Llamar a la API
 sidebar_label: Llamar a la API
 sidebar_position: 3
-description: Cómo una aplicación integrada llama a la API de ConsulPoint. Cabeceras, renovación de la sesión, identidad del usuario, permisos y actividad.
+description: Cómo una aplicación integrada llama a la API de ConsulPoint. Cabeceras, renovación de la sesión, identidad del usuario, permisos, contactos, actividad y recursos instalados.
 ---
 
 # Llamar a la API
@@ -83,16 +83,52 @@ Una aplicación solo accede a los recursos que tenga concedidos:
 | Recurso | Operaciones posibles |
 |---|---|
 | **Centro de conocimiento** | Lectura · Creación · Actualización · Eliminación |
-| **Bandeja inteligente** | Lectura · Creación · Actualización · Eliminación |
-| **Conversaciones** | Lectura · Creación · Actualización · Eliminación |
-| **Contactos** | Solo lectura |
+| **Bandeja inteligente** | Lectura · Creación · Actualización (también para lanzar la extracción de una regla) · Eliminación |
+| **Conversaciones** | Lectura (consultar el análisis de una conversación) · Creación (regenerarlo) |
+| **Contactos** | Lectura · Creación · Actualización. Nunca eliminación |
 | **Usuarios** | Solo lectura |
 
 La aplicación actúa **en nombre de la persona que la usa**: además del permiso de la aplicación, esa persona necesita acceso al recurso por su rol. La excepción es **Contactos**, donde basta el permiso de la aplicación.
 
+Consultar el análisis de una conversación lo genera si no existe, y consume créditos de IA de la organización.
+
 Sin permiso, la API responde `403`. Conviene tratarlo como «no disponible» y seguir funcionando con el resto, no como un error de pantalla completa.
 
-Los permisos se conceden al [publicar](/aplicaciones-integradas/publicar) o al [administrar](/aplicaciones-integradas/administrar#permisos) la aplicación.
+Los permisos se conceden al [publicar](/aplicaciones-integradas/publicar) o al [administrar](/aplicaciones-integradas/administrar#permisos) la aplicación. Las [conexiones externas](/aplicaciones-integradas/desarrollar/conexiones-externas) y los [datos propios](/aplicaciones-integradas/desarrollar/datos-propios) no requieren ningún permiso.
+
+## Crear y actualizar contactos
+
+Con los permisos de creación o actualización sobre **Contactos**, la aplicación puede guardar personas identificadas por su teléfono. Las aplicaciones del catálogo nunca traen esos permisos activados: los activa quien administra la aplicación.
+
+```text
+POST {apiBaseUrl}/contacts/mini-app/upsert
+```
+
+```json
+{
+  "defaultCallingCode": "+34",
+  "contacts": [
+    { "phone": "600111222", "firstName": "Laura", "lastName": "Méndez", "tagIds": ["…"] }
+  ]
+}
+```
+
+| Campo | Contenido |
+|---|---|
+| `defaultCallingCode` | Opcional. Prefijo que se aplica a los teléfonos que no lo llevan |
+| `contacts` | De 1 a 100 contactos. Cada uno con `phone` y, opcionalmente, `firstName`, `lastName`, `email`, `tagIds`, `contactTypeIds`, `removeTagIds` y `removeContactTypeIds` |
+
+Reglas:
+
+- Si el teléfono no es de nadie, se **crea** una persona: necesita permiso de creación y nombre o apellidos.
+- Si es de una persona, se **actualiza** su ficha: necesita permiso de actualización. El nombre y el correo solo se rellenan si estaban vacíos; nunca se sobrescriben.
+- Las etiquetas y los tipos se añaden sin quitar los que ya tiene; solo se quitan los indicados en `removeTagIds` y `removeContactTypeIds`.
+- Solo se admiten las etiquetas y los tipos permitidos a la aplicación, que se consultan con `GET {apiBaseUrl}/contacts/mini-app/allowed-options`. Ver [Tipos de contacto y etiquetas](/aplicaciones-integradas/administrar#tipos-de-contacto-y-etiquetas).
+- Si los contactos nuevos no caben en el límite de la suscripción, no se crea ninguno; las actualizaciones sí se aplican.
+
+La respuesta es `200` aunque falle algún contacto, con `created`, `updated` y `failed`. Cada fallo indica su posición (`index`) y un `code`, por ejemplo `INVALID_PHONE`, `CANNOT_CREATE`, `TAG_NOT_ALLOWED`, `EMAIL_TAKEN` o `PLAN_LIMIT_REACHED`.
+
+Para que sea la persona quien revise y guarde el contacto, ver el mensaje [`CREATE_CONTACT`](/aplicaciones-integradas/desarrollar/comunicacion#crear-un-contacto).
 
 ## Registrar actividad
 
@@ -105,12 +141,34 @@ POST {apiBaseUrl}/mini-app-runtime/activity
 ```json
 {
   "recordId": "pedido-1042",
+  "modelName": "pedido-revisado",
   "action": "ORDER_CONFIRMED",
   "changes": [{ "field": "estado", "before": "pendiente", "after": "confirmado" }]
 }
 ```
 
-La actividad de un registro se consulta con `GET /mini-app-runtime/activity?recordId=…`, y un administrador la revisa en la pestaña **Actividad** de la aplicación.
+| Campo | Contenido |
+|---|---|
+| `recordId` | Registro al que se refiere, hasta 200 caracteres |
+| `modelName` | Modelo del registro. Obligatorio si la aplicación tiene algún modelo con acceso limitado; recomendable siempre |
+| `action` | Qué pasó: letras, números y `_ . : -`, hasta 100 caracteres |
+| `changes` | Opcional. Hasta 50 cambios `{ field, before, after }`, con valores de texto, número, booleano o `null` |
+
+La actividad de un registro se consulta con `GET {apiBaseUrl}/mini-app-runtime/activity?recordId=…&modelName=…`, hasta 100 por página. Un administrador la revisa en la pestaña **Actividad** de la aplicación.
+
+Si el modelo tiene [acceso limitado](/aplicaciones-integradas/desarrollar/datos-propios#registros-con-acceso-limitado), la persona solo puede registrar y consultar la actividad de los registros que ve; si no, la respuesta es `404`. Si la aplicación tiene algún modelo con acceso limitado y falta `modelName`, la respuesta es `400` con `code: MINI_APP_ACTIVITY_MODEL_REQUIRED`, salvo para quien administra aplicaciones.
+
+Las entradas no se pueden modificar. Conviene registrar solo los datos necesarios para entender el cambio.
+
+## Recursos instalados con la aplicación
+
+Una aplicación del catálogo puede crear carpetas, extractores y esquemas al instalarse. Para conocer su identificador actual en la organización, sin pedirlo a la persona:
+
+```text
+GET {apiBaseUrl}/mini-app-runtime/pack-resources
+```
+
+Cada recurso trae su `packResourceId` (estable entre versiones), su `type` (`FOLDER`, `MICROAGENT` o `SCHEMA`), su `status` y, si está disponible, `resource` con el `id` y el `name` actuales. Un recurso no disponible trae el motivo en `reason`: `DELETED` (se eliminó), `UNLINKED` (la carpeta se desvinculó de la aplicación o el esquema cambió) o `NOT_INSTALLED`. En una aplicación propia, la lista está vacía.
 
 ## Buenas prácticas
 

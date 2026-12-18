@@ -109,7 +109,7 @@ Para configurar una conexión:
 
 Los datos de acceso se guardan cifrados y no se vuelven a mostrar. Al editarlos, dejar los campos vacíos conserva los guardados. **Desconectar**, en el menú **⋮**, borra los datos de acceso y la aplicación deja de poder usar el servicio.
 
-Configurar y probar requieren permiso de actualizar sobre **Aplicaciones**; desconectar, permiso de eliminar. En las aplicaciones propias, además, **Añadir conexión** declara un servicio nuevo. Ver [Llamar a la API](/aplicaciones-integradas/desarrollar/api-y-sesion).
+Configurar y probar requieren permiso de actualizar sobre **Aplicaciones**; desconectar, permiso de eliminar. En las aplicaciones propias, además, **Añadir conexión** declara un servicio nuevo. Ver [Conexiones externas](/aplicaciones-integradas/desarrollar/conexiones-externas).
 
 :::warning Cambiar la definición de una conexión
 Cambiar el método de autenticación, la dirección o la cabecera de la clave de una conexión propia borra los datos de acceso guardados. El diálogo lo pide confirmar con **Guardar y eliminar datos de acceso**.

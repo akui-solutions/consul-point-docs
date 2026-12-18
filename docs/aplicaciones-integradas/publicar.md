@@ -72,14 +72,15 @@ Las referencias a estilos, código e imágenes desde `index.html` deben usar rut
 Solo se adaptan los atributos `src`, `href` y `data-src` de `index.html`. Las rutas que el código construye mientras se ejecuta, o las `url(/…)` dentro de los estilos, no se adaptan: en esos casos, usar rutas relativas al propio archivo de código o de estilos.
 :::
 
-## Modelos y permisos
+## Modelos, permisos y conexiones
 
 | Pestaña | Para qué |
 |---|---|
 | **Modelos de datos** | Definir las colecciones donde la aplicación guarda sus registros y quién ve cada registro. Consultar [Datos propios](/aplicaciones-integradas/desarrollar/datos-propios) y [Modelos y acceso a los datos](/aplicaciones-integradas/modelos-y-acceso-a-los-datos) |
 | **Permisos** | Indicar a qué recursos de la organización accede y con qué operaciones. Consultar [Llamar a la API](/aplicaciones-integradas/desarrollar/api-y-sesion) |
+| **Conexiones** | Declarar los servicios externos con los que se comunica. Consultar [Conexiones externas](/aplicaciones-integradas/desarrollar/conexiones-externas) |
 
-Ambos deben estar configurados antes de que los usuarios abran la aplicación. Para conceder acceso a **Contactos** o **Usuarios**, quien lo concede necesita ser administrador o tener lectura sobre ese módulo.
+Deben estar configurados antes de que los usuarios abran la aplicación. Para conceder acceso a **Contactos** o **Usuarios**, quien lo concede necesita ser administrador o tener lectura sobre ese módulo.
 
 ## Activar y desactivar
 
@@ -91,8 +92,10 @@ La publicación en el [Catálogo de integraciones](/organizacion/catalogo-de-apl
 
 - el paquete ZIP y su número de versión;
 - el tipo, la descripción y el icono;
-- los modelos de datos que utiliza;
-- los permisos que necesita, con su justificación.
+- los modelos de datos que utiliza, con su campo de acceso y lo que pueden consultar y guardar los agentes, si corresponde;
+- los permisos que necesita, con su justificación;
+- las conexiones externas que utiliza: servicio, autenticación y dirección;
+- las carpetas, extractores y esquemas que debe crear al instalarse, si los necesita.
 
 Una versión nueva en el catálogo no llega sola a las organizaciones: cada una decide cuándo **Actualizar**.
 

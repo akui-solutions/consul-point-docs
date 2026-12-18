@@ -29,6 +29,8 @@ When an app is opened, ConsulPoint hands it an object with everything it needs t
 | File preview | `id` | Extraction of the file on screen |
 | Conversations | `chatId` | Open conversation |
 | Conversations | `aiResponseEnabled` | `"true"` or `"false"`, depending on whether automatic replies are on |
+| Conversations | `contactId` | Contact linked to the conversation, if any |
+| Conversations | `lastMessageAt` | Date of the last message (ISO 8601), if there are messages |
 
 All values are text. A parameter that doesn't apply to the place isn't present.
 
@@ -53,7 +55,9 @@ export function getConfig() {
 
 ## When it changes {#cuándo-cambia}
 
-If the user changes language, theme, folder or conversation, ConsulPoint **reloads the app** with the new context. You don't need to listen for changes. If the platform sends a new context without reloading, the optional `mini-app-context` event fires on `window`.
+If the user changes language, theme, folder or conversation, ConsulPoint **reloads the app** with the new context. If the platform sends a new context without reloading, the optional `mini-app-context` event fires on `window`.
+
+In the Conversations panel, `aiResponseEnabled`, `contactId` and `lastMessageAt` are the values **when the app opens**. If they change while it's open (automatic replies are turned on, a contact is linked or a message arrives), the app doesn't reload: it receives the `CHAT_AI_RESPONSE_STATUS`, `CHAT_CONTACT` and `CHAT_ACTIVITY` messages. See [Messages from the platform](/aplicaciones-integradas/desarrollar/comunicacion#mensajes-desde-la-plataforma).
 
 ### How the context arrives {#cómo-llega-el-contexto}
 

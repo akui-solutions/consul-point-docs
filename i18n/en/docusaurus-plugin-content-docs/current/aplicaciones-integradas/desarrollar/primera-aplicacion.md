@@ -98,6 +98,7 @@ The app greets you in the language set in ConsulPoint.
 | Query the organization's data | [Calling the API](/aplicaciones-integradas/desarrollar/api-y-sesion) |
 | Save your own records | [Own data](/aplicaciones-integradas/desarrollar/datos-propios) |
 | Work with documents | [Files and extractions](/aplicaciones-integradas/desarrollar/archivos-y-extracciones) |
+| Communicate with external services | [External connections](/aplicaciones-integradas/desarrollar/conexiones-externas) |
 | Ask the platform for actions | [Communicating with the platform](/aplicaciones-integradas/desarrollar/comunicacion) |
 
 :::tip Package manager
