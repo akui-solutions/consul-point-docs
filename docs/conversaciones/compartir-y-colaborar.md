@@ -51,10 +51,10 @@ Al pulsar el título de la conversación se abren sus detalles:
 
 | Sección | Contenido |
 |---|---|
-| **Información del agente** | Su modelo, sus **Capacidades**, **Especialistas** y **Conectores**. Si el agente ya no está disponible, lo indica |
+| **Información del agente** | Su modelo; sus **Capacidades**, con las funciones integradas y las [habilidades](/control/estudio/habilidades) juntas en una lista; **Especialistas** y **Conectores**. Si el agente tiene memoria, la lista ofrece **Qué recuerda de ti** (o **Ver lo que recuerda**, en las conversaciones de canales). Si el agente ya no está disponible, lo indica |
 | **Información de la conversación** | Tipo, canal, participantes, quién la creó y cuándo. En un grupo de Telegram, también el **Nombre del grupo** |
 | **Información del contacto** | En conversaciones de canales: el número o identificador y el contacto vinculado. **Ver contacto** solo aparece con permiso para ver **Contactos**. No aparece en los grupos de Telegram |
-| **Archivos compartidos en esta conversación** | Los archivos adjuntos, para descargarlos |
+| **Archivos compartidos** | Los archivos adjuntos, para descargarlos |
 
 ## Eliminar una conversación
 

@@ -15,7 +15,7 @@ How to start a conversation, write, attach files, use the agent's tools and unde
 When you open Conversations, or click **New conversation** in the list, you see the start screen: **Hi, …** and **Start a new conversation**.
 
 1. Under **Conversation channel**, leave **Internal conversation**. **WhatsApp** and **Telegram** start a conversation with an external contact; see [Channels and human support](/conversaciones/canales-y-atencion-humana#iniciar-una-conversación-por-whatsapp-o-telegram).
-2. Under **Which agent do you want to talk to?**, click an agent's card, with its name and description. **See all agents** opens a search box with every agent you have access to.
+2. Under **Which agent do you want to talk to?**, click an agent's card, with its name and description. **See all agents** opens **Select agent**, with a search box and the cards of every agent you have access to.
 3. Write your first question, or click one of the **Ideas to get started** the agent offers (**Show more ideas** shows the rest).
 
 Until you send the first message, **Change agent** takes you back to the list of agents. Once you send it, the agent is fixed: to talk to another one, open a new conversation.

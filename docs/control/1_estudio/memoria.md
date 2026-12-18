@@ -109,7 +109,7 @@ Para cuando alguien deja la organización o pide que se borren sus datos. Solo p
 3. Pulsar **Borrar memoria** y confirmar.
 
 :::danger Borrado inmediato
-La memoria se borra en cuanto se pulsa **Borrar memoria** y no se recupera. En su próxima conversación, el agente empieza de cero con esa persona.
+La memoria se borra en cuanto se confirma y no se recupera. En su próxima conversación, el agente empieza de cero con esa persona.
 :::
 
 ### Borrado automático

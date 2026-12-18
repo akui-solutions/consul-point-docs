@@ -99,7 +99,9 @@ A connected Telegram bot can also be added to a group. Each group is a single co
 
 If the agent has [memory](/control/estudio/memoria), it remembers what matters about each WhatsApp, Telegram or external app contact: their name, language, previous requests and what's pending. It uses it every time the contact writes to it.
 
-Administrators can check it from the conversation: in **More options**, **Agent memory**, or in **Conversation details**, **See what it remembers**. The **What it remembers about this contact** window shows the text and the date of the last update.
+Administrators can check it from the conversation: in **More options**, **Agent memory**, in **Conversation details**, **See what it remembers**, or by clicking an answer's memory mark, which names the contact. Also from their record in Contacts, on the [Activity](/modulos/contactos#actividad) tab. The **What it remembers about this contact** window shows the text and the date of the last update.
+
+If the agent couldn't save something, the answer's mark (**Memory full** or **Memory not updated**) explains why when you hover over it, and the memory window repeats it.
 
 **Delete memory** makes the agent forget everything it saved about the contact and start from scratch in their next conversation. It can't be undone. A contact's memory can't be edited.
 

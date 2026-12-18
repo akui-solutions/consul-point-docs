@@ -109,7 +109,7 @@ For when someone leaves the organization or asks for their data to be deleted. A
 3. Click **Delete memory** and confirm.
 
 :::danger Immediate deletion
-The memory is deleted as soon as you click **Delete memory** and can't be recovered. In their next conversation, the agent starts from scratch with that person.
+The memory is deleted as soon as you confirm and can't be recovered. In their next conversation, the agent starts from scratch with that person.
 :::
 
 ### Automatic deletion {#borrado-automático}

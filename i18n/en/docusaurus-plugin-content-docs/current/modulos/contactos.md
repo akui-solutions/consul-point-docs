@@ -52,13 +52,13 @@ The details are arranged in cards, in two columns:
 | Left | **General information** (ID document, contact types, tags and owner), **Messaging channels** (each channel with its number of conversations and its latest activity), the **Entities** they belong to, with their role, and **Teams**, if the contact is a platform user |
 | Right | **Contact details**, **Addresses** and **Notes** |
 
-Each card is edited separately. An empty card says so in one line and offers **Add**. In **Entities**, **Add entity** links another one, and each one's menu offers **Edit relationship** and **Unlink**: neither the contact nor the entity is deleted. Editing requires edit permission on **Contacts**.
+Each card is edited separately. An empty card says so in one line and offers to add what is missing (**Add detail**, **Add address**, **Add note**). Fields without a value say what is missing, such as **Not set** or **Unassigned**. In **Entities**, **Add entity** links another one, and each one's menu offers **Edit relationship** and **Unlink**: neither the contact nor the entity is deleted. Editing requires edit permission on **Contacts**.
 
 <Screenshot src="/img/en/contactos/ficha.png" alt="A contact's record" caption="A contact's record → Details" />
 
 ### Activity {#actividad}
 
-- **Conversations**: the contact's conversations on every channel, 10 at a time (**Load more**). Each one shows its channel (**Internal**, **WhatsApp**, **Telegram** or **External app**; **Telegram · Group** if it is a group), the agent that handled it, the date and the status (**Pending**, **In progress** or **Resolved**).
+- **Conversations**: the contact's conversations on every channel, 10 at a time (**Load more**). Each one shows its channel's icon and the connection's name (or **Internal** and **External app**), with **· Group** if it is a Telegram group, the agent that handled it, the date and the status (**Pending**, **In progress** or **Resolved**).
 - **Agent memory**, for administrators only: the agents with [memory](/control/estudio/memoria) that handled the contact, by channel. Each one shows **Has data** or **No data**, the date of the last update and, if the agent was deactivated or withdrawn, **Deactivated**. Open one to see what that agent remembers about the contact; **Delete memory** deletes it after you confirm. What an agent remembers is deleted on its own after a long time without messages with it.
 
 <Screenshot src="/img/en/contactos/ficha-actividad.png" alt="Activity tab of a contact's record" caption="A contact's record → Activity" />

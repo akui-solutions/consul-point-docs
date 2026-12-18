@@ -52,13 +52,13 @@ Los datos se ordenan en tarjetas, en dos columnas:
 | Izquierda | **Información general** (documento, tipos de contacto, etiquetas y responsable), **Canales de mensajería** (cada canal con su número de conversaciones y su última actividad), **Entidades** a las que pertenece, con su puesto, y **Equipos**, si el contacto es un usuario de la plataforma |
 | Derecha | **Datos de contacto**, **Direcciones** y **Notas** |
 
-Cada tarjeta se edita por separado. Una tarjeta vacía lo indica en una línea y ofrece **Añadir**. En **Entidades**, **Añadir entidad** vincula otra, y el menú de cada una ofrece **Editar relación** y **Desvincular**: ni el contacto ni la entidad se borran. Para editar hace falta permiso de edición sobre **Contactos**.
+Cada tarjeta se edita por separado. Una tarjeta vacía lo indica en una línea y ofrece añadir lo que falta (**Añadir dato**, **Añadir dirección**, **Añadir nota**). Los campos sin valor dicen qué falta, como **Sin registrar** o **Sin asignar**. En **Entidades**, **Añadir entidad** vincula otra, y el menú de cada una ofrece **Editar relación** y **Desvincular**: ni el contacto ni la entidad se borran. Para editar hace falta permiso de edición sobre **Contactos**.
 
 <Screenshot src="/img/contactos/ficha.png" alt="Ficha de un contacto" caption="Ficha de un contacto → Datos" />
 
 ### Actividad
 
-- **Conversaciones**: las del contacto en todos los canales, de 10 en 10 (**Cargar más**). Cada una muestra su canal (**Interno**, **WhatsApp**, **Telegram** o **Aplicación externa**; **Telegram · Grupo** si es un grupo), el agente que la atendió, la fecha y el estado (**Pendiente**, **En atención** o **Resuelta**).
+- **Conversaciones**: las del contacto en todos los canales, de 10 en 10 (**Cargar más**). Cada una muestra el icono de su canal y el nombre de la conexión (o **Interno** y **Aplicación externa**), con **· Grupo** si es un grupo de Telegram, el agente que la atendió, la fecha y el estado (**Pendiente**, **En atención** o **Resuelta**).
 - **Memoria de agentes**, solo para administradores: los agentes con [memoria](/control/estudio/memoria) que atendieron al contacto, por canal. Cada uno indica **Con datos** o **Sin datos**, la fecha de la última actualización y, si el agente se desactivó o se retiró, **Desactivado**. Al abrir uno se ve lo que ese agente recuerda del contacto, y **Borrar memoria** lo borra después de confirmar. Lo que recuerda un agente se borra solo tras mucho tiempo sin mensajes con él.
 
 <Screenshot src="/img/contactos/ficha-actividad.png" alt="Pestaña Actividad de la ficha de un contacto" caption="Ficha de un contacto → Actividad" />
