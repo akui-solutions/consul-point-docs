@@ -24,7 +24,7 @@ En la parte superior de la plataforma aparece un aviso según la situación:
 | Terminó la prueba | **Tu prueba de *nombre* terminó** |
 | Venció la suscripción | **Tu suscripción a *nombre* venció** |
 | En los días de gracia | **Tu suscripción vence el *fecha***: se puede seguir trabajando con normalidad hasta entonces |
-| Hay una solicitud de suscripción en revisión | **Tu solicitud de suscripción está en revisión** |
+| Hay una solicitud de suscripción en revisión, también la de renovación que la plataforma abre 7 días antes del fin del periodo | **Tu solicitud de suscripción está en revisión** |
 
 Los administradores ven el botón **Ver suscripciones**; el resto de personas, que hablen con un administrador.
 
@@ -52,7 +52,7 @@ Cada suscripción fija un máximo para recursos como usuarios, roles, agentes, c
 
 Al llegar a un máximo solo se bloquea crear más; lo que ya existe se conserva. La plataforma muestra **Llegaste al tope de tu suscripción**, con la opción **Mejorar suscripción**, que lleva a [Suscripciones](/organizacion/suscripcion#suscripciones). Antes de llegar, los administradores reciben el aviso **Límite casi alcanzado**.
 
-El uso de cada recurso frente a su máximo se ve en [Auditoría y Reportes](/control/auditoria-y-reportes#límites).
+El uso de cada recurso frente a su máximo se ve en [Suscripción → Mi suscripción → Ver detalles](/organizacion/suscripcion#detalles-de-la-suscripción), que avisa de los recursos cerca del límite o por encima de él, y en [Auditoría y Reportes](/control/auditoria-y-reportes#límites).
 
 ### Modelos propios
 

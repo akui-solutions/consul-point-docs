@@ -55,7 +55,7 @@ The actions available for each person depend on their status:
 | **Activate user** | Inactive | Lets them enter again |
 | **Send reminder** | Pending | Sends the invitation email again |
 | **Resend invitation** | Expired | Sends a new invitation |
-| **Delete user** | Pending or expired | Withdraws the invitation |
+| **Delete user** | Pending or expired | Withdraws the invitation, after you confirm in **Delete this user?** |
 
 People who have already accepted the invitation are not deleted: they are deactivated.
 

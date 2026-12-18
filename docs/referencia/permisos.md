@@ -59,3 +59,15 @@ El rol **Administrador** tiene todos los permisos y no se puede editar.
 :::note Disponibilidad efectiva
 Un permiso solo tiene efecto si el módulo está incluido en la suscripción de la organización. Una persona con permisos sobre un módulo no contratado no lo verá en el menú.
 :::
+
+## Cuando falta un permiso
+
+Los botones y las opciones de menú para los que el rol no tiene permiso no aparecen. Si aun así una acción llega a la plataforma sin permiso, por ejemplo desde un enlace guardado, se abre el aviso **Acceso denegado**, con el código de error y un enlace para contactar con soporte. **Regresar** lo cierra.
+
+Algunos rechazos tienen su propio aviso en lugar de este:
+
+| Motivo | Aviso |
+|---|---|
+| La organización no tiene suscripción activa | **Se necesita una suscripción activa**. Ver [Créditos y límites](/organizacion/creditos-y-limites#sin-suscripción-activa) |
+| Se llegó al máximo de la suscripción | **Llegaste al tope de tu suscripción**. Ver [Créditos y límites](/organizacion/creditos-y-limites#límites-de-la-suscripción) |
+| El módulo no está incluido en la suscripción | **Este módulo no está disponible** |

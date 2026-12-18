@@ -53,7 +53,7 @@ The subscription sets the organization's maximum number of roles, and the three 
 ## Edit and delete {#editar-y-eliminar}
 
 - **Edit** opens **Role information** (name and description) and **Permissions**. Changes are saved with **Save changes**.
-- **Delete** is only possible if nobody has that role. If someone does, the platform shows **Cannot delete role**: you have to change those people's role first.
+- **Delete** asks for confirmation and is only possible if nobody has that role. If someone does, the platform shows **Cannot delete role**: you have to change those people's role first.
 
 :::note Changes take a few minutes
 A permission change can take up to 10 minutes to apply to people who have a session open.

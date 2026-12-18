@@ -53,7 +53,7 @@ La suscripción fija el número máximo de roles de la organización, y los tres
 ## Editar y eliminar
 
 - **Editar** abre **Información del rol** (nombre y descripción) y **Permisos**. Los cambios se guardan con **Guardar cambios**.
-- **Eliminar** solo es posible si ninguna persona tiene ese rol. Si alguna lo tiene, la plataforma muestra **No se puede eliminar el rol**: hay que cambiar antes el rol de esas personas.
+- **Eliminar** pide confirmación y solo es posible si ninguna persona tiene ese rol. Si alguna lo tiene, la plataforma muestra **No se puede eliminar el rol**: hay que cambiar antes el rol de esas personas.
 
 :::note Los cambios tardan unos minutos
 Un cambio en los permisos puede tardar hasta 10 minutos en aplicarse a las personas que tengan la sesión abierta.
