@@ -29,7 +29,7 @@ An agent always has **Read only** access: it consults the content but does not c
 
 Before an agent can read a file, the platform prepares it: it extracts the text (from PDFs, with the folder's [conversion service](/centro-de-conocimiento/carpetas-y-archivos#conversión-de-pdf)), splits it into passages and indexes them so they can be searched by meaning and not only by exact words. You adjust how it's split and what the agent receives in each search in [Agents' search](/centro-de-conocimiento/busqueda-de-los-agentes).
 
-Preparation starts on its own when you share the folder with an agent and when you upload files to a shared folder. It takes a few minutes per file; with many files, longer. If it fails, the platform sends a notification.
+Preparation starts on its own when you share the folder with an agent and when you upload files to a shared folder. It takes a few minutes per file; with many files, longer. Meanwhile, the list shows **Being prepared for agents…** next to the file. If it fails, the platform sends a notification and the file is marked **Couldn't be prepared for agents**, with the reason; whoever can prepare it clicks it to try again.
 
 ### Check whether a file is available {#comprobar-si-un-archivo-está-disponible}
 
@@ -40,6 +40,7 @@ When you open a file, **Availability for agents** shows its status:
 | **Available** | Agents read its current content |
 | **Available · Update pending** | Agents can read it, but with its previous content or the folder's previous settings. Below it you see the reason and what to do. See [Update the documents](/centro-de-conocimiento/actualizar-los-documentos#documentos-pendientes-en-la-lista) |
 | **Preparing…** | In progress |
+| **Couldn't be prepared** | Preparation failed. Below it you see the reason, for example that the PDF exceeds the number of pages allowed, that its text couldn't be read or that the folder's image description agent is no longer available. **Prepare again** is offered |
 | **Not available yet** | Agents have access to the folder, but cannot read this file yet |
 
 ### Manual actions {#acciones-manuales}
@@ -52,7 +53,7 @@ From **Show information**, on a file in a folder shared with an agent:
 | **Prepare again** | The file changed or the folder's search settings were changed. Agents read it again from scratch. If the PDF conversion changed, you first have to **Redo text version** |
 | **Withdraw from agents** | To have agents stop reading this specific file. The file is not deleted and the folder stays shared |
 
-Preparing a file manually uses the organization's credits. These actions are not available from a workspace.
+**Prepare for agents** and **Prepare again** are available to whoever uploaded the file or has **Can edit** on the folder. **Withdraw from agents** requires being the folder owner or having **Can manage**. Preparing a file uses the organization's credits.
 
 ## How the agent answers {#cómo-responde-el-agente}
 

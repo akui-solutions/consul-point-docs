@@ -86,7 +86,7 @@ Los términos que aparecen en la plataforma y en esta documentación, en orden a
 
 ## P
 
-- **Perfil de búsqueda**: configuración de búsqueda con nombre que comparten varias carpetas del Centro de Conocimiento. Ver [Perfiles de búsqueda](/centro-de-conocimiento/perfiles-de-busqueda).
+- **Plantilla de búsqueda**: configuración de búsqueda con nombre que comparten varias carpetas del Centro de Conocimiento. Las carpetas vinculadas siguen sus cambios. Ver [Plantillas de búsqueda](/centro-de-conocimiento/plantillas-de-busqueda).
 - **Plantilla de WhatsApp**: mensaje aprobado por WhatsApp. Es la única forma de escribir primero a un contacto por WhatsApp. Ver [Iniciar una conversación por WhatsApp o Telegram](/conversaciones/canales-y-atencion-humana#iniciar-una-conversación-por-whatsapp-o-telegram).
 - **Preparar para agentes**: acción que convierte un archivo en fragmentos que los agentes pueden buscar y leer. Ver [Conocimiento de los agentes](/centro-de-conocimiento/conocimiento-de-los-agentes).
 

@@ -3,7 +3,7 @@ id: busqueda-de-los-agentes
 title: Búsqueda de los agentes
 sidebar_label: Búsqueda de los agentes
 sidebar_position: 5
-description: Cómo ajustar la forma en que los agentes de ConsulPoint preparan y buscan los documentos de una carpeta del Centro de Conocimiento. Origen de la configuración, cada ajuste y el agente de búsqueda.
+description: Cómo ajustar la forma en que los agentes de ConsulPoint preparan y buscan los documentos de una carpeta del Centro de Conocimiento. Tipo de configuración, plantillas, cada ajuste y el agente de búsqueda.
 ---
 
 # Búsqueda de los agentes
@@ -30,9 +30,9 @@ flowchart LR
 2. **Buscar.** En cada pregunta, un **agente de búsqueda** busca los fragmentos más relacionados en las carpetas a las que tiene acceso el agente.
 3. **Responder.** El agente redacta la respuesta con esos fragmentos. No lee los documentos completos.
 
-Los ajustes se reparten en dos grupos, uno para cada momento:
+Los ajustes se reparten en dos pestañas, una para cada momento:
 
-| Grupo | Qué ajusta | Cuándo se nota un cambio |
+| Pestaña | Qué ajusta | Cuándo se nota un cambio |
 |---|---|---|
 | **Preparación de documentos** | Cómo se cortan los documentos y cómo se leen sus tablas e imágenes | En los documentos que se preparen después. Los que ya estaban siguen como antes hasta que se **actualizan**. Ver [Actualizar los documentos](/centro-de-conocimiento/actualizar-los-documentos) |
 | **Resultados de búsqueda** | Cuántos fragmentos recibe el agente y qué agente de búsqueda usa | Desde el siguiente mensaje, sin tener que actualizar nada |
@@ -41,122 +41,133 @@ Los ajustes se reparten en dos grupos, uno para cada momento:
 
 La configuración se define en la **carpeta que se comparte con el agente** (o la carpeta propia de un agente) y vale para ella y para todas sus subcarpetas. Si dentro hay otra carpeta compartida con un agente por separado, esa usa su propia configuración.
 
-Por eso la opción solo aparece en las carpetas compartidas con algún agente. Las carpetas [multimedia](/centro-de-conocimiento/multimedia) no la tienen.
+Por eso la opción solo aparece en las carpetas compartidas con algún agente.
+
+Si se abre la configuración de una subcarpeta, o de una carpeta que todavía no lee ningún agente, la ventana lo avisa: lo que se guarde solo tendrá efecto cuando esa carpeta se comparta por sí sola con un agente.
 
 ## Abrir la configuración
 
-<Screenshot src="/img/centro-de-conocimiento/busqueda-menu.png" alt="Menú de una carpeta del Centro de Conocimiento con la opción Configurar búsqueda de agentes" caption="Menú de una carpeta compartida con un agente" maxWidth={520} />
+<Screenshot src="/img/centro-de-conocimiento/busqueda-menu.png" alt="Menú de una carpeta del Centro de Conocimiento con la opción Configuración de búsqueda" caption="Menú de una carpeta compartida con un agente" maxWidth={520} />
 
-La ventana **Búsqueda de los agentes** se abre desde varios lugares:
+La ventana **Configuración de búsqueda** se abre desde varios lugares:
 
-- En el menú **⋯** de la carpeta, o en el menú del título dentro de ella: **Configurar búsqueda de agentes**.
-- En **Editar carpeta**, dentro de **Opciones avanzadas**: la fila **Búsqueda de los agentes**, que indica la configuración en uso y cuántos documentos están pendientes de actualizar.
+- En el menú **⋯** de la carpeta, o en el menú del nombre de la carpeta dentro de ella: **Configuración de búsqueda**.
+- En **Editar carpeta**, dentro de **Opciones avanzadas**: la fila **Configuración de búsqueda**, que indica la configuración en uso (**Predeterminada**, **Personalizada** o la plantilla) y cuántos documentos están pendientes de actualizar.
 - En la información de la carpeta (**Ver detalles**), con **Revisar y actualizar**, cuando hay documentos pendientes.
-- Pulsando la marca naranja de documentos pendientes junto al nombre de la carpeta.
+- Pulsando la marca de actualización junto al nombre de la carpeta (ver [Dónde se ve la configuración](#dónde-se-ve-la-configuración-de-una-carpeta)).
+- Desde la lista de carpetas de una [plantilla](/centro-de-conocimiento/plantillas-de-busqueda). En ese caso, **Volver a la plantilla** regresa a ella.
 
 Hace falta permiso de editar sobre el **Centro de conocimiento** y poder editar la carpeta: ser quien la creó, o tener **Puede editar** o **Puede administrar** si está compartida. Quien solo puede verla consulta la configuración en la información de la carpeta.
 
-## Origen de la configuración
+## Tipo de configuración
 
-Lo primero de la ventana es de dónde salen los ajustes:
+Lo primero de la ventana es el **Tipo de configuración**:
 
-| Origen | Qué significa | Cuándo elegirlo |
+| Tipo | Qué significa | Cuándo elegirlo |
 |---|---|---|
-| **Predeterminada** | La configuración general de la plataforma. Se muestra para consultarla, sin poder cambiarla | Para la mayoría de las carpetas |
-| **Perfil** | Una configuración con nombre que comparten varias carpetas. Se elige en **Perfil de búsqueda** y sus valores se muestran para consultarlos | Cuando varias carpetas tienen el mismo tipo de documentos. Ver [Perfiles de búsqueda](/centro-de-conocimiento/perfiles-de-busqueda) |
-| **Propia** | Ajustes exclusivos de esta carpeta, editables | Para una carpeta con necesidades particulares, o para preparar un perfil nuevo |
+| **Predeterminada** | Los ajustes generales de ConsulPoint. Se muestran para consultarlos, sin poder cambiarlos | Para la mayoría de las carpetas |
+| **Personalizada** | Ajustes adaptados a esta carpeta: propios o los de una plantilla | Para una carpeta con necesidades particulares, o cuando varias carpetas comparten el mismo tipo de documentos |
 
-Un perfil se aplica entero: no se puede cambiar un solo ajuste para una carpeta. Para eso, **Usar como configuración propia** copia los valores del perfil a la carpeta, que pasa a **Propia** y se puede ajustar.
+Con **Personalizada** aparece **Plantilla de búsqueda**:
 
-Si todavía no hay perfiles, la opción **Perfil** aparece desactivada.
+- **Sin plantilla**: los ajustes son exclusivos de la carpeta y se editan en las pestañas.
+- **Una plantilla**: la carpeta queda vinculada y sigue los cambios de la plantilla (**Plantilla vinculada**). Sus ajustes se muestran como **Ajustes de solo lectura**. Ver [Plantillas de búsqueda](/centro-de-conocimiento/plantillas-de-busqueda).
+
+Una plantilla se aplica entera: no se puede cambiar un solo ajuste para una carpeta. Para eso, **Copiar ajustes y personalizar** copia los valores de la plantilla a la carpeta, que pasa a **Sin plantilla** y se puede ajustar. Si ya se habían cambiado ajustes a mano y se elige una plantilla, la plataforma pregunta antes (**¿Usar esta plantilla?**), porque esos cambios se sustituyen.
+
+Si todavía no hay plantillas, el campo lo indica: **Todavía no hay plantillas en este espacio de trabajo.**
 
 ## Preparación de documentos
 
-<Screenshot src="/img/centro-de-conocimiento/busqueda-preparacion.png" alt="Grupo Preparación de documentos en la ventana Búsqueda de los agentes" caption="Búsqueda de los agentes → Propia → Preparación de documentos" maxWidth={480} />
+<Screenshot src="/img/centro-de-conocimiento/busqueda-preparacion.png" alt="Pestaña Preparación de documentos en la ventana Configuración de búsqueda" caption="Configuración de búsqueda → Personalizada → Preparación de documentos" maxWidth={560} />
 
-Configura cómo se preparan los documentos de la carpeta.
+Configura cómo se preparan los documentos de la carpeta. En el móvil, la pestaña se llama **Preparación**.
 
 :::warning Los cambios no se aplican solos
-Los documentos que ya estaban preparados siguen con la configuración anterior hasta que se actualizan. Al guardar un cambio en este grupo, la plataforma muestra a cuántos documentos afecta y ofrece actualizarlos. Ver [Actualizar los documentos](/centro-de-conocimiento/actualizar-los-documentos).
+Los documentos que ya estaban preparados siguen con la configuración anterior hasta que se actualizan. Al guardar un cambio en esta pestaña, la plataforma muestra a cuántos documentos afecta y ofrece actualizarlos. Ver [Actualizar los documentos](/centro-de-conocimiento/actualizar-los-documentos).
 :::
 
-### Tipo de contenido
+### Extracción de información
 
-El tamaño de los fragmentos en que se cortan los documentos. Se elige el que más se parezca a los documentos de la carpeta:
+**Extracción de tablas**:
+
+| Opción | Qué hace |
+|---|---|
+| **Rápida** | Prioriza la velocidad. Adecuada para tablas sencillas. Es la opción predeterminada |
+| **Precisa** | Conserva mejor el detalle de tablas complejas o con celdas combinadas. Más lenta |
+
+Se aplica a los documentos que no son PDF y a los PDF que se convierten con el servicio **Esencial** (ver [Conversión de PDF](/centro-de-conocimiento/carpetas-y-archivos#conversión-de-pdf)).
+
+Imágenes de los PDF:
+
+| Ajuste | Qué hace |
+|---|---|
+| **Describir imágenes de PDF** | La plataforma describe con IA los gráficos, fotos y diagramas, para que los agentes encuentren lo que muestran. Consume créditos |
+| **Descartar imágenes irrelevantes** | Los logotipos, iconos y adornos no se describen. Solo con la anterior activada. Activado por defecto |
+| **Longitud máxima de la descripción** | De 100 a 1.000 caracteres; 300 por defecto. Conviene subirla si las imágenes tienen datos, como gráficos o tablas guardadas como imagen |
+
+Solo está disponible si la carpeta convierte los PDF con el servicio **Avanzado** conservando las imágenes. Si no, el ajuste aparece desactivado con el motivo y **Cambiar conversión de PDF**, que abre **Editar carpeta**.
+
+### Fragmentación de documentos
+
+**Tipo de contenido** es el tamaño de los fragmentos en que se cortan los documentos. Se elige el que más se parezca a los documentos de la carpeta:
 
 | Opción | Para | Qué hace |
 |---|---|---|
 | **General (recomendado)** | La mayoría de los documentos | Fragmentos medianos. Es la opción predeterminada |
-| **Fichas o registros cortos** | Muchos documentos breves: fichas, preguntas frecuentes, catálogos, directorios | Fragmentos pequeños, para que cada ficha quede en su propio fragmento y no se mezcle con la siguiente |
-| **Documentos largos** | Manuales, contratos, normativas e informes extensos | Fragmentos grandes, para que un procedimiento largo llegue entero |
+| **Fichas y registros cortos** | Muchos documentos breves: fichas, preguntas frecuentes, catálogos, directorios | Fragmentos pequeños, para que cada ficha quede en su propio fragmento y no se mezcle con la siguiente |
+| **Documentos extensos** | Manuales, contratos, normativas e informes extensos | Fragmentos grandes, para que un procedimiento largo llegue entero |
 | **Personalizado** | Casos que no encajan en los anteriores | Se definen los tamaños a mano |
 
 Detalle técnico: los tamaños se miden en **tokens**, la unidad con la que los modelos cuentan el texto (100 tokens son unas 75 palabras).
 
-| Opción | Tamaño de cada fragmento | Texto repetido entre fragmentos | Se unen los fragmentos más cortos que |
+| Opción | Tamaño máximo del fragmento | Solapamiento | Umbral de unión |
 |---|---|---|---|
 | **General** | 1.000 | 100 | 200 |
-| **Fichas o registros cortos** | 400 | 0 | 80 |
-| **Documentos largos** | 1.500 | 150 | 500 |
+| **Fichas y registros cortos** | 400 | 0 | 80 |
+| **Documentos extensos** | 1.500 | 150 | 500 |
 
 Con **Personalizado** aparecen los tres valores, a partir de la opción que estaba elegida:
 
 | Campo | Qué hace | Valores |
 |---|---|---|
-| **Tamaño de cada fragmento** | El tamaño máximo de cada fragmento | De 200 a 1.800 tokens |
-| **Texto repetido entre fragmentos** | El final de un fragmento se repite al principio del siguiente, para que una idea no quede cortada | De 0 a la cuarta parte del tamaño |
-| **Unir los fragmentos más cortos que** | Las secciones muy cortas se unen a la siguiente hasta llegar a este tamaño | De 50 al tamaño del fragmento |
-
-### Lectura de tablas
-
-| Opción | Qué hace |
-|---|---|
-| **Rápida** | Más rápida. Puede perder detalle en tablas complejas o con celdas combinadas. Es la opción predeterminada |
-| **Precisa** | Más lenta. Lee bien las tablas complejas o con celdas combinadas |
-
-Se aplica a los documentos que no son PDF y a los PDF que se convierten con el servicio **Esencial** (ver [Conversión de PDF](/centro-de-conocimiento/carpetas-y-archivos#conversión-de-pdf)).
-
-### Imágenes de los PDF
-
-| Ajuste | Qué hace |
-|---|---|
-| **Describir las imágenes de los PDF** | La plataforma describe con IA los gráficos, fotos y diagramas, para que los agentes encuentren lo que muestran |
-| **Descartar imágenes decorativas** | Los logos, íconos y adornos no se describen. Solo con la anterior activada |
-| **Largo máximo de cada descripción (caracteres)** | De 100 a 1.000. Conviene subirlo si las imágenes tienen datos, como gráficos o tablas guardadas como imagen |
-
-Solo está disponible si la carpeta convierte los PDF con el servicio **Avanzado** y **Conservar las imágenes**. Si no, la ventana lo indica y ofrece **Cambiar la conversión de PDF**, que abre **Editar carpeta**.
+| **Tamaño máximo del fragmento** | La cantidad máxima de contenido de cada fragmento | De 200 a 1.800 tokens |
+| **Solapamiento** | Texto que se repite entre fragmentos seguidos, para que una idea no quede cortada | De 0 a la cuarta parte del tamaño |
+| **Umbral de unión** | Los fragmentos más cortos se unen al siguiente | De 50 al tamaño del fragmento |
 
 ### Opciones avanzadas
 
 | Ajuste | Qué hace | Cuándo activarlo |
 |---|---|---|
-| **Incluir el título de la sección en cada fragmento** | Cada fragmento se busca también por el nombre del documento y los títulos de su sección | Fichas muy parecidas entre sí: así "de 9 a 18 h" queda ligado a "Museo X > Horarios" |
-| **Repetir el encabezado de las tablas en cada fragmento** | Si una tabla larga se corta en varios fragmentos, cada uno repite la fila de títulos | Documentos con tablas largas |
+| **Incluir títulos de sección** | Cada fragmento se busca también por el nombre del documento y los títulos de su sección | Fichas muy parecidas entre sí: así "de 9 a 18 h" queda ligado a "Museo X > Horarios" |
+| **Repetir encabezados de tablas** | Si una tabla larga se divide en varios fragmentos, cada uno repite la fila de títulos | Documentos con tablas largas |
 
 ## Resultados de búsqueda
 
-<Screenshot src="/img/centro-de-conocimiento/busqueda-resultados.png" alt="Grupo Resultados de búsqueda en la ventana Búsqueda de los agentes" caption="Búsqueda de los agentes → Propia → Resultados de búsqueda" maxWidth={480} />
+<Screenshot src="/img/centro-de-conocimiento/busqueda-resultados.png" alt="Pestaña Resultados de búsqueda en la ventana Configuración de búsqueda" caption="Configuración de búsqueda → Personalizada → Resultados de búsqueda" maxWidth={560} />
 
-Configura qué información recibe el agente en cada búsqueda. Los cambios se aplican desde el siguiente mensaje.
+Configura qué información recibe el agente en cada búsqueda. Los cambios se aplican desde el siguiente mensaje. En el móvil, la pestaña se llama **Búsqueda**.
 
 | Ajuste | Qué hace | Valores | Predeterminado |
 |---|---|---|---|
-| **Fragmentos predeterminados** | Cuántos fragmentos recibe el agente en cada búsqueda, salvo que pida otra cantidad | De 1 al **Límite de fragmentos** | 8 |
 | **Agente de búsqueda** | El agente que busca en los documentos. Ver más abajo | Los agentes de búsqueda activos | **Agente predeterminado** |
+| **Fragmentos por búsqueda** | Cuántos fragmentos recibe el agente en cada búsqueda, salvo que pida otra cantidad | De 1 al **Límite de fragmentos** | 8 |
+| **Límite de fragmentos** | El máximo que puede recibir si pide más resultados | De 1 a 30 | 20 |
 
 En **Opciones avanzadas**:
 
 | Ajuste | Qué hace | Valores | Predeterminado |
 |---|---|---|---|
-| **Límite de fragmentos** | El máximo que puede recibir si pide más resultados | De 1 a 30 | 20 |
-| **Fragmentos vecinos** | Con cada fragmento encontrado llegan también los que lo rodean en el mismo documento. Con 2, los 2 anteriores y los 2 posteriores | De 0 a 2 | 0 |
+| **Fragmentos de contexto** | Con cada fragmento encontrado llegan también los que lo rodean en el mismo documento. Con 2, los 2 anteriores y los 2 posteriores. La ventana muestra una vista previa | De 0 a 2 | 0 |
 | **Máximo de fragmentos por documento** | Cuántos fragmentos puede aportar un mismo documento a los resultados | De 1 al **Límite de fragmentos**, o **Sin límite** | **Sin límite** |
 
 Más fragmentos dan más contexto al agente, pero cada respuesta consume más [créditos](/organizacion/creditos-y-limites). Algunas guías:
 
-- **Procedimientos que llegan cortados**: subir **Fragmentos vecinos** a 1.
+- **Procedimientos que llegan cortados**: subir **Fragmentos de contexto** a 1.
 - **Un documento muy largo acapara los resultados**: fijar un **Máximo de fragmentos por documento**, para dejar sitio a otros documentos.
-- **Muchas fichas parecidas y el agente no encuentra la correcta**: subir **Fragmentos predeterminados**.
+- **Muchas fichas parecidas y el agente no encuentra la correcta**: subir **Fragmentos por búsqueda**.
+
+Si un valor está fuera de rango, el campo lo indica y la pestaña queda marcada hasta corregirlo.
 
 ### Agente de búsqueda
 
@@ -164,14 +175,18 @@ El agente de búsqueda es quien busca en los documentos y elige los fragmentos. 
 
 Un agente de búsqueda propio añade los **criterios y la terminología** de la organización: qué es relevante, sinónimos y siglas. Por ejemplo: "en contratos, *adenda* y *modificación* son lo mismo; prioriza siempre la versión vigente". Se crea en el Estudio como un microagente de tipo **Agente de búsqueda** y se asigna a carpetas, no a agentes. Ver [Microagentes](/control/estudio/microagentes#agente-de-búsqueda).
 
-Si el agente de búsqueda elegido deja de estar disponible (se desactiva o su modelo ya no está en la suscripción), los agentes siguen respondiendo con el **Agente predeterminado**.
+Al guardar, la plataforma comprueba que el agente elegido se puede usar: si ya no existe, está desactivado, no tiene un modelo válido o su modelo no está incluido en la suscripción, lo indica en el campo para elegir otro. Si deja de estar disponible después, los agentes siguen respondiendo con el **Agente predeterminado**.
 
 ## Guardar
 
 **Guardar cambios** guarda la configuración. Solo cambia la búsqueda de la carpeta; el resto de la carpeta queda igual.
 
-- Si el cambio es solo de **Resultados de búsqueda** o del agente de búsqueda, se guarda directamente: **Búsqueda guardada**.
-- Si el cambio afecta a la **Preparación de documentos**, o cambia el origen o el perfil, antes aparece **Revisar el cambio**, con los documentos afectados. Ver [Actualizar los documentos](/centro-de-conocimiento/actualizar-los-documentos).
+- Si el cambio es solo de **Resultados de búsqueda**, se guarda directamente: **Búsqueda guardada**.
+- Si el cambio afecta a la **Preparación de documentos**, o cambia el tipo o la plantilla, la plataforma calcula a cuántos documentos afecta. Si hay alguno, aparece **Revisar actualización** para guardar y actualizarlos, o solo guardar. Ver [Actualizar los documentos](/centro-de-conocimiento/actualizar-los-documentos).
+
+Si quedan documentos por actualizar, la ventana sigue abierta y muestra el aviso **Actualización pendiente**.
+
+**Guardar como plantilla**, abajo a la izquierda, convierte los ajustes de la carpeta en una plantilla para otras carpetas. Ver [Plantillas de búsqueda](/centro-de-conocimiento/plantillas-de-busqueda#crear-una-plantilla).
 
 Al cerrar con cambios sin guardar, la ventana pregunta si descartarlos.
 
@@ -183,15 +198,19 @@ Al cerrar con cambios sin guardar, la ventana pregunta si descartarlos.
 
   <Screenshot src="/img/centro-de-conocimiento/busqueda-marcas-carpetas.png" alt="Lista del Centro de Conocimiento con las marcas de búsqueda de cada carpeta" caption="Marcas de búsqueda en la lista de carpetas" maxWidth={1166} />
 
-
   | Marca | Significa |
   |---|---|
-  | Naranja, con flechas | Hay documentos pendientes de actualizar. Pulsarla abre la configuración |
-  | Gris: **Esta carpeta usa un perfil de configuración** | Usa un perfil |
-  | Gris: **Esta carpeta usa una configuración propia** | Usa una configuración propia |
+  | Ámbar, con reloj: **Actualización pendiente** | Hay documentos que necesitan actualizarse para usar la configuración actual |
+  | Ámbar, con reloj: **Actualización parcial** | Hay documentos pendientes y otros que se están actualizando |
+  | Azul, con flechas: **Actualización en curso** | Los documentos se están actualizando en segundo plano |
+  | Roja: **Documentos con errores** | Algunos documentos no se pudieron actualizar |
+  | Gris: **Plantilla aplicada** | La carpeta usa una plantilla |
+  | Gris: **Configuración personalizada** | La carpeta usa sus propios ajustes |
   | Sin marca | Usa la configuración predeterminada |
 
-- **En la información de la carpeta** (**Ver detalles**), sección **Procesamiento y búsqueda**: la **Configuración de búsqueda** (**Predeterminada**, **Propia** o el perfil), el **Agente de búsqueda** y, si los hay, los documentos pendientes de actualizar.
+  Quien puede editar la configuración ve, en las marcas de actualización, **Abrir configuración de búsqueda**: pulsar la marca abre la ventana.
+
+- **En la información de la carpeta** (**Ver detalles**), sección **Procesamiento y búsqueda**: la **Configuración de búsqueda** (**Predeterminada**, **Personalizada** o la plantilla), el **Agente de búsqueda** y, si los hay, los documentos pendientes de actualizar.
 
 ## Buenas prácticas
 
@@ -203,6 +222,6 @@ Conviene cambiar un ajuste, probar con las mismas preguntas en Conversaciones y 
 El agente de búsqueda lee la **Descripción** de la carpeta para decidir dónde buscar. Una descripción clara ("Fichas técnicas de los equipos de planta") mejora los resultados cuando el agente tiene varias carpetas.
 :::
 
-:::tip Un perfil por tipo de documentos
-Si varias carpetas tienen el mismo tipo de documentos, un [perfil](/centro-de-conocimiento/perfiles-de-busqueda) evita repetir la configuración y la mantiene igual en todas.
+:::tip Una plantilla por tipo de documentos
+Si varias carpetas tienen el mismo tipo de documentos, una [plantilla](/centro-de-conocimiento/plantillas-de-busqueda) evita repetir la configuración y la mantiene igual en todas.
 :::

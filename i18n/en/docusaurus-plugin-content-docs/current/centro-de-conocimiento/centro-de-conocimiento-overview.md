@@ -46,7 +46,7 @@ A file in a folder that is not shared with any agent is stored, but no agent rea
 
 ## Folder types {#tipos-de-carpeta}
 
-You choose it when you create the folder, and it cannot be changed later.
+You choose it when you create the folder. Only a **Standard** folder can change later, to **Smart Extract**.
 
 | Type | What it is for |
 |---|---|
@@ -63,7 +63,7 @@ You choose it when you create the folder, and it cannot be changed later.
 | Have an agent answer with my documents | [Agent knowledge](/centro-de-conocimiento/conocimiento-de-los-agentes) |
 | Adjust how agents search a folder | [Agents' search](/centro-de-conocimiento/busqueda-de-los-agentes) |
 | Update the documents after a change | [Update the documents](/centro-de-conocimiento/actualizar-los-documentos) |
-| Share the same search settings across folders | [Search profiles](/centro-de-conocimiento/perfiles-de-busqueda) |
+| Share the same search settings across folders | [Search templates](/centro-de-conocimiento/plantillas-de-busqueda) |
 | Give access to other people or to a workspace | [Sharing and permissions](/centro-de-conocimiento/compartir-y-permisos) |
 | Get data from invoices, delivery notes or forms | [Smart Extract](/centro-de-conocimiento/extraccion-inteligente) |
 | Work with YouTube videos or audio | [Multimedia](/centro-de-conocimiento/multimedia) |

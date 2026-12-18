@@ -23,7 +23,7 @@ Cada microagente tiene un **tipo**, que decide dónde se puede usar. El tipo se 
 | **Descriptor de imágenes** | Describe las imágenes de los PDF (gráficos, fotos, diagramas) para que los agentes puedan entenderlas | **Conversión de PDF** de las carpetas del Centro de Conocimiento (ver [Carpetas y archivos](/centro-de-conocimiento/carpetas-y-archivos#conversión-de-pdf)) |
 | **Analizador de conversaciones** | Analiza conversaciones para generar resumen, sentimiento, categoría y sugerencias de respuesta | Análisis de las conversaciones |
 | **Procesador de multimedia** | Analiza vídeos y audios de YouTube guardados en carpetas multimedia | Carpetas [Multimedia](/centro-de-conocimiento/multimedia) |
-| **Agente de búsqueda** | Busca en los documentos de las carpetas con los criterios y la terminología de la organización | **Búsqueda de los agentes** de las carpetas y los perfiles de búsqueda. Ver [Agente de búsqueda](#agente-de-búsqueda) |
+| **Agente de búsqueda** | Busca en los documentos de las carpetas con los criterios y la terminología de la organización | **Configuración de búsqueda** de las carpetas y las plantillas de búsqueda. Ver [Agente de búsqueda](#agente-de-búsqueda) |
 
 :::info Analizador de conversaciones
 La plataforma usa el **primer** analizador de conversaciones creado en la organización. Si hay varios, solo funciona ese.
@@ -95,7 +95,7 @@ Un **Agente de búsqueda** reemplaza al agente de búsqueda predeterminado de la
 
 - No tiene **Esquema de respuesta** ni **Instrucción de ejecución**: solo **Instrucciones del sistema**.
 - En las instrucciones van solo los **criterios y la terminología** del dominio: qué es relevante, sinónimos y siglas. La plataforma ya decide cómo buscar y cómo responder, así que no hace falta explicarlo.
-- Se asigna a carpetas, no a agentes: en **Búsqueda de los agentes** de una carpeta o en un perfil, campo **Agente de búsqueda**. Ver [Búsqueda de los agentes](/centro-de-conocimiento/busqueda-de-los-agentes#agente-de-búsqueda).
+- Se asigna a carpetas, no a agentes: en la **Configuración de búsqueda** de una carpeta o en una plantilla, campo **Agente de búsqueda**. Ver [Búsqueda de los agentes](/centro-de-conocimiento/busqueda-de-los-agentes#agente-de-búsqueda).
 - Solo se pueden elegir los agentes de búsqueda activos.
 
 Ejemplo de instrucciones del sistema:
@@ -116,7 +116,7 @@ En la lista, el tipo aparece debajo del nombre, y los microagentes que instala u
 
 ## Eliminar
 
-Si hay carpetas que usan el microagente, la plataforma lo avisa y pide escribir su nombre para confirmar. Un **Descriptor de imágenes** en uso por alguna carpeta no se puede eliminar: antes hay que cambiar el descriptor de esas carpetas. Lo mismo con un **Agente de búsqueda** que usan carpetas o perfiles: la plataforma indica cuántos y hay que asignarles otro agente de búsqueda primero.
+Si hay carpetas que usan el microagente, la plataforma lo avisa y pide escribir su nombre para confirmar. Un **Descriptor de imágenes** en uso por alguna carpeta no se puede eliminar: antes hay que cambiar el descriptor de esas carpetas. Lo mismo con un **Agente de búsqueda** que usan carpetas o plantillas: la plataforma indica cuántos y hay que asignarles otro agente de búsqueda primero.
 
 ## Buenas prácticas
 

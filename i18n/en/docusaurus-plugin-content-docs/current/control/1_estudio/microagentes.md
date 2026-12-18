@@ -23,7 +23,7 @@ Each micro-agent has a **type**, which decides where it can be used. You choose 
 | **Image Describer** | Describes the images in PDFs (charts, photos, diagrams) so agents can understand them | **PDF conversion** of Knowledge Hub folders (see [Folders and files](/centro-de-conocimiento/carpetas-y-archivos#conversión-de-pdf)) |
 | **Conversation Analyzer** | Analyzes conversations to produce a summary, sentiment, category and suggested replies | Conversation analysis |
 | **Multimedia Processor** | Analyzes YouTube videos and audio saved in multimedia folders | [Multimedia](/centro-de-conocimiento/multimedia) folders |
-| **Search agent** | Searches the documents in folders using the organization's criteria and terminology | **Agents' search** of folders and search profiles. See [Search agent](#agente-de-búsqueda) |
+| **Search agent** | Searches the documents in folders using the organization's criteria and terminology | **Search settings** of folders and search templates. See [Search agent](#agente-de-búsqueda) |
 
 :::info Conversation Analyzer
 The platform uses the **first** conversation analyzer created in the organization. If there are several, only that one works.
@@ -95,7 +95,7 @@ A **Search agent** replaces the platform's default search agent in the folders i
 
 - It has no **Response schema** or **Execution instruction**: only **System instructions**.
 - In the instructions, write only the domain's **criteria and terminology**: what is relevant, synonyms and acronyms. The platform already decides how to search and how to answer, so you don't need to explain that.
-- It's assigned to folders, not to agents: in a folder's **Agents' search** or in a profile, field **Search agent**. See [Agents' search](/centro-de-conocimiento/busqueda-de-los-agentes#agente-de-búsqueda).
+- It's assigned to folders, not to agents: in a folder's **Search settings** or in a template, field **Search agent**. See [Agents' search](/centro-de-conocimiento/busqueda-de-los-agentes#agente-de-búsqueda).
 - Only active search agents can be chosen.
 
 Example of system instructions:
@@ -116,7 +116,7 @@ In the list, the type shows under the name, and micro-agents installed by an app
 
 ## Delete {#eliminar}
 
-If folders use the micro-agent, the platform warns you and asks you to type its name to confirm. An **Image Describer** in use by any folder can't be deleted: first you have to change the describer of those folders. The same goes for a **Search agent** used by folders or profiles: the platform tells you how many, and you have to assign them another search agent first.
+If folders use the micro-agent, the platform warns you and asks you to type its name to confirm. An **Image Describer** in use by any folder can't be deleted: first you have to change the describer of those folders. The same goes for a **Search agent** used by folders or templates: the platform tells you how many, and you have to assign them another search agent first.
 
 ## Best practices {#buenas-prácticas}
 
