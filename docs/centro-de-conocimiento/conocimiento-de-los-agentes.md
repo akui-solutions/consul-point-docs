@@ -29,7 +29,7 @@ Un agente siempre tiene acceso de **Solo lectura**: consulta el contenido, pero 
 
 Antes de que un agente pueda leer un archivo, la plataforma lo prepara: extrae el texto (de los PDF, con el [servicio de conversión](/centro-de-conocimiento/carpetas-y-archivos#conversión-de-pdf) de la carpeta), lo divide en fragmentos y los indexa para poder buscar por significado y no solo por palabras exactas. Cómo se divide y qué recibe el agente en cada búsqueda se ajusta en [Búsqueda de los agentes](/centro-de-conocimiento/busqueda-de-los-agentes).
 
-La preparación empieza sola al compartir la carpeta con un agente y al subir archivos a una carpeta compartida. Tarda unos minutos por archivo; con muchos archivos, más. Si falla, la plataforma avisa con una notificación.
+La preparación empieza sola al compartir la carpeta con un agente y al subir archivos a una carpeta compartida. Tarda unos minutos por archivo; con muchos archivos, más. Mientras tanto, la lista muestra junto al archivo **Preparándose para agentes…**. Si falla, la plataforma avisa con una notificación y el archivo queda marcado con **No se ha podido preparar para agentes**, con el motivo; quien puede prepararlo lo pulsa para volver a intentarlo.
 
 ### Comprobar si un archivo está disponible
 
@@ -40,6 +40,7 @@ Al abrir un archivo, **Disponibilidad para agentes** indica su estado:
 | **Disponible** | Los agentes leen su contenido actual |
 | **Disponible · Actualización pendiente** | Los agentes lo consultan, pero con su contenido o la configuración anterior de la carpeta. Debajo se indica el motivo y qué hacer. Ver [Actualizar los documentos](/centro-de-conocimiento/actualizar-los-documentos#documentos-pendientes-en-la-lista) |
 | **Preparándose…** | En curso |
+| **No se ha podido preparar** | La preparación falló. Debajo se indica el motivo, por ejemplo que el PDF supera el número de páginas admitido, que no se pudo leer su texto o que el agente de descripción de imágenes de la carpeta ya no está disponible. Se ofrece **Volver a preparar** |
 | **No disponible todavía** | Los agentes tienen acceso a la carpeta, pero aún no pueden leer este archivo |
 
 ### Acciones manuales
@@ -52,7 +53,7 @@ Desde **Mostrar información**, en un archivo de una carpeta compartida con un a
 | **Volver a preparar** | El archivo cambió o se cambió la configuración de búsqueda de la carpeta. Los agentes lo leen de nuevo desde cero. Si cambió la conversión de PDF, antes hay que **Rehacer la versión en texto** |
 | **Retirar de los agentes** | Que los agentes dejen de leer este archivo concreto. El archivo no se borra y la carpeta sigue compartida |
 
-Preparar un archivo manualmente consume créditos de la organización. Estas acciones no están disponibles desde un espacio de trabajo.
+**Preparar para agentes** y **Volver a preparar** están disponibles para quien subió el archivo o tiene **Puede editar** sobre la carpeta. **Retirar de los agentes** requiere ser el propietario de la carpeta o tener **Puede administrar**. Preparar un archivo consume créditos de la organización.
 
 ## Cómo responde el agente
 

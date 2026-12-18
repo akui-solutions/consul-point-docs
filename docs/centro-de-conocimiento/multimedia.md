@@ -29,11 +29,26 @@ Estas carpetas no admiten archivos: cada recurso es un enlace.
 
 4. Pulsar **Guardar**.
 
+Al guardar, la plataforma empieza a obtener la transcripción del recurso. Puede tardar unos minutos.
+
 ## Transcripción y segmentos
 
-Al abrir un recurso se muestran dos pestañas:
+Al abrir un recurso se ve el reproductor y, debajo, **Última extracción**, con el número de extracciones hechas (**Extracciones: N**) y dos pestañas:
 
 - **Transcripción**: el texto completo, con **Copiar transcripción**.
 - **Segmentos**: la transcripción dividida en fragmentos.
 
-**Procesar** obtiene la transcripción si aún no existe, y **Reprocesar** la vuelve a obtener. **Abrir original** abre el vídeo en YouTube.
+**Extraer datos** obtiene la transcripción si aún no existe, y **Volver a extraer** crea una extracción nueva, después de confirmar. Las dos consumen créditos. Al lanzarlas, la plataforma avisa con **Solicitud enviada**: el resultado puede tardar unos minutos en aparecer y, mientras tanto, el botón muestra **Extrayendo datos…**.
+
+Si la extracción no carga, la ventana ofrece **Reintentar**; si el recurso no tiene extracción disponible, lo indica. **Abrir original** abre el vídeo en YouTube.
+
+## Editar y eliminar un recurso
+
+El menú de cada recurso tiene **Editar** y **Eliminar**:
+
+| Acción | Quién puede |
+|---|---|
+| **Editar** | Quien añadió el recurso, el propietario de la carpeta, o quien tiene **Puede editar** o **Puede administrar** sobre ella |
+| **Eliminar** | Quien añadió el recurso, el propietario de la carpeta, o quien tiene **Puede administrar** sobre ella |
+
+Además, hace falta el permiso de edición o de eliminación sobre el Centro de Conocimiento en el rol. Con **Puede ver**, el recurso se puede abrir y consultar, pero no aparece el menú. Esto vale también para las carpetas multimedia que llegan por **Compartidos conmigo**.

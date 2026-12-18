@@ -26,11 +26,16 @@ Una carpeta se puede compartir con un máximo de 10 personas y 5 agentes. Para c
 | Nivel | Qué permite |
 |---|---|
 | **Puede ver** | Abrir y descargar el contenido |
-| **Puede editar** | Además, subir archivos, crear subcarpetas, cambiar nombres, mover y preparar archivos para los agentes |
-| **Puede administrar** | Además, compartir, eliminar, gestionar aplicaciones y extraer datos |
+| **Puede editar** | Además, subir archivos y recursos multimedia, crear subcarpetas, editar la carpeta, cambiar el nombre de los archivos, moverlos, prepararlos para los agentes y lanzar **Extraer datos** en toda la carpeta |
+| **Puede administrar** | Además, compartir, eliminar, gestionar aplicaciones y extraer o borrar los datos de un archivo concreto |
 | **Solo lectura** | El nivel fijo de los agentes: consultan el contenido sin modificarlo |
 
-El nivel de acceso a la carpeta se suma al rol de la persona: para editar hace falta, además, un rol con permiso de edición sobre Centro de Conocimiento. Ver [Roles](/organizacion/roles).
+El nivel de acceso a la carpeta se suma al rol de la persona: para editar hace falta, además, un rol con permiso de edición sobre Centro de Conocimiento, y para eliminar, uno con permiso de eliminación. Ver [Roles](/organizacion/roles).
+
+Dos casos que dan más acceso que el nivel:
+
+- **Lo que sube cada uno.** Quien sube un archivo o añade un recurso multimedia puede cambiarle el nombre, eliminarlo, prepararlo y extraer sus datos, aunque en la carpeta solo tenga **Puede editar**.
+- **El propietario de la carpeta.** Tiene **Puede administrar** sobre todo lo que otros suben a ella, también en sus subcarpetas.
 
 ## Herencia
 
@@ -47,3 +52,5 @@ Al quitar el acceso a un agente, deja de buscar en esa carpeta.
 - Quien recibe una carpeta la encuentra en **Compartidos conmigo**.
 - Los miembros de un espacio de trabajo encuentran las carpetas compartidas con el espacio al trabajar dentro de él.
 - En **Mis documentos**, la columna **Compartido con** y **Ver detalles** (**Quién tiene acceso**) muestran con quién está compartida cada carpeta.
+
+Un enlace a una carpeta que otra persona ha compartido se abre en **Compartidos conmigo**. Si la carpeta se ha eliminado o ya no se tiene acceso, la plataforma muestra **No se ha podido abrir esta carpeta**, con un botón para volver al inicio del espacio.

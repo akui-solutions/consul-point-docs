@@ -68,7 +68,7 @@ const sidebars: SidebarsConfig = {
         'centro-de-conocimiento/conocimiento-de-los-agentes',
         'centro-de-conocimiento/busqueda-de-los-agentes',
         'centro-de-conocimiento/actualizar-los-documentos',
-        'centro-de-conocimiento/perfiles-de-busqueda',
+        'centro-de-conocimiento/plantillas-de-busqueda',
         'centro-de-conocimiento/compartir-y-permisos',
         'centro-de-conocimiento/extraccion-inteligente',
         'centro-de-conocimiento/multimedia',

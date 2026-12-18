@@ -19,7 +19,7 @@ How to organize the content of the Knowledge Hub: create folders, find files and
    |---|---|
    | **Folder name** | Required, between 2 and 60 characters. It cannot be repeated within the same folder |
    | **Description** | Optional, between 2 and 255 characters |
-   | **Folder type** | **Standard**, **Smart Extract** or **Multimedia**. It cannot be changed later |
+   | **Folder type** | **Standard**, **Smart Extract** or **Multimedia**. A **Standard** folder can later be converted into a Smart Extract folder; the other types don't change. See [Smart Extract](/centro-de-conocimiento/extraccion-inteligente) |
    | **Advanced options** | How the folder's PDFs are converted to text. See below |
 
 3. Click **Create folder**.
@@ -34,7 +34,7 @@ In **Advanced options** you choose how the PDFs in the folder and its subfolders
 
 | Service | When to use it |
 |---|---|
-| **Essential** | PDFs with selectable text, such as those created with Word. Keeps text and tables, not images. Free |
+| **Essential** | PDFs with selectable text, such as those created with Word. Keeps text and tables, not images. Free, except for scanned pages: recognizing their text when the PDF is prepared for agents uses credits |
 | **Advanced** | Scanned documents, multiple columns or complex tables. It can keep images with a description, so agents understand them too. Uses credits |
 
 In the same section, **Image describer** lets you choose an agent to describe the images in the PDFs. If you leave it empty, the platform describes them automatically.
@@ -43,7 +43,9 @@ A subfolder uses the conversion of the nearest parent folder that has one config
 
 Changing the service doesn't redo the text versions already created: the new one is used for the next ones. In a folder shared with agents, its PDFs are left pending an update. See [Update the documents](/centro-de-conocimiento/actualizar-los-documentos).
 
-In a folder shared with an agent, **Edit folder** also shows, under **Advanced options**, the **Agents' search** row, with the settings in use and the documents pending an update. See [Agents' search](/centro-de-conocimiento/busqueda-de-los-agentes).
+In a folder shared with an agent, **Edit folder** also shows, under **Advanced options**, the **Search settings** row, with the settings in use and the documents pending an update. See [Agents' search](/centro-de-conocimiento/busqueda-de-los-agentes).
+
+If you close the window with unsaved changes, the platform asks first (**Discard unsaved changes?**).
 
 ## Browse and find content {#navegar-y-encontrar-contenido}
 
@@ -55,13 +57,15 @@ In a folder shared with an agent, **Edit folder** also shows, under **Advanced o
 
 ## Actions on content {#acciones-sobre-el-contenido}
 
-Each folder and each file has an actions menu. Only the actions the user can perform are shown, depending on their role and their permission on the folder (see [Sharing and permissions](/centro-de-conocimiento/compartir-y-permisos)).
+Each folder and each file has an actions menu. A folder's actions are also in the menu next to its name when you open it. Only the actions you can perform are shown, depending on your role and your permission on the folder (see [Sharing and permissions](/centro-de-conocimiento/compartir-y-permisos)).
 
 | Action | On | What it does |
 |---|---|---|
 | **Share** | Folders | Gives access to people, workspaces or agents |
 | **Download** | Files | Downloads the original file |
 | **Edit folder** | Folders | Changes the name, description and settings |
+| **Search settings** | Folders shared with agents | How the documents are prepared and how agents search. See [Agents' search](/centro-de-conocimiento/busqueda-de-los-agentes) |
+| **Extract data** | Smart Extract folders | Extracts the data from the folder's documents. Only in the menu next to the folder's name. See [Smart Extract](/centro-de-conocimiento/extraccion-inteligente#extraer-los-datos-de-toda-la-carpeta) |
 | **Rename** | Files | Between 1 and 100 characters, without spaces or the characters `/ : ; ' "` |
 | **Create text version** | PDF | Converts the PDF to text. See [Upload documents](/centro-de-conocimiento/subir-documentos#versión-en-texto-de-los-pdf) |
 | **Move to…** | Both | Moves the item to another folder |
@@ -70,6 +74,8 @@ Each folder and each file has an actions menu. Only the actions the user can per
 | **Delete** | Both | See below |
 
 When you open a file, its preview is shown. **Show information** tells you, among other things, its **Availability for agents** (see [Agent knowledge](/centro-de-conocimiento/conocimiento-de-los-agentes)).
+
+If the file came from the [Smart Inbox](/modulos/bandeja-inteligente), the information also shows where it came from: who saved it (**Saved by**), **View original email**, the email's attachments with their status and, if a rule analyzed it, the **Email analysis** (rule, extractor and where the result was saved, with **View analysis result**).
 
 ### Move content {#mover-contenido}
 

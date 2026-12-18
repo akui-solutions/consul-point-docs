@@ -67,7 +67,7 @@ In a [Smart Extract](/centro-de-conocimiento/extraccion-inteligente) folder, the
 
 A text version is a copy of the PDF converted to text, saved next to the original, that you can review and download. It is useful for checking how an agent "sees" the document, especially with scanned documents or PDFs with tables.
 
-- When you upload PDFs, the window offers **Convert the PDFs to text**. It then asks whether to create the versions now.
+- When you upload PDFs, the window offers **Convert the PDFs to text**. It then asks whether to create the versions now (**Create text versions?**), so you can choose which PDFs or click **Not now**. If they aren't created then, they are created when the PDF is prepared for agents.
 - For a PDF that is already uploaded: **Create text version** in its menu, or **Redo text version** if it already has one. Redoing it replaces the previous one, which can't be recovered. The original PDF doesn't change.
 
-The conversion uses the service configured on the folder, **Essential** or **Advanced** (see [PDF conversion](/centro-de-conocimiento/carpetas-y-archivos#conversión-de-pdf)). **Advanced** uses credits.
+The conversion uses the service configured on the folder, **Essential** or **Advanced** (see [PDF conversion](/centro-de-conocimiento/carpetas-y-archivos#conversión-de-pdf)). **Advanced** uses credits, and with **Essential**, reading scanned pages when the PDF is prepared for agents also uses them. If **Essential** finds no text in a PDF, the platform suggests **Convert with Advanced**.

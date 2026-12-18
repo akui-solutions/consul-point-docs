@@ -92,6 +92,10 @@ const config: Config = {
             from: '/modulos/complementos/portal/espacios-de-trabajo',
             to: '/modulos/espacios-de-trabajo',
           },
+          {
+            from: '/centro-de-conocimiento/perfiles-de-busqueda',
+            to: '/centro-de-conocimiento/plantillas-de-busqueda',
+          },
         ],
       },
     ],

@@ -26,11 +26,16 @@ A folder can be shared with up to 10 people and 5 agents. To share with a worksp
 | Level | What it allows |
 |---|---|
 | **Can view** | Open and download the content |
-| **Can edit** | Also upload files, create subfolders, rename, move and prepare files for agents |
-| **Can manage** | Also share, delete, manage apps and extract data |
+| **Can edit** | Also upload files and media resources, create subfolders, edit the folder, rename files, move them, prepare them for agents and run **Extract data** on the whole folder |
+| **Can manage** | Also share, delete, manage apps and extract or delete the data of a specific file |
 | **Read only** | The fixed level for agents: they consult the content without changing it |
 
-The folder access level adds to the person's role: to edit, they also need a role with edit permission on Knowledge Hub. See [Roles](/organizacion/roles).
+The folder access level adds to the person's role: to edit, they also need a role with edit permission on Knowledge Hub, and to delete, one with delete permission. See [Roles](/organizacion/roles).
+
+Two cases give more access than the level:
+
+- **What each person uploads.** Whoever uploads a file or adds a media resource can rename it, delete it, prepare it and extract its data, even if they only have **Can edit** on the folder.
+- **The folder owner.** Has **Can manage** on everything others upload to it, including in its subfolders.
 
 ## Inheritance {#herencia}
 
@@ -47,3 +52,5 @@ When you remove an agent's access, it stops searching that folder.
 - Whoever receives a folder finds it in **Shared with me**.
 - Members of a workspace find the folders shared with the workspace when working inside it.
 - In **My documents**, the **Shared with** column and **View details** (**Who has access**) show who each folder is shared with.
+
+A link to a folder that someone else has shared opens in **Shared with me**. If the folder has been deleted or you no longer have access, the platform shows **This folder couldn't be opened**, with a button to go back to the start of the workspace.
