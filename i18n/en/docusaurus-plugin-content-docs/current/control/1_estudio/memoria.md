@@ -97,7 +97,7 @@ What the agent remembers about a person is private.
 |---|---|---|---|
 | A person in the organization | Only that person | View, correct and delete | In the conversation, **Agent memory**. See [What the agent remembers](/conversaciones/conversar-con-un-agente#lo-que-recuerda-el-agente) |
 | A person in the organization, by an administrator | Nobody else: the administrator only sees whether it exists and when it was last updated | Delete | Agent's **Memory** tab → **Delete a person's memory…** |
-| A channel contact | Administrators | View and delete | In the channel conversation, **Agent memory** (see [Channels and human support](/conversaciones/canales-y-atencion-humana#memoria-del-contacto)), or on the agent's **Memory** tab, in [Contacts it remembers](#contactos-que-recuerda) |
+| A channel contact | Administrators | View and delete | In the channel conversation, **Agent memory** (see [Channels and human support](/conversaciones/canales-y-atencion-humana#memoria-del-contacto)), on the agent's **Memory** tab, in [Contacts it remembers](#contactos-que-recuerda), or on the contact's record, **Activity** tab, in [Agent memory](/modulos/contactos#actividad) |
 | An API user | The integrator, with the API key | View and delete | See [Agents API](/api-agentes#memoria-por-usuario-final) |
 
 ### Delete a person's memory {#borrar-la-memoria-de-una-persona}

@@ -97,7 +97,7 @@ Lo que el agente recuerda de una persona es privado.
 |---|---|---|---|
 | Una persona de la organización | Solo esa persona | Ver, corregir y borrar | En la conversación, **Memoria del agente**. Ver [Lo que recuerda el agente](/conversaciones/conversar-con-un-agente#lo-que-recuerda-el-agente) |
 | Una persona de la organización, por un administrador | Nadie más: el administrador solo ve si existe y cuándo se actualizó | Borrar | Pestaña **Memoria** del agente → **Borrar la memoria de una persona…** |
-| Un contacto de un canal | Los administradores | Ver y borrar | En la conversación del canal, **Memoria del agente** (ver [Canales y atención humana](/conversaciones/canales-y-atencion-humana#memoria-del-contacto)), o en la pestaña **Memoria** del agente, en [Contactos que recuerda](#contactos-que-recuerda) |
+| Un contacto de un canal | Los administradores | Ver y borrar | En la conversación del canal, **Memoria del agente** (ver [Canales y atención humana](/conversaciones/canales-y-atencion-humana#memoria-del-contacto)), en la pestaña **Memoria** del agente, en [Contactos que recuerda](#contactos-que-recuerda), o en la ficha del contacto, pestaña **Actividad**, en [Memoria de agentes](/modulos/contactos#actividad) |
 | Un usuario de la API | Quien integra, con la clave de API | Ver y borrar | Ver [API de agentes](/api-agentes#memoria-por-usuario-final) |
 
 ### Borrar la memoria de una persona
