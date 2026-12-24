@@ -28,7 +28,13 @@ Una carpeta se puede compartir con un máximo de 10 personas y 5 agentes. Para c
 | **Puede ver** | Abrir y descargar el contenido |
 | **Puede editar** | Además, subir archivos y recursos multimedia, crear subcarpetas, editar la carpeta, cambiar el nombre de los archivos, moverlos, prepararlos para los agentes y lanzar **Extraer datos** en toda la carpeta |
 | **Puede administrar** | Además, compartir, eliminar, gestionar aplicaciones y extraer o borrar los datos de un archivo concreto |
-| **Solo lectura** | El nivel fijo de los agentes: consultan el contenido sin modificarlo |
+
+Los agentes solo pueden tener dos niveles:
+
+| Nivel del agente | Qué permite |
+|---|---|
+| **Puede ver** | Usar en sus respuestas los documentos de la carpeta |
+| **Puede editar** | Además, guardar en ella los documentos que genera. Ver [Generar documentos](/control/estudio/agentes#generar-documentos) |
 
 El nivel de acceso a la carpeta se suma al rol de la persona: para editar hace falta, además, un rol con permiso de edición sobre Centro de Conocimiento, y para eliminar, uno con permiso de eliminación. Ver [Roles](/organizacion/roles).
 

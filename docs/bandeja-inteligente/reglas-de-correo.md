@@ -171,7 +171,7 @@ El menú de cada regla permite:
 |---|---|
 | **Ver detalle** | Abre el detalle de la regla |
 | **Editar** | Cambia la regla, salvo la cuenta |
-| **Archivar adjuntos** | Solo en las reglas que archivan. Guarda los adjuntos de los correos que ya cumplen la regla |
+| **Archivar adjuntos** | Solo en las reglas que archivan. Guarda los adjuntos de los correos que ya cumplen la regla. La regla tiene que estar activa |
 | **Desactivar** / **Activar** | Una regla desactivada deja de capturar y procesar correos hasta que se vuelve a activar. Pide confirmación |
 | **Eliminar** | Borra la regla. No se puede deshacer |
 

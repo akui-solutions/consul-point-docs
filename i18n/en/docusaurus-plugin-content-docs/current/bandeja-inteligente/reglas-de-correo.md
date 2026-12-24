@@ -171,7 +171,7 @@ Each rule's menu lets you:
 |---|---|
 | **View details** | Opens the rule's details |
 | **Edit** | Changes the rule, except the account |
-| **Archive attachments** | Only in rules that archive. Saves the attachments of the emails that already match the rule |
+| **Archive attachments** | Only in rules that archive. Saves the attachments of the emails that already match the rule. The rule must be active |
 | **Deactivate** / **Activate** | A deactivated rule stops capturing and processing emails until it is activated again. It asks for confirmation |
 | **Delete** | Deletes the rule. This cannot be undone |
 

@@ -25,7 +25,7 @@ Para ver cómo lo recibe cada organización, ver [Agentes del catálogo](/contro
 | Las habilidades asignadas | Los permisos y los espacios de trabajo |
 | Los esquemas de datos que usan | Las conversaciones |
 | Los documentos propios del agente y de sus especialistas | Lo que el agente recuerda de cada persona |
-| La imagen del agente | |
+| La imagen del agente | La carpeta de destino de [Generar documentos](/control/estudio/agentes#generar-documentos) |
 
 Las organizaciones que lo instalan pueden usarlo, pero no ven sus instrucciones, el contenido de sus documentos ni el de sus habilidades.
 

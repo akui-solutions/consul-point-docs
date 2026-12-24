@@ -44,6 +44,7 @@ Cada persona recibe solo los avisos que le corresponden por lo que hace o admini
 |---|---|
 | **Procesando documentos** / **Documento listo** | Se están preparando los documentos de una carpeta para los agentes, o uno ya está disponible. Ver [Conocimiento de los agentes](/centro-de-conocimiento/conocimiento-de-los-agentes) |
 | **PDF convertido** / **No se ha podido convertir el PDF** | Terminó la conversión de un PDF |
+| **Documento no guardado en la carpeta** | Un agente propio entregó un documento en el chat, pero no pudo guardar la copia en su carpeta. Ver [Generar documentos](/control/estudio/agentes#generar-documentos) |
 | **Correos procesados** | La [Bandeja Inteligente](/modulos/bandeja-inteligente) revisó correos y guardó sus archivos |
 | **Nuevo mensaje** | Alguien escribió en una conversación compartida |
 | **Supervisión solicitada** / **Conversación sin atender** | Una conversación de un canal pide atención humana, o lleva tiempo sin respuesta. Ver [Canales y atención humana](/conversaciones/canales-y-atencion-humana) |

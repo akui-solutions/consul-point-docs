@@ -38,7 +38,14 @@ When you open a resource you see the player and, below it, **Latest extraction**
 - **Transcript**: the full text, with **Copy transcription**.
 - **Segments**: the transcript split into chunks.
 
-**Extract data** gets the transcript if it does not exist yet, and **Extract again** creates a new extraction, after you confirm. Both use credits. When you start them, the platform shows **Request sent**: the result can take a few minutes to appear and, meanwhile, the button shows **Extracting data…**.
+**Extract data** gets the transcript if it does not exist yet, and **Extract again** creates a new extraction, after you confirm. Both use credits. When you start them, the platform shows **Request sent**: the result can take a few minutes to appear and, meanwhile, the button shows **Extracting data…**. With the window open, the status changes on its own:
+
+| Message | What it means |
+|---|---|
+| **Queued…** | The extraction is waiting its turn |
+| **An extraction is already running** | Someone else, or the platform itself when the resource was added, already started it. The result will show up in the window |
+| **The data could not be extracted. Try again.** | It failed and there is no previous data |
+| **The new extraction failed. The previous one is shown.** | It failed, but the data from the last one that finished is kept |
 
 If the extraction doesn't load, the window offers **Retry**; if the resource has no extraction available, it says so. **Open original** opens the video on YouTube.
 
@@ -50,5 +57,6 @@ Each resource's menu has **Edit** and **Delete**:
 |---|---|
 | **Edit** | Whoever added the resource, the folder owner, or anyone with **Can edit** or **Can manage** on it |
 | **Delete** | Whoever added the resource, the folder owner, or anyone with **Can manage** on it |
+| **Extract data** and **Extract again** (inside the resource) | The same people who can delete it |
 
 Your role also needs edit or delete permission on the Knowledge Hub. With **Can view**, you can open and consult the resource, but the menu doesn't appear. This also applies to multimedia folders that arrive through **Shared with me**.

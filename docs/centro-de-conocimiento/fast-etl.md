@@ -130,6 +130,8 @@ Si el archivo todavía no se ha extraído, la sección lo dice (**Este archivo a
 | **Notas** | Una nota libre sobre la extracción, de hasta 500 caracteres |
 | **Eliminar extracción** | Borra los datos extraídos. El archivo no se ve afectado |
 
+Si el archivo ya se está extrayendo, la plataforma avisa con **Ya hay una extracción en curso** y el resultado aparece ahí mismo al terminar.
+
 Estas acciones, y la nota, solo aparecen a quien es propietario del archivo o tiene **Puede administrar** sobre la carpeta (el propietario de la carpeta lo tiene sobre lo que otros suben a ella).
 
 Si los datos no cumplen el esquema, la sección lo indica (**Los datos no cumplen el esquema**) y lista los problemas con **Ver problemas**. Conviene revisarlos antes de usar esos datos en otra aplicación.

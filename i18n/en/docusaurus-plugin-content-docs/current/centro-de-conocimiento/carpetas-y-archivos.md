@@ -73,7 +73,7 @@ Each folder and each file has an actions menu. A folder's actions are also in th
 | **View details** | Folders | Location, dates, extraction settings and who has access |
 | **Delete** | Both | See below |
 
-When you open a file, its preview is shown. **Show information** tells you, among other things, its **Availability for agents** (see [Agent knowledge](/centro-de-conocimiento/conocimiento-de-los-agentes)).
+When you open a file, its preview is shown. If the file is damaged or can't be read, the window says so. **Show information** tells you, among other things, its **Availability for agents** (see [Agent knowledge](/centro-de-conocimiento/conocimiento-de-los-agentes)).
 
 If the file came from the [Smart Inbox](/modulos/bandeja-inteligente), the information also shows where it came from: who saved it (**Saved by**), **View original email**, the email's attachments with their status and, if a rule analyzed it, the **Email analysis** (rule, extractor and where the result was saved, with **View analysis result**).
 

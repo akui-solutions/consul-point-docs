@@ -68,6 +68,15 @@ description: Soluciones a los problemas más habituales al crear y usar agentes,
 | No aparece la pestaña **Biblioteca de esquemas** | Con los roles predeterminados, es solo para administradores |
 | **Tu suscripción actual no incluye modelos propios** | Los modelos propios de la organización (**Custom**) dependen de la suscripción |
 
+## El agente no genera documentos
+
+| Causa | Solución |
+|---|---|
+| No tiene la función **Generar documentos** | Pestaña **Capacidades**, **Gestionar funciones** y activarla |
+| Se pidió un Excel sin datos en tabla | Pedir que organice los datos en una tabla, o elegir PDF o Word |
+| El documento es demasiado largo, o se pidieron más de 3 a la vez | Dividirlo en varios, o pedir el resto en el siguiente mensaje |
+| El documento está en el chat, pero no en la carpeta | Revisar la carpeta de destino en la tarjeta **Generar documentos**. Ver [Generar documentos](/control/estudio/agentes#generar-documentos) |
+
 ## No se puede eliminar
 
 | Síntoma | Causa y solución |

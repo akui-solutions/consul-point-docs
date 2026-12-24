@@ -114,6 +114,7 @@ Esta sección solo aparece al crear el agente: después, las funciones y habilid
 | **Texto a voz** | Leer en voz alta las respuestas. Consume créditos |
 | **Voz a texto** | Convertir voz a texto |
 | **Adjuntar archivos** | Subir y procesar archivos |
+| **Generar documentos** | Crear archivos PDF, Word y Excel en la conversación. Después de crear el agente se puede elegir la carpeta donde se guarda una copia. Ver [Generar documentos](/control/estudio/agentes#generar-documentos) |
 | **Fuentes certificadas** | Usar fuentes de información verificadas, promovidas por Cala AI. Se activan en cada conversación con el botón **Fuentes certificadas** |
 
 Los especialistas solo pueden tener **Acceso al centro de conocimiento**. Los microagentes no tienen funciones integradas.

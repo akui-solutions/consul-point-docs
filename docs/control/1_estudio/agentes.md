@@ -44,6 +44,36 @@ Reúne lo que el agente puede hacer, en una lista de secciones a la izquierda, c
 
 <Screenshot src="/img/estudio/capacidades-agente.png" alt="Pestaña Capacidades en el detalle de un agente" caption="Detalle de un agente → Capacidades" />
 
+#### Generar documentos
+
+Con la función **Generar documentos**, el agente crea archivos PDF, Word o Excel cuando se le piden y los entrega en la conversación (ver [Documentos que genera el agente](/conversaciones/conversar-con-un-agente#documentos-que-genera-el-agente)). También puede guardar una copia de cada uno en una carpeta del Centro de Conocimiento.
+
+Para elegir la carpeta:
+
+1. En la tarjeta **Generar documentos**, pulsar el engranaje (**Configurar**).
+2. En **Carpeta de destino de los documentos**, elegir una carpeta propia o compartida.
+3. Si el agente no tiene permiso de edición sobre la carpeta, la ventana lo avisa. **Dar permiso de edición** se lo concede en ese momento.
+4. Pulsar **Guardar cambios**.
+
+<Screenshot src="/img/estudio/generar-documentos.png" alt="Ventana Generar documentos de un agente, con la carpeta de destino" caption="Carpeta de destino de los documentos" maxWidth={560} />
+
+La carpeta es opcional: sin ella, los documentos solo quedan en el chat. Configurarla requiere permiso de editar **Estudio** y acceso al **Centro de Conocimiento**. En los agentes del catálogo no se puede elegir.
+
+| Lo que muestra la tarjeta | Qué significa |
+|---|---|
+| **Los documentos solo quedan en el chat** | No hay carpeta de destino |
+| **Se guardan en "…"** | Se guarda una copia en esa carpeta |
+| **La carpeta de destino ya no está disponible** | Se eliminó. Elegir otra o quitarla |
+| **El agente no puede guardar en esta carpeta** | El agente perdió el permiso de edición. Dárselo de nuevo o elegir otra carpeta |
+
+- Si el agente recibe el acceso de una carpeta superior, el permiso se cambia en esa carpeta. Si quien configura no puede compartirla, tiene que pedírselo al propietario.
+- La copia es un archivo más de la carpeta: el agente no la usa en sus respuestas hasta que se [prepara para los agentes](/centro-de-conocimiento/conocimiento-de-los-agentes).
+- Si una copia no se puede guardar, el documento se entrega igual en el chat y quien creó el agente recibe el aviso **Documento no guardado en la carpeta**.
+
+:::warning El permiso también abre la carpeta al agente
+Con permiso sobre la carpeta, el agente puede usar en sus respuestas los documentos preparados que contiene. Conviene una carpeta dedicada a los documentos generados.
+:::
+
 #### Consulta y escritura de datos
 
 Un agente puede trabajar con los registros de las aplicaciones integradas de la organización: por ejemplo, consultar el estado de un pedido o guardar la dirección de entrega que da el cliente. Cada modelo de datos decide primero qué campos pueden leer o completar los agentes (ver [Datos para los agentes](/aplicaciones-integradas/modelos-y-acceso-a-los-datos#datos-para-los-agentes)); después, en estas secciones se elige qué agentes los usan.

@@ -17,7 +17,7 @@ Hay dos caminos, con el mismo resultado:
 - Desde el Centro de Conocimiento: **Compartir** la carpeta y añadir el agente (ver [Compartir y permisos](/centro-de-conocimiento/compartir-y-permisos)).
 - Desde el [Estudio](/modulos/estudio): vincular la carpeta en la configuración del agente.
 
-Un agente siempre tiene acceso de **Solo lectura**: consulta el contenido, pero no lo modifica. Una carpeta se puede compartir con un máximo de 5 agentes.
+Con **Puede ver**, el agente consulta el contenido, pero no lo modifica. Con **Puede editar**, además guarda en la carpeta los [documentos que genera](/control/estudio/agentes#generar-documentos). Una carpeta se puede compartir con un máximo de 5 agentes.
 
 ## Qué lee el agente
 

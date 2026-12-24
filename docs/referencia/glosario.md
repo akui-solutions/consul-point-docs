@@ -39,6 +39,7 @@ Los términos que aparecen en la plataforma y en esta documentación, en orden a
 ## D
 
 - **Distribuidora**: organización que lleva a otras organizaciones de ConsulPoint y puede publicar agentes en el catálogo para ellas. Ver [Publicar agentes en el catálogo](/control/estudio/publicar-agentes).
+- **Documento generado**: archivo PDF, Word o Excel que un agente crea y entrega en la conversación, con la función integrada **Generar documentos**. Ver [Documentos que genera el agente](/conversaciones/conversar-con-un-agente#documentos-que-genera-el-agente).
 
 ## E
 

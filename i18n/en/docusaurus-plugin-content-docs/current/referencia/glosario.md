@@ -48,6 +48,10 @@ The terms that appear on the platform and in this documentation, in alphabetical
 
 - **Folder**: unit used to organize and share knowledge. It can be **Standard**, **Multimedia** or **Fast ETL**. See [Folders and files](/centro-de-conocimiento/carpetas-y-archivos).
 
+## G {#g}
+
+- **Generated document**: PDF, Word or Excel file that an agent creates and delivers in the conversation, with the built-in function **Generate documents**. See [Documents the agent generates](/conversaciones/conversar-con-un-agente#documentos-que-genera-el-agente).
+
 ## I {#i}
 
 - **Integrated app**: app with its own screen that is shown inside ConsulPoint and works with the organization's data. By origin, it is **From the catalog** or **Custom**; by type, **Extension**, **Viewer** or **Filter**. See [Integrated apps](/aplicaciones-integradas).
