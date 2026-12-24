@@ -21,7 +21,7 @@ The module has two tabs:
 | Tab | Content | Filters |
 |---|---|---|
 | **People** | Name, email, phone, entity, contact types, tags and owner. People who are also platform users carry the **User** badge | Search by name, email or phone; **Contact type**, **Entity**, **Owner**, **Card type** (**Users** or **Contacts**) and **Tag** |
-| **Entities** | Legal name, tax ID, number of members, contact types, tags and owner | Search by legal name, trade name or tax ID; **Contact type**, **Owner** and **Tag** |
+| **Entities** | Legal name, tax ID, number of members, contact types, tags and owner. **External ID** is hidden and is turned on in **Columns** | Search by legal name, trade name, tax ID or external ID; **Contact type**, **Owner** and **Tag** |
 
 If some filters don't fit in the bar, **More filters** shows the rest. If a filter finds nothing, the table offers to clear them.
 
@@ -35,7 +35,7 @@ Contact types and tags are managed in Settings. See [Contact types](/organizacio
 
 - **New contact**: a person. A first name or last name is enough; you can also add an ID document, entities, contact details (email, phone, WhatsApp, Telegram…), addresses, contact types, tags, owner and notes.
 - **Contact from a user**: creates the record from a platform user.
-- **New entity**: a company or organization, to which people are then linked.
+- **New entity**: a company or organization, to which people are then linked. Only the legal name is required. The **External ID** is the one that entity has in an ERP or another system: up to 100 characters, and no two entities can share it. If another one already has it, **Another entity already uses this ID.** appears.
 
 When you create a contact, if it looks like an existing one, the platform warns you with **This may already exist**.
 
@@ -54,11 +54,13 @@ The details are arranged in cards, in two columns:
 
 Each card is edited separately. An empty card says so in one line and offers to add what is missing (**Add detail**, **Add address**, **Add note**). Fields without a value say what is missing, such as **Not set** or **Unassigned**. In **Entities**, **Add entity** links another one, and each one's menu offers **Edit relationship** and **Unlink**: neither the contact nor the entity is deleted. Editing requires edit permission on **Contacts**.
 
+A WhatsApp channel shows **Opted out** if the person no longer receives templates, with the date and the reason. With edit permission, each WhatsApp channel's menu offers **Opt out of templates** or **Remove opt-out**. See [Opting out of WhatsApp templates](/conversaciones/canales-y-atencion-humana#baja-de-las-plantillas-de-whatsapp).
+
 <Screenshot src="/img/en/contactos/ficha.png" alt="A contact's record" caption="A contact's record → Details" />
 
 ### Activity {#actividad}
 
-- **Conversations**: the contact's conversations on every channel, 10 at a time (**Load more**). Each one shows its channel's icon and the connection's name (or **Internal** and **External app**), with **· Group** if it is a Telegram group, the agent that handled it, the date and the status (**Pending**, **In progress** or **Resolved**).
+- **Conversations**: the contact's conversations on every channel, 10 at a time (**Load more**). Each one shows its channel's icon and the connection's name (or **Internal** and **External app**), with **· Group** if it is a Telegram group, the agent that handled it, the date and the status (**Pending**, **In progress** or **Resolved**). A phone icon next to **In progress** means it was taken from the phone.
 - **Agent memory**, for administrators only: the agents with [memory](/control/estudio/memoria) that handled the contact, by channel. Each one shows **Has data** or **No data**, the date of the last update and, if the agent was deactivated or withdrawn, **Deactivated**. Open one to see what that agent remembers about the contact; **Delete memory** deletes it after you confirm. What an agent remembers is deleted on its own after a long time without messages with it.
 
 <Screenshot src="/img/en/contactos/ficha-actividad.png" alt="Activity tab of a contact's record" caption="A contact's record → Activity" />
@@ -69,16 +71,20 @@ The changes [integrated apps](/aplicaciones-integradas) made to the contact, new
 
 <Screenshot src="/img/en/contactos/ficha-historial.png" alt="History tab of a contact's record" caption="A contact's record → History" />
 
-Apps only fill in details that were empty, and only assign the contact types and tags your organization allows them. See [Contact types and tags](/aplicaciones-integradas/administrar#tipos-de-contacto-y-etiquetas).
+For people, apps only fill in details that were empty. They also only assign the contact types and tags your organization allows them. See [Contact types and tags](/aplicaciones-integradas/administrar#tipos-de-contacto-y-etiquetas).
 
 ### An entity's record {#la-ficha-de-una-entidad}
 
-It has two tabs:
+It has three tabs:
 
-- **Details**: **General information** on the left, and its contact details, addresses and notes on the right.
+- **Details**: **General information** on the left, with the **External ID**, and its contact details, addresses and notes on the right.
 - **Members**: a table of the linked contacts and their role, with a search box. Each name opens their record. With edit permission, **Link contact** adds one, and each row's menu offers **Edit role** and **Unlink**: neither the contact nor the entity is deleted.
 
 <Screenshot src="/img/en/contactos/entidad-miembros.png" alt="Members tab of an entity's record" caption="An entity's record → Members" />
+
+- **History**: the changes integrated apps made, as in a person's record. Unlike with people, apps can also replace or remove details an entity already had: each change shows the previous value, struck through, and the new one.
+
+<Screenshot src="/img/en/contactos/entidad-historial.png" alt="History tab of an entity's record" caption="An entity's record → History" />
 
 When you delete an entity, its people remain.
 

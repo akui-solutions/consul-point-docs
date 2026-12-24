@@ -18,8 +18,8 @@ Types classify the people and entities in [Contacts](/modulos/contactos): **Clie
 
 | Origin | Types |
 |---|---|
-| **Built-in** | **Client**, **Lead**, **Supplier**, **Partner** and **Collaborator**. They are always available and cannot be edited or deleted: they show a padlock instead of the menu |
-| **Custom** | The ones your organization creates |
+| **Built-in** | **Client**, **Lead**, **Supplier**, **Partner** and **Collaborator**. They are always available and cannot be edited or deleted: they show a padlock instead of the menu. Their name is shown in the platform's language |
+| **Custom** | The ones your organization creates. They keep the name you gave them, in any language |
 
 ## Create a type {#crear-un-tipo}
 

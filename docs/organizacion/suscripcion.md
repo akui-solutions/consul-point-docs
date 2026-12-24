@@ -84,7 +84,7 @@ Las solicitudes de suscripción de la organización.
 - Si hay una solicitud pendiente, aparece arriba como **Solicitud en curso**, con la suscripción pedida, la fecha y los botones **Cancelar solicitud** y **Ver detalles**.
 - Debajo, **Solicitudes de suscripción** lista el historial con la **Suscripción**, el **Estado**, quién la pidió (**Solicitada por**) y la **Fecha de solicitud**.
 - Los filtros **Todas**, **Pendientes**, **Aprobadas**, **Rechazadas** y **Canceladas** acotan la lista.
-- Pulsar una fila abre el detalle de la solicitud: su estado, las fechas, la nota y, si se usó un código de descuento, el **Importe solicitado**. Ese importe no acredita que se haya hecho un pago.
+- Pulsar una fila abre el detalle de la solicitud: su estado, las fechas, la nota, el **Motivo del rechazo** si se rechazó y, si se usó un código de descuento, el **Importe solicitado**. Ese importe no acredita que se haya hecho un pago.
 
 Una solicitud pendiente se retira con **Cancelar solicitud**, desde la tarjeta, el menú de la fila o el detalle. Sigue visible en el historial como **Cancelada**.
 
@@ -93,7 +93,7 @@ La plataforma también abre solicitudes por su cuenta:
 - De renovación: 7 días antes de que termine el periodo de una suscripción activa, si no hay otra solicitud pendiente.
 - De fin de la prueba: al acercarse el final de una prueba, una solicitud de la suscripción que ConsulPoint recomienda.
 
-Estas solicitudes no tienen a nadie en **Solicitada por**. Mientras están pendientes, cuentan como la solicitud en curso.
+En **Solicitada por**, estas solicitudes muestran **Automática**, con **Renovación del periodo** o **Fin de la prueba**. Mientras están pendientes, cuentan como la solicitud en curso.
 
 ### Códigos de recomendación
 
@@ -106,11 +106,11 @@ La tabla muestra de cada código:
 | Columna | Contenido |
 |---|---|
 | **Código** | Con un botón para copiarlo, si todavía se puede usar |
+| **Estado** | **Activo**, **Próximo a caducar**, **Caducado**, **Agotado** o **Desactivado** |
 | **Descuento** | Porcentaje o importe |
 | **Usos** | Cuántas veces se ha usado y cuántos usos quedan, o **Sin límite** |
 | **Válido para** | La suscripción a la que se aplica, o **Todas las suscripciones** |
 | **Caducidad** | La fecha, o **Sin caducidad** |
-| **Estado** | **Activo**, **Próximo a caducar**, **Caducado**, **Agotado** o **Desactivado** |
 
 Pulsar un código abre su detalle:
 

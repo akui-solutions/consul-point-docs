@@ -76,7 +76,8 @@ La contraseña debe tener:
 - Mínimo 8 caracteres.
 - Al menos una letra mayúscula y una minúscula.
 - Al menos un número.
-- Al menos un carácter especial, por ejemplo `! @ # $ % & * - _ =`.
+- Al menos un carácter especial, por ejemplo `! @ # $ % & * - _ =`. Vale cualquier símbolo.
+- Ningún espacio.
 
 La lista de la pantalla marca cada requisito a medida que se cumple.
 
@@ -91,7 +92,7 @@ Los enlaces de los correos caducan pasado un tiempo. Si aparece **Enlace de invi
 3. Abrir el correo y seguir el enlace a **Restablece tu contraseña**.
 4. Escribir la contraseña nueva dos veces, con los mismos requisitos que al [crearla](#crear-la-contraseña), y pulsar **Restablecer contraseña**.
 
-El enlace caduca al poco tiempo: conviene usarlo en cuanto llega. Si no aparece, revisar la carpeta de spam. Al cambiar la contraseña llega un correo de confirmación.
+El enlace caduca al poco tiempo y solo se puede usar una vez: conviene usarlo en cuanto llega. Si aparece **Este enlace ha caducado o ya se ha usado.**, pulsar **Pedir otro enlace**. Si no aparece, revisar la carpeta de spam. Al cambiar la contraseña llega un correo de confirmación.
 
 Con la sesión iniciada, el cambio de contraseña se pide desde [Tu cuenta](/introduccion/tu-cuenta#contraseña).
 
@@ -111,5 +112,6 @@ Las pestañas abiertas de la plataforma van a la par: cerrar sesión en una la c
 | **Credenciales inválidas…** | Revisar el correo y la contraseña. Si no se recuerda, [recuperarla](#recuperar-la-contraseña) |
 | **No tienes permisos para acceder.** | La cuenta existe pero no tiene acceso. Consultar con el administrador de la organización |
 | **No tienes organizaciones asociadas a esta cuenta.** | La cuenta no pertenece a ninguna organización activa. Pedir una invitación al administrador |
-| **Enlace de invitación expirado** | Pedir que se reenvíe la invitación. Para restablecer la contraseña, pedir un enlace nuevo |
+| **Enlace de invitación expirado** | Pedir que se reenvíe la invitación |
+| **Este enlace ha caducado o ya se ha usado.** | Al restablecer la contraseña: pulsar **Pedir otro enlace** |
 | **Demasiados intentos…** | Esperar un rato antes de volver a intentarlo |
