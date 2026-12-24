@@ -18,7 +18,7 @@ The technical side, for whoever builds the integration, is in [Agents API](/api-
 
 ## The list {#la-lista}
 
-Each key shows its **Name**, the **API key** (only the last characters), its **Status** (**Active**, **Inactive** or **Expired**), the **Created date**, **Last used** and when it **Expires**. Keys about to expire are marked **Expiring soon**.
+Each key shows its **Name**, the **API key** (only the last characters), its **Status** (**Active**, **Inactive** or **Expired**), **Last used** and when it **Expires**. On wide screens, the **Created date** also appears. Keys about to expire are marked **Expiring soon**.
 
 ## Create a key {#crear-una-clave}
 

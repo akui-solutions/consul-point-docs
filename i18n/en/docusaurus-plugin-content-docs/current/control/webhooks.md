@@ -16,7 +16,7 @@ A **webhook** automatically notifies an external system when something happens i
 
 ## The list {#la-lista}
 
-Each webhook shows its **Name**, **Type**, **URL**, **Events**, **Owner**, creation date and **Status** (**Active** or **Inactive**). You can search by name and filter by owner and by status.
+Each webhook shows its **Name**, **Type**, **URL**, **Events**, **Owner** and **Status** (**Active** or **Inactive**). On wide screens, the creation date also appears. You can search by name and filter by owner and by status.
 
 | Action | What it does |
 |---|---|

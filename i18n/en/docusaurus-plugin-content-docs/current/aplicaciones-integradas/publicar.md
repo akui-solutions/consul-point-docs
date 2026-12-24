@@ -36,7 +36,7 @@ In **Settings → Apps**, click **Create application**.
 
 In the **Versions** tab, click **Publish version**.
 
-<Screenshot src="/img/en/aplicaciones-integradas/aplicacion-versiones.png" alt="Versions tab of a custom app in ConsulPoint" caption="Versions tab of a custom app, with its first version published" />
+<Screenshot src="/img/en/aplicaciones-integradas/aplicacion-versiones.png" alt="Versions tab of a custom app in ConsulPoint" caption="Versions tab of a custom app, with its version history" />
 
 | Field | Content |
 |---|---|

@@ -72,7 +72,7 @@ With the default roles:
 | Role | In the Studio |
 |---|---|
 | Administrator | Everything |
-| User | Create, view and edit agents. Not delete them |
+| Member | Create, view and edit agents. Not delete them |
 | Collaborator | View only |
 
 In addition, each agent has its own [access](/control/estudio/agentes#acceso): a user only sees and edits the agents they have access to. The **Schema library** and the agents' **Connectors** are, by default, for administrators only.

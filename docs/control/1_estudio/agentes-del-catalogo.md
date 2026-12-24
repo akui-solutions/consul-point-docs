@@ -20,9 +20,9 @@ Un agente del catálogo llega listo para usar: con sus instrucciones, sus docume
 
 La pestaña **Agentes** del catálogo muestra los agentes disponibles para la organización, con buscador. Cada tarjeta indica:
 
-- quién lo publica (**De …**), y si es **Destacado**;
+- quién lo publica (**Por …**), y si es **Destacado**;
 - **Asignado por tu distribuidor** o **Asignado a tu organización**, si alguien lo instaló para la organización;
-- la versión y una descripción;
+- una descripción;
 - qué incluye además del agente: especialistas, microagentes, habilidades, esquemas de datos y documentos.
 
 <Screenshot src="/img/catalogo/catalogo-agentes.png" alt="Pestaña Agentes del Catálogo de integraciones de ConsulPoint" caption="Catálogo de integraciones → Agentes (agentes de ejemplo)" />
@@ -66,6 +66,7 @@ El detalle del agente tiene menos pestañas:
 | Pestaña | Contenido |
 |---|---|
 | **General** | La información del agente, **Instalado por**, la tarjeta **Qué puede hacer** (sus funciones, especialistas y habilidades) y la tarjeta **Del catálogo**: **Publicado por**, la **Versión** instalada (y la nueva, si la hay), **Actualizaciones** (**Se actualiza solo**, si las versiones se aplican solas) y los **Documentos**, solo con los nombres |
+| **Memoria** | Solo para administradores: los contactos que recuerda el agente. Ver [Memoria de los agentes](/control/estudio/memoria#agentes-del-catálogo) |
 | **Conectores** | Las herramientas externas que puede usar |
 | **Acceso** | Quién lo usa. El único nivel es **Puede usar** |
 | **Consultas por API** | Las consultas hechas con una [clave de API](/organizacion/claves-de-api) |

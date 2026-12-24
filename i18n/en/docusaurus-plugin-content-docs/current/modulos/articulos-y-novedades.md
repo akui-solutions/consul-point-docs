@@ -21,7 +21,7 @@ With the default roles:
 | Role | Can |
 |---|---|
 | Administrator | Read, publish, edit and delete their articles |
-| User | Read, publish and edit their articles. Not delete |
+| Member | Read, publish and edit their articles. Not delete |
 | Collaborator | Read only |
 
 An article can only be edited or deleted by the people who wrote it.

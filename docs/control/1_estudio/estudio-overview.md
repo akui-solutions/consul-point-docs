@@ -72,7 +72,7 @@ Con los roles predeterminados:
 | Rol | En el Estudio |
 |---|---|
 | Administrador | Todo |
-| Usuario | Crear, ver y editar agentes. No eliminarlos |
+| Miembro | Crear, ver y editar agentes. No eliminarlos |
 | Colaborador | Solo ver |
 
 Además, cada agente tiene su propio [acceso](/control/estudio/agentes#acceso): un usuario solo ve y edita los agentes a los que tiene acceso. La **Biblioteca de esquemas** y los **Conectores** de los agentes son, por defecto, solo para administradores.

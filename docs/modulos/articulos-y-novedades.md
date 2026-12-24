@@ -21,7 +21,7 @@ Con los roles predeterminados:
 | Rol | Puede |
 |---|---|
 | Administrador | Leer, publicar, editar y eliminar sus artículos |
-| Usuario | Leer, publicar y editar sus artículos. No eliminar |
+| Miembro | Leer, publicar y editar sus artículos. No eliminar |
 | Colaborador | Solo leer |
 
 Un artículo solo lo pueden editar o eliminar las personas que lo escribieron.
