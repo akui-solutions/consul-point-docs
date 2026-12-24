@@ -20,6 +20,8 @@ Common issues, ordered by when they appear. Each row gives the symptom, the most
 | Styles, scripts or images loaded from another domain are missing | Content security doesn't allow loading them | Include them in the package |
 | An app-not-available message appears | It is a draft, deactivated or has no published version | Activate it and check the **Versions** tab |
 | "This application is no longer available" | The publisher removed it from the catalog | Uninstall it from **Installed** |
+| "Another application is open" | There's another app on the same screen | Close it. The second one opens on its own |
+| "You can't open the settings" | The app tried to open its settings and your role has no access to **Apps** | Ask an administrator |
 | It opens with **Open app** but does not appear in Home or in Conversations | Its type does not match that place | See [Where they appear](/aplicaciones-integradas/donde-aparecen) |
 | The **App view** tab does not appear on a file | The file has no extraction yet, or the folder has no app assigned | Check the folder's **Fast ETL** |
 | Opened directly in the browser, it loads no data | Outside ConsulPoint it gets no session | Always open it from the platform |
@@ -32,6 +34,8 @@ Common issues, ordered by when they appear. Each row gives the symptom, the most
 | A feature responds "no permission" | The app has not been granted that resource, or the person has no access through their role | Check the **Permissions** tab and the user's role |
 | A user does not see records that another user sees | The data model limits who sees each record and the user has no access assigned | Assign it in the **Data access** tab. See [Models and data access](/aplicaciones-integradas/modelos-y-acceso-a-los-datos) |
 | The app can't use an external service | The connection is **Not set up**, the service rejected the access details (**Check the credentials**) or its address hasn't been confirmed yet (**Confirm the address**) | Set it up in the **Connections** tab. See [Connections](/aplicaciones-integradas/administrar#conexiones) |
+| The app can't send WhatsApp messages | It doesn't have the **WhatsApp messages** permission with **Send**, there are several connections and none chosen, or the chosen one is no longer available | Check the **Permissions** tab. See [WhatsApp connection](/aplicaciones-integradas/administrar#conexión-de-whatsapp) |
+| Someone opening a link sees "This link isn't available" | The link or its view is off, for example after an update, or the link was deleted | Turn them on in the **Public views** tab. See [Public views](/aplicaciones-integradas/vistas-publicas) |
 | A call to an external service ends up `FAILED` | The service responded with an error or didn't respond | Check `failureCode`. See [External connections](/aplicaciones-integradas/desarrollar/conexiones-externas#respuestas-y-fallos) |
 | A link opens nothing | The app tries to open a tab on its own | Use `OPEN_URL`. See [Communicating with the platform](/aplicaciones-integradas/desarrollar/comunicacion) |
 | A file cannot be read inside the app, although it can be downloaded | The link expired or was opened with headers | Request a new link and open it without headers |

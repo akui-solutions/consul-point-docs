@@ -82,6 +82,7 @@ The terms that appear on the platform and in this documentation, in alphabetical
 
 - **Passage**: piece of a document that the platform splits it into so agents can search it. Some settings call it a *fragment*. For each question, the agent receives the most related passages, not the whole document. See [Agents' search](/centro-de-conocimiento/busqueda-de-los-agentes).
 - **Prepare for agents**: action that turns a file into passages the agents can search and read. See [Agent knowledge](/centro-de-conocimiento/conocimiento-de-los-agentes).
+- **Public view**: screen of an integrated app that anyone can open from a link, without an account. See [Public views](/aplicaciones-integradas/vistas-publicas).
 
 ## R {#r}
 

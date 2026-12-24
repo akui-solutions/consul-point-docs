@@ -30,6 +30,7 @@ Entender qué son, instalarlas y controlar qué pueden hacer.
 - [Dónde aparecen](/aplicaciones-integradas/donde-aparecen)
 - [Instalar, actualizar y desinstalar](/aplicaciones-integradas/instalar-y-administrar)
 - [Administrar una aplicación](/aplicaciones-integradas/administrar)
+- [Vistas públicas](/aplicaciones-integradas/vistas-publicas)
 - [Modelos y acceso a los datos](/aplicaciones-integradas/modelos-y-acceso-a-los-datos)
 
 </div>

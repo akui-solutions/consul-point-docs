@@ -75,6 +75,7 @@ Cuando hay una versión nueva, la tarjeta, **Instaladas** y la pestaña **Genera
 | Recursos **Con cambios** | **Conservar actual** o **Aplicar cambios**. Si la organización modificó el recurso, se propone conservarlo |
 | Recursos que la versión ya no incluye | Nada: se conservan en la organización |
 | **Nuevas conexiones** | Después de actualizar hay que configurar sus datos de acceso |
+| **Conexiones que cambian su forma de acceso** | Los datos de acceso guardados dejan de servir. Después de actualizar hay que configurarlas de nuevo |
 | **Conexiones que se eliminarán** | Se borran con sus datos de acceso guardados |
 | **Cambios en el acceso a los datos** | Para cada modelo, el campo o el acceso actual y el nuevo, y cuántas asignaciones de acceso se borrarán. Hay que marcar **Entiendo las consecuencias de los cambios en el acceso a los datos** |
 
@@ -82,7 +83,13 @@ Los registros que la aplicación ya guardó se conservan. Si un modelo de la ver
 
 :::tip Después de actualizar
 Si cambió el acceso a los datos, el aviso final ofrece **Revisar accesos**. Conviene revisar las asignaciones: las de los modelos que cambiaron de campo se borran.
+
+Si la aplicación tiene [vistas públicas](/aplicaciones-integradas/vistas-publicas#al-actualizar-la-aplicación), hay que comprobar que siguen activas.
 :::
+
+## Configurar
+
+**Configurar**, en el detalle de una aplicación instalada o en el menú **⋯** de **Instaladas**, abre su configuración: permisos, conexiones, datos y vistas públicas. Requiere permiso de lectura sobre **Aplicaciones**. Ver [Administrar una aplicación](/aplicaciones-integradas/administrar).
 
 ## Completar recursos
 
@@ -95,7 +102,7 @@ En **Instaladas** o en el detalle, abrir el menú **⋯** y pulsar **Desinstalar
 | Qué | Al desinstalar |
 |---|---|
 | Registros de los modelos de datos | **Se eliminan siempre** y no se recuperan al reinstalar. Hay que marcar **Entiendo que perderé estos registros** |
-| Configuración, permisos, conexiones y asignaciones de acceso | Se eliminan |
+| Configuración, permisos, conexiones, asignaciones de acceso y enlaces de vistas públicas | Se eliminan |
 | Historial de actividad | Se conserva, salvo que se marque **Eliminar también el historial de actividad**. Si se conserva, vuelve a verse al reinstalar |
 | **Recursos asociados** | Empiezan sin marcar. Solo se borran los que se marquen; si una carpeta tiene documentos, hay que confirmarlo |
 | **Recursos que se conservarán** | Los que ya existían antes de instalar, los que usan otros elementos y los agentes con conversaciones |

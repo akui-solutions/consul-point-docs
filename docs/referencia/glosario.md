@@ -110,6 +110,7 @@ Los términos que aparecen en la plataforma y en esta documentación, en orden a
 
 - **Ventana de contexto**: cantidad de conversación que el modelo puede tener en cuenta, medida en tokens. Depende del modelo y no se configura. Al 80 % aparece un indicador y al 90 %, un aviso. Ver [Ventana de contexto](/conversaciones/conversar-con-un-agente#ventana-de-contexto).
 - **Versión en texto**: copia de un PDF convertida a texto y guardada junto al original. Si la carpeta está compartida con agentes, es la versión que leen. Ver [Conocimiento de los agentes](/centro-de-conocimiento/conocimiento-de-los-agentes).
+- **Vista pública**: pantalla de una aplicación integrada que cualquier persona puede abrir desde un enlace, sin cuenta. Ver [Vistas públicas](/aplicaciones-integradas/vistas-publicas).
 
 ## W
 

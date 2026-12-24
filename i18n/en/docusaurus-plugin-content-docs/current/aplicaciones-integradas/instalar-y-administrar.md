@@ -75,6 +75,7 @@ When there's a new version, the card, **Installed** and the app's **General** ta
 | **Changed** resources | **Keep current** or **Apply changes**. If your organization modified the resource, keeping it is suggested |
 | Resources the version no longer includes | Nothing: they're kept in the organization |
 | **New connections** | After updating, you need to set up their access credentials |
+| **Connections that change how they are accessed** | The saved access details stop working. After updating, you need to set them up again |
 | **Connections to be removed** | They're deleted along with their saved access credentials |
 | **Changes in data access** | For each model, the current and the new field or access, and how many access assignments will be deleted. You must check **I understand the consequences of the changes in data access** |
 
@@ -82,7 +83,13 @@ The records the app has already saved are kept. If a model in the new version ha
 
 :::tip After updating
 If data access changed, the final notice offers **Review access**. It's a good idea to review the assignments: the ones for models whose field changed are deleted.
+
+If the app has [public views](/aplicaciones-integradas/vistas-publicas#al-actualizar-la-aplicación), check that they're still on.
 :::
+
+## Configure {#configurar}
+
+**Configure**, in the details of an installed app or in the **⋯** menu in **Installed**, opens its settings: permissions, connections, data and public views. It requires read permission on **Apps**. See [Manage an app](/aplicaciones-integradas/administrar).
 
 ## Complete resources {#completar-recursos}
 
@@ -95,7 +102,7 @@ In **Installed** or in the details, open the **⋯** menu and click **Uninstall*
 | What | When uninstalling |
 |---|---|
 | Data model records | **Always deleted** and not recovered if you reinstall. You must check **I understand I will lose these records** |
-| Configuration, permissions, connections and access assignments | Deleted |
+| Configuration, permissions, connections, access assignments and public view links | Deleted |
 | Activity history | Kept, unless you check **Also delete the activity history**. If kept, you'll see it again when you reinstall |
 | **Associated resources** | They start unchecked. Only the ones you check are deleted; if a folder has documents, you must confirm it |
 | **Resources that will be kept** | The ones that existed before installing, the ones other items use, and agents with conversations |

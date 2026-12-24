@@ -45,10 +45,11 @@ Clicking an app opens its detail. The header shows the status, the type and the 
 | **Connections** | External services it communicates with | If it has any, or if it's custom and your role can create apps |
 | **Data models** | Where it stores its records and who can see them | Always |
 | **Data access** | Which records each user or role sees | If any model restricts its records and your role can edit apps |
+| **Public views** | Screens that can be opened without an account from a link. See [Public views](/aplicaciones-integradas/vistas-publicas) | If it's from the catalog and has any |
 | **Versions** | Version in use and history | Always |
 | **Activity** | What was done in the app and by whom | Always |
 
-In apps from the catalog, permissions, connections, models and versions are defined by the publisher: you can view them, but not change them. There are two exceptions: the **Contacts** permission and the connections' access details, which your organization sets up.
+In apps from the catalog, permissions, connections, models and versions are defined by the publisher: you can view them, but not change them. Your organization does decide the **Contacts** and **WhatsApp messages** permissions, the connections' access details and which public views are turned on.
 
 Data models and data access are explained in [Models and data access](/aplicaciones-integradas/modelos-y-acceso-a-los-datos).
 
@@ -73,17 +74,34 @@ The table shows each **Resource**, its **Status** (**Active** or **Inactive**), 
 | **Contacts** | View people and entities (always included) and, separately under **People** and **Entities**, create and modify. Apps can't delete either |
 | **Smart Inbox** | View rules and extractions, create rules, modify them and run extractions, delete rules |
 | **Conversations** | View a conversation's analysis (if it doesn't exist, it's generated and uses credits) and regenerate it |
+| **WhatsApp messages** | **Send** approved templates and **Check status** of what was sent (always included) |
 | **Users** | View only |
 
-- The app never does more than the role of the person using it allows, except in **Contacts**: with that permission, anyone using the app can view or modify contacts from it even if their role doesn't give them direct access to Contacts. The dialog reminds you of this under **Permission scope**.
-- To grant **Contacts** or **Users** you need to be an administrator or have read access to that module.
+- The app never does more than the role of the person using it allows, except in **Contacts** and **WhatsApp messages**: with those permissions, anyone using the app can view or modify contacts, or send messages, from it even if their role doesn't give them access to Contacts or Integrations. The dialog reminds you of this under **Permission scope**.
+- To grant **Contacts** or **Users** you need to be an administrator or have read access to that module. For **WhatsApp messages**, read access to **Integrations**.
 - Permission changes apply immediately.
 
-In apps from the catalog, permissions come predefined. You can only edit the **Contacts** one, for example to let the app create or update contacts, which the catalog never turns on by default.
+In apps from the catalog, permissions come predefined. You can only manage the **Contacts** and **WhatsApp messages** ones: the catalog never lets an app create or modify people and entities, or send messages, by default. Each organization decides it, and updating the app doesn't change it.
 
 ### Contact types and tags {#tipos-de-contacto-y-etiquetas}
 
-If the app has permission on **Contacts**, the **Contact types and tags** card shows which ones it can assign when creating or updating contacts. You set it up with **Edit** (up to 200 of each), and it requires the Contacts permission to be active and to include create or modify. Contacts that already have a type or tag you remove keep it, but the app can no longer assign or remove it.
+If the app has permission on **Contacts**, the **Contact types and tags** card shows which ones it can assign when creating or updating people and entities. You set it up with **Edit** (up to 200 of each), and it requires the Contacts permission to be active and to include creating or modifying people or entities. Those that already have a type or tag you remove keep it, but the app can no longer assign or remove it.
+
+### WhatsApp connection {#conexión-de-whatsapp}
+
+If the app can send messages, the **WhatsApp connection** card shows which line they go out from. **Choose connection** or **Change** opens the list of available connections.
+
+| Situation | What happens |
+|---|---|
+| One is chosen | Messages go out from it |
+| **None chosen**, with only one available | That one is used |
+| **None chosen**, with several available | The app can't send until you choose one |
+| The chosen one is no longer available | The app can't send. Choose another one or check it in **Connectors** |
+
+- To change it you need update permission on **Apps** and read access to **Integrations**.
+- The connection needs an agent and a responsible person. See [WhatsApp](/organizacion/canales/whatsapp).
+- The app only sends [approved templates](/conversaciones/canales-y-atencion-humana#iniciar-una-conversación-por-whatsapp-o-telegram), and never to anyone who has [opted out](/conversaciones/canales-y-atencion-humana#baja-de-las-plantillas-de-whatsapp).
+- The message stays in the contact's conversation, with the text **Sent from** and the app's name.
 
 ## Connections {#conexiones}
 
@@ -96,16 +114,18 @@ Each row shows the service, its authentication (**No credentials needed**, **Use
 | Status | What to do |
 |---|---|
 | **Active** | Nothing. **Edit access details** lets you change them |
+| **Not tested yet** | The details are saved, but nobody has checked that they work. **Test connection**. The app can already use it |
 | **Not set up** | **Set up connection**: enter the access details |
 | **Check the credentials** | The service rejected the saved details. **Review credentials** |
-| **Confirm the address** | The service's address changed. **Confirm address**, after checking that it's trustworthy |
+| **Confirm the address** | The service's address changed. **Confirm address**, after comparing the **Previous address** with the **New address**. If it belongs to another service, you need to enter the access details again |
 
 To set up a connection:
 
 1. Click **Set up connection** in the row.
 2. Enter the **Username** and **Password** or the **API key** and, if the service asks for it, the **Service address** (`https` only).
 3. Optional: **Test connection** checks the details before saving them.
-4. Click **Connect**.
+4. Click **Connect**. The connection becomes **Not tested yet**.
+5. Open it again and click **Test connection**. If the service responds correctly, it becomes **Active**. This also happens the first time the app uses it successfully.
 
 Access details are stored encrypted and are never shown again. When editing them, leaving the fields empty keeps the saved ones. **Disconnect**, in the **⋮** menu, deletes the access details and the app can no longer use the service.
 
