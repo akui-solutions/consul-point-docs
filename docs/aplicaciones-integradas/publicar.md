@@ -36,7 +36,7 @@ En **Configuración → Aplicaciones**, pulsar **Crear aplicación**.
 
 En la pestaña **Versiones**, pulsar **Publicar versión**.
 
-<Screenshot src="/img/aplicaciones-integradas/aplicacion-versiones.png" alt="Pestaña Versiones de una aplicación propia en ConsulPoint" caption="Pestaña Versiones de una aplicación propia, con su primera versión publicada" />
+<Screenshot src="/img/aplicaciones-integradas/aplicacion-versiones.png" alt="Pestaña Versiones de una aplicación propia en ConsulPoint" caption="Pestaña Versiones de una aplicación propia, con su historial de versiones" />
 
 | Campo | Contenido |
 |---|---|

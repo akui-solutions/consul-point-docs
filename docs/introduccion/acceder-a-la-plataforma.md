@@ -40,9 +40,9 @@ Cuando el registro está abierto, la pantalla de inicio de sesión muestra **¿N
 
    | Campo | Descripción |
    |---|---|
-   | **Nombre de la organización** | Entre 3 y 64 caracteres. Es el nombre que verá todo el equipo |
-   | **Nombre** y **Apellido** | Entre 2 y 64 caracteres, solo letras y espacios |
+   | **Nombre** y **Apellidos** | Entre 2 y 64 caracteres, solo letras y espacios |
    | **Correo electrónico** | El de la persona que crea la organización, que será su administradora |
+   | **Nombre de la organización** | Entre 3 y 64 caracteres. Es el nombre que verá todo el equipo |
 
 3. Pulsar **Crear organización**.
 4. Abrir el correo que llega a esa dirección y seguir el enlace para [crear la contraseña](#crear-la-contraseña).

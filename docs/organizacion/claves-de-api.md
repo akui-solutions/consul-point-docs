@@ -18,7 +18,7 @@ La parte técnica, para quien programa la integración, está en [API de agentes
 
 ## La lista
 
-Cada clave muestra su **Nombre**, la **Clave API** (solo los últimos caracteres), su **Estado** (**Activa**, **Inactiva** o **Vencida**), la **Fecha de creación**, el **Último uso** y cuándo **Expira**. Las que están a punto de caducar se marcan con **Por vencer**.
+Cada clave muestra su **Nombre**, la **Clave de API** (solo los últimos caracteres), su **Estado** (**Activa**, **Inactiva** o **Vencida**), el **Último uso** y cuándo **Expira**. En pantallas anchas aparece también la **Fecha de creación**. Las que están a punto de caducar se marcan con **Por vencer**.
 
 ## Crear una clave
 

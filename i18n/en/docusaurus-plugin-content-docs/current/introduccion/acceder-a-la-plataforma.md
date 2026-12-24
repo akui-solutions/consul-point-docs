@@ -40,9 +40,9 @@ When sign-up is open, the sign-in screen shows **Don't have an account? Sign up*
 
    | Field | Description |
    |---|---|
-   | **Organization name** | Between 3 and 64 characters. It is the name the whole team will see |
    | **First name** and **Last name** | Between 2 and 64 characters, letters and spaces only |
    | **Email** | The email of the person creating the organization, who will be its administrator |
+   | **Organization name** | Between 3 and 64 characters. It is the name the whole team will see |
 
 3. Click **Create organization**.
 4. Open the email sent to that address and follow the link to [create the password](#crear-la-contraseña).

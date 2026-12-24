@@ -10,7 +10,7 @@ description: Cómo conectar un número de WhatsApp Business a ConsulPoint, con l
 
 <PageMeta route="/settings/connectors/whatsapp/new">el de crear **Integraciones**</PageMeta>
 
-Conectar un número de WhatsApp Business permite que un agente responda los mensajes que llegan a ese número y que el equipo los atienda desde [Conversaciones](/modulos/conversaciones). Se empieza en **Configuración → Conectores**, con **Agregar integración → WhatsApp**.
+Conectar un número de WhatsApp Business permite que un agente responda los mensajes que llegan a ese número y que el equipo los atienda desde [Conversaciones](/modulos/conversaciones). Se empieza en **Configuración → Conectores**, con **Añadir integración → WhatsApp**.
 
 <Screenshot src="/img/canales/whatsapp-conectar.png" alt="Pantalla Conectar un número de WhatsApp" caption="Conectar un número de WhatsApp" />
 

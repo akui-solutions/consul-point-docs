@@ -22,7 +22,7 @@ The catalog's **Agents** tab shows the agents available to the organization, wit
 
 - who publishes it (**By …**), and whether it's **Featured**;
 - **Assigned by your distributor** or **Assigned to your organization**, if someone installed it for the organization;
-- the version and a description;
+- a description;
 - what it includes besides the agent: specialists, micro-agents, skills, data schemas and documents.
 
 <Screenshot src="/img/en/catalogo/catalogo-agentes.png" alt="Agents tab of the ConsulPoint Integrations catalog" caption="Integrations catalog → Agents (sample agents)" />
@@ -66,6 +66,7 @@ The agent's detail has fewer tabs:
 | Tab | Contents |
 |---|---|
 | **General** | The agent's information, **Installed by**, the **What it can do** card (its functions, specialists and skills) and the **From the catalog** card: **Published by**, the installed **Version** (and the new one, if there is one), **Updates** (**Updates itself**, if versions are applied on their own) and the **Documents**, with names only |
+| **Memory** | Administrators only: the contacts the agent remembers. See [Agent memory](/control/estudio/memoria#agentes-del-catálogo) |
 | **Connectors** | The external tools it can use |
 | **Access** | Who uses it. The only level is **Can use** |
 | **API queries** | Queries made with an [API key](/organizacion/claves-de-api) |

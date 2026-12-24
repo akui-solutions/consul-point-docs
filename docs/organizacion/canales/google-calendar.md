@@ -14,7 +14,7 @@ Conectar Google Calendar permite que los agentes **consulten la disponibilidad y
 
 ## Conectar el calendario
 
-1. En **Configuración → Conectores**, pulsar **Agregar integración → Google Calendar**.
+1. En **Configuración → Conectores**, pulsar **Añadir integración → Google Calendar**.
 2. Se abre una ventana de Google: iniciar sesión con la cuenta cuyo calendario se va a usar y aceptar los permisos (ver los eventos y crear eventos nuevos).
 3. Al terminar, la plataforma muestra **Google Calendar conectado**, y la tarjeta aparece con la cuenta conectada.
 

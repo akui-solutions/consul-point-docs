@@ -16,7 +16,7 @@ Un **webhook** avisa automáticamente a un sistema externo cuando ocurre algo en
 
 ## La lista
 
-Cada webhook muestra su **Nombre**, **Tipo**, **URL**, **Eventos**, **Propietario**, fecha de creación y **Estado** (**Activo** o **Inactivo**). Se puede buscar por nombre y filtrar por propietario y por estado.
+Cada webhook muestra su **Nombre**, **Tipo**, **URL**, **Eventos**, **Propietario** y **Estado** (**Activo** o **Inactivo**). En pantallas anchas aparece también la fecha de creación. Se puede buscar por nombre y filtrar por propietario y por estado.
 
 | Acción | Qué hace |
 |---|---|
