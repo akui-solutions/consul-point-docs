@@ -30,6 +30,7 @@ Understand what they are, install them and control what they can do.
 - [Where they appear](/aplicaciones-integradas/donde-aparecen)
 - [Install, update and uninstall](/aplicaciones-integradas/instalar-y-administrar)
 - [Manage an app](/aplicaciones-integradas/administrar)
+- [Public views](/aplicaciones-integradas/vistas-publicas)
 - [Models and data access](/aplicaciones-integradas/modelos-y-acceso-a-los-datos)
 
 </div>

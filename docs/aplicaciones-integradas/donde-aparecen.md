@@ -35,6 +35,10 @@ Las extensiones y los filtros pueden abrirse también en su página propia y fij
 La pestaña solo aparece cuando el archivo ya tiene una extracción de datos. Consultar [Centro de Conocimiento](/modulos/centro-de-conocimiento).
 :::
 
+:::info Fuera de ConsulPoint
+Algunas aplicaciones del catálogo tienen además [vistas públicas](/aplicaciones-integradas/vistas-publicas): pantallas que cualquier persona puede abrir desde un enlace, sin cuenta.
+:::
+
 ## Qué recibe la aplicación en cada lugar
 
 Además del idioma, el tema y su sesión, la aplicación recibe datos del lugar donde se abrió:
@@ -56,5 +60,5 @@ Utilizar **Extensión** salvo que la aplicación exista solo para mostrar los da
 :::
 
 :::warning Una aplicación a la vez
-La plataforma muestra una sola aplicación integrada al mismo tiempo. Al abrir otra, la anterior se cierra y pierde lo que no hubiera guardado.
+La plataforma muestra una sola aplicación integrada al mismo tiempo. Si al abrir otra pantalla la anterior se cierra, pierde lo que no hubiera guardado. Si las dos coinciden en la misma pantalla, la segunda muestra **Hay otra aplicación abierta** y se abre sola en cuanto se cierra la primera.
 :::

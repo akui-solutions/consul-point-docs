@@ -143,6 +143,7 @@ const sidebars: SidebarsConfig = {
       'organizacion/catalogo-de-aplicaciones',
       'aplicaciones-integradas/instalar-y-administrar',
       'aplicaciones-integradas/administrar',
+      'aplicaciones-integradas/vistas-publicas',
       'aplicaciones-integradas/modelos-y-acceso-a-los-datos',
     ]),
     group('Datos y personalización', [

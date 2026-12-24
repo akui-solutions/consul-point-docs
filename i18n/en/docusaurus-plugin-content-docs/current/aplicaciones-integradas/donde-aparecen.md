@@ -35,6 +35,10 @@ Extensions and filters can also be opened on their own page and pinned to the si
 The tab only appears when the file already has a data extraction. See [Knowledge Hub](/modulos/centro-de-conocimiento).
 :::
 
+:::info Outside ConsulPoint
+Some apps from the catalog also have [public views](/aplicaciones-integradas/vistas-publicas): screens that anyone can open from a link, without an account.
+:::
+
 ## What the app receives in each place {#qué-recibe-la-aplicación-en-cada-lugar}
 
 Besides the language, the theme and its session, the app receives data about the place where it was opened:
@@ -56,5 +60,5 @@ Use **Extension** unless the app exists only to show the data extracted from a f
 :::
 
 :::warning One app at a time
-The platform shows only one integrated app at a time. Opening another closes the previous one, which loses anything not saved.
+The platform shows only one integrated app at a time. If opening another screen closes the previous app, it loses anything not saved. If both are on the same screen, the second one shows **Another application is open** and opens on its own as soon as you close the first.
 :::

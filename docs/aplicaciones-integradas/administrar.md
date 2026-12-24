@@ -45,10 +45,11 @@ Al pulsar una aplicación se abre su detalle. La cabecera muestra el estado, el 
 | **Conexiones** | Servicios externos con los que se comunica | Si tiene alguno, o si es propia y el rol puede crear aplicaciones |
 | **Modelos de datos** | Dónde guarda sus registros y quién puede verlos | Siempre |
 | **Acceso a los datos** | Qué registros ve cada usuario o rol | Si algún modelo limita sus registros y el rol puede editar aplicaciones |
+| **Vistas públicas** | Pantallas que se pueden abrir sin cuenta desde un enlace. Ver [Vistas públicas](/aplicaciones-integradas/vistas-publicas) | Si es del catálogo y tiene alguna |
 | **Versiones** | Versión en uso e historial | Siempre |
 | **Actividad** | Qué se hizo en la aplicación y quién | Siempre |
 
-En las aplicaciones del catálogo, los permisos, las conexiones, los modelos y las versiones los define quien la publica: se consultan, pero no se modifican. Hay dos excepciones: el permiso de **Contactos** y los datos de acceso de las conexiones, que configura la organización.
+En las aplicaciones del catálogo, los permisos, las conexiones, los modelos y las versiones los define quien la publica: se consultan, pero no se modifican. La organización sí decide los permisos de **Contactos** y **Mensajes de WhatsApp**, los datos de acceso de las conexiones y qué vistas públicas se activan.
 
 Los modelos de datos y el acceso a los datos se explican en [Modelos y acceso a los datos](/aplicaciones-integradas/modelos-y-acceso-a-los-datos).
 
@@ -73,17 +74,34 @@ La tabla muestra cada **Recurso**, su **Estado** (**Activo** o **Inactivo**), la
 | **Contactos** | Consultar personas y entidades (siempre incluida) y, por separado en **Personas** y en **Entidades**, crear y modificar. Las aplicaciones no pueden eliminar ninguna |
 | **Bandeja inteligente** | Consultar reglas y extracciones, crear reglas, modificarlas y lanzar extracciones, eliminar reglas |
 | **Conversaciones** | Consultar el análisis de una conversación (si no existe, se genera y consume créditos) y regenerarlo |
+| **Mensajes de WhatsApp** | **Envío** de plantillas aprobadas y **Consulta de estado** de lo enviado (siempre incluida) |
 | **Usuarios** | Solo consultar |
 
-- La aplicación nunca hace más de lo que permite el rol de quien la usa, salvo en **Contactos**: con ese permiso, quien use la aplicación puede consultar o modificar contactos desde ella aunque su rol no le dé acceso directo a Contactos. El diálogo lo recuerda en **Alcance del permiso**.
-- Para conceder **Contactos** o **Usuarios** hace falta ser administrador o tener lectura sobre ese módulo.
+- La aplicación nunca hace más de lo que permite el rol de quien la usa, salvo en **Contactos** y **Mensajes de WhatsApp**: con esos permisos, quien use la aplicación puede consultar o modificar contactos, o enviar mensajes, desde ella aunque su rol no le dé acceso a Contactos o a Integraciones. El diálogo lo recuerda en **Alcance del permiso**.
+- Para conceder **Contactos** o **Usuarios** hace falta ser administrador o tener lectura sobre ese módulo. Para **Mensajes de WhatsApp**, lectura sobre **Integraciones**.
 - Los cambios de permisos se aplican al momento.
 
-En las aplicaciones del catálogo, los permisos vienen definidos. Solo se puede editar el de **Contactos**, por ejemplo para dejar que la aplicación cree o actualice contactos, algo que el catálogo nunca activa por defecto.
+En las aplicaciones del catálogo, los permisos vienen definidos. Solo se pueden gestionar los de **Contactos** y **Mensajes de WhatsApp**: el catálogo nunca activa por defecto que una aplicación cree o modifique personas y entidades, ni que envíe mensajes. Lo decide cada organización, y actualizar la aplicación no lo cambia.
 
 ### Tipos de contacto y etiquetas
 
-Si la aplicación tiene permiso sobre **Contactos**, la tarjeta **Tipos de contacto y etiquetas** indica cuáles puede asignar al crear o actualizar contactos. Se configura con **Editar** (hasta 200 de cada uno) y requiere que el permiso de Contactos esté activo e incluya crear o modificar. Los contactos que ya tienen un tipo o una etiqueta que se quita los conservan, pero la aplicación ya no puede asignarlos ni retirarlos.
+Si la aplicación tiene permiso sobre **Contactos**, la tarjeta **Tipos de contacto y etiquetas** indica cuáles puede asignar al crear o actualizar personas y entidades. Se configura con **Editar** (hasta 200 de cada uno) y requiere que el permiso de Contactos esté activo e incluya crear o modificar personas o entidades. Quienes ya tienen un tipo o una etiqueta que se quita los conservan, pero la aplicación ya no puede asignarlos ni retirarlos.
+
+### Conexión de WhatsApp
+
+Si la aplicación puede enviar mensajes, la tarjeta **Conexión de WhatsApp** indica desde qué línea salen. **Elegir conexión** o **Cambiar** abre la lista de conexiones disponibles.
+
+| Situación | Qué pasa |
+|---|---|
+| Hay una elegida | Los mensajes salen desde ella |
+| **Sin elegir**, con una sola disponible | Se usa esa |
+| **Sin elegir**, con varias disponibles | La aplicación no puede enviar hasta que se elija una |
+| La elegida ya no está disponible | La aplicación no puede enviar. Elegir otra o revisarla en **Conectores** |
+
+- Para cambiarla hace falta permiso de actualizar **Aplicaciones** y lectura sobre **Integraciones**.
+- La conexión necesita un agente y una persona responsable. Ver [WhatsApp](/organizacion/canales/whatsapp).
+- La aplicación solo envía [plantillas aprobadas](/conversaciones/canales-y-atencion-humana#iniciar-una-conversación-por-whatsapp-o-telegram), y no a quien se haya [dado de baja](/conversaciones/canales-y-atencion-humana#baja-de-las-plantillas-de-whatsapp).
+- El mensaje queda en la conversación del contacto, con el texto **Enviado desde** y el nombre de la aplicación.
 
 ## Conexiones
 
@@ -96,16 +114,18 @@ Cada fila muestra el servicio, su autenticación (**Sin credenciales**, **Usuari
 | Estado | Qué hacer |
 |---|---|
 | **Activa** | Nada. **Editar datos de acceso** permite cambiarlos |
+| **Pendiente de comprobación** | Los datos están guardados, pero nadie ha comprobado que funcionen. **Probar conexión**. La aplicación ya puede usarla |
 | **Sin configurar** | **Configurar conexión**: introducir los datos de acceso |
 | **Revisa las credenciales** | El servicio rechazó los datos guardados. **Revisar credenciales** |
-| **Confirma la dirección** | La dirección del servicio cambió. **Confirmar dirección**, después de comprobar que es de confianza |
+| **Confirma la dirección** | La dirección del servicio cambió. **Confirmar dirección**, después de comparar la **Dirección anterior** con la **Nueva dirección**. Si es de otro servicio, hay que introducir de nuevo los datos de acceso |
 
 Para configurar una conexión:
 
 1. Pulsar **Configurar conexión** en la fila.
 2. Introducir el **Usuario** y la **Contraseña** o la **Clave de API** y, si el servicio lo pide, la **Dirección del servicio** (solo `https`).
 3. Opcional: **Probar conexión** comprueba los datos antes de guardarlos.
-4. Pulsar **Conectar**.
+4. Pulsar **Conectar**. La conexión queda **Pendiente de comprobación**.
+5. Abrirla de nuevo y pulsar **Probar conexión**. Si el servicio responde bien, pasa a **Activa**. También ocurre la primera vez que la aplicación la usa con éxito.
 
 Los datos de acceso se guardan cifrados y no se vuelven a mostrar. Al editarlos, dejar los campos vacíos conserva los guardados. **Desconectar**, en el menú **⋮**, borra los datos de acceso y la aplicación deja de poder usar el servicio.
 

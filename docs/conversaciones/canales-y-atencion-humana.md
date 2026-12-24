@@ -84,7 +84,7 @@ Si el contacto está [dado de baja](#baja-de-las-plantillas-de-whatsapp), el for
 
 ## Los mensajes del canal
 
-Los mensajes se agrupan por autor. Cada grupo muestra quién escribe y la hora.
+Los mensajes se agrupan por autor. Cada grupo muestra quién escribe y la hora. Los que envía una [aplicación integrada](/aplicaciones-integradas/administrar#conexión-de-whatsapp) indican **Enviado desde** y su nombre.
 
 ### Estado de entrega
 

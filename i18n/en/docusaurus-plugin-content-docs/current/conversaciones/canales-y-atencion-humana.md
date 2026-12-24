@@ -84,7 +84,7 @@ If the contact has [opted out](#baja-de-las-plantillas-de-whatsapp), the form sa
 
 ## Channel messages {#los-mensajes-del-canal}
 
-Messages are grouped by author. Each group shows who is writing and the time.
+Messages are grouped by author. Each group shows who is writing and the time. The ones sent by an [integrated app](/aplicaciones-integradas/administrar#conexión-de-whatsapp) show **Sent from** and its name.
 
 ### Delivery status {#estado-de-entrega}
 

@@ -20,6 +20,8 @@ Problemas habituales, ordenados por el momento en que aparecen. Cada fila indica
 | Faltan estilos, scripts o imágenes que se cargan desde otro dominio | La seguridad del contenido no permite cargarlos | Incluirlos en el paquete |
 | Aparece un mensaje de aplicación no disponible | Está en borrador, desactivada o sin una versión publicada | Activarla y comprobar la pestaña **Versiones** |
 | «Esta aplicación ya no está disponible» | Quien la publica la retiró del catálogo | Desinstalarla desde **Instaladas** |
+| «Hay otra aplicación abierta» | Hay otra aplicación en la misma pantalla | Cerrarla. La segunda se abre sola |
+| «No puedes abrir la configuración» | La aplicación intentó abrir su configuración y el rol no tiene acceso a **Aplicaciones** | Pedírselo a un administrador |
 | Se abre con **Abrir aplicación** pero no aparece en Inicio o en Conversaciones | Su tipo no corresponde a ese lugar | Consultar [Dónde aparecen](/aplicaciones-integradas/donde-aparecen) |
 | No aparece la pestaña **Vista de la app** en un archivo | El archivo aún no tiene extracción, o la carpeta no tiene aplicación asignada | Revisar **Fast ETL** en la carpeta |
 | Al abrirla directamente en el navegador no carga datos | Fuera de ConsulPoint no recibe sesión | Abrirla siempre desde la plataforma |
@@ -32,6 +34,8 @@ Problemas habituales, ordenados por el momento en que aparecen. Cada fila indica
 | Una función responde «sin permiso» | La aplicación no tiene ese recurso concedido, o la persona no tiene acceso por su rol | Revisar la pestaña **Permisos** y el rol del usuario |
 | Un usuario no ve registros que otro sí ve | El modelo de datos limita quién ve cada registro y el usuario no tiene acceso asignado | Asignarlo en la pestaña **Acceso a los datos**. Ver [Modelos y acceso a los datos](/aplicaciones-integradas/modelos-y-acceso-a-los-datos) |
 | La aplicación no puede usar un servicio externo | La conexión está **Sin configurar**, el servicio rechazó los datos de acceso (**Revisa las credenciales**) o falta confirmar su dirección (**Confirma la dirección**) | Configurarla en la pestaña **Conexiones**. Ver [Conexiones](/aplicaciones-integradas/administrar#conexiones) |
+| La aplicación no puede enviar mensajes de WhatsApp | No tiene el permiso **Mensajes de WhatsApp** con **Envío**, hay varias conexiones y ninguna elegida, o la elegida ya no está disponible | Revisar la pestaña **Permisos**. Ver [Conexión de WhatsApp](/aplicaciones-integradas/administrar#conexión-de-whatsapp) |
+| Quien abre un enlace ve «Este enlace no está disponible» | El enlace o su vista están inactivos, por ejemplo después de una actualización, o el enlace se eliminó | Activarlos en la pestaña **Vistas públicas**. Ver [Vistas públicas](/aplicaciones-integradas/vistas-publicas) |
 | Una llamada a un servicio externo queda en `FAILED` | El servicio respondió con un error o no respondió | Revisar `failureCode`. Ver [Conexiones externas](/aplicaciones-integradas/desarrollar/conexiones-externas#respuestas-y-fallos) |
 | Un enlace no abre nada | La aplicación intenta abrir una pestaña por su cuenta | Usar `OPEN_URL`. Consultar [Comunicarse con la plataforma](/aplicaciones-integradas/desarrollar/comunicacion) |
 | Un archivo no se puede leer dentro de la aplicación, aunque sí descargar | El enlace caducó o se abrió con cabeceras | Pedir un enlace nuevo y abrirlo sin cabeceras |
