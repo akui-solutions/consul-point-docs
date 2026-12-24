@@ -68,6 +68,15 @@ description: Solutions to the most common issues when creating and using agents,
 | The **Schema library** tab doesn't appear | With the default roles, it's for administrators only |
 | **Your current subscription doesn't include your own models** | The organization's own models (**Custom**) depend on the subscription |
 
+## The agent doesn't generate documents {#el-agente-no-genera-documentos}
+
+| Cause | Solution |
+|---|---|
+| It doesn't have the **Generate documents** function | **Capabilities** tab, **Manage functions**, and turn it on |
+| An Excel file was requested with no data in a table | Ask it to organize the data in a table, or choose PDF or Word |
+| The document is too long, or more than 3 were requested at once | Split it into several, or ask for the rest in the next message |
+| The document is in the chat but not in the folder | Check the destination folder on the **Generate documents** card. See [Generate documents](/control/estudio/agentes#generar-documentos) |
+
 ## You can't delete one {#no-se-puede-eliminar}
 
 | Symptom | Cause and solution |

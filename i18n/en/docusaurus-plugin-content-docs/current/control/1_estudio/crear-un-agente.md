@@ -114,6 +114,7 @@ This section only appears when you create the agent: afterwards, you change func
 | **Text to speech** | Read the answers aloud. Uses credits |
 | **Speech to text** | Convert speech to text |
 | **Attach files** | Upload and process files |
+| **Generate documents** | Create PDF, Word and Excel files in the conversation. Once the agent is created, you can choose the folder where a copy is saved. See [Generate documents](/control/estudio/agentes#generar-documentos) |
 | **Certified sources** | Use verified information sources, promoted by Cala AI. They're turned on in each conversation with the **Certified sources** button |
 
 Specialists can only have **Knowledge hub access**. Micro-agents don't have built-in functions.

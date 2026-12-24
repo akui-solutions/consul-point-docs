@@ -28,7 +28,13 @@ A folder can be shared with up to 10 people and 5 agents. To share with a worksp
 | **Can view** | Open and download the content |
 | **Can edit** | Also upload files and media resources, create subfolders, edit the folder, rename files, move them, prepare them for agents and run **Extract data** on the whole folder |
 | **Can manage** | Also share, delete, manage apps and extract or delete the data of a specific file |
-| **Read only** | The fixed level for agents: they consult the content without changing it |
+
+Agents can only have two levels:
+
+| Agent level | What it allows |
+|---|---|
+| **Can view** | Use the folder's documents in its answers |
+| **Can edit** | Also save in it the documents it generates. See [Generate documents](/control/estudio/agentes#generar-documentos) |
 
 The folder access level adds to the person's role: to edit, they also need a role with edit permission on Knowledge Hub, and to delete, one with delete permission. See [Roles](/organizacion/roles).
 

@@ -70,6 +70,24 @@ Encima de cada tabla, **Descargar** la guarda como **Excel de esta tabla** o **C
 
 Una imagen se amplía al pulsarla (**Ampliar imagen**) y se descarga con **Descargar imagen**. Las imágenes de otros sitios web no se cargan solas: aparece **Imagen externa de…** con el nombre del sitio, y se muestran al pulsar **Mostrar**.
 
+### Documentos que genera el agente
+
+Si el agente tiene la función **Generar documentos**, se le puede pedir un archivo: por ejemplo, "Hazme un PDF con el resumen de la reunión" o "Pásame esos datos a Excel".
+
+| Formato | Para qué sirve |
+|---|---|
+| **PDF** | Leer, enviar o imprimir |
+| **Word** | Seguir editando el texto |
+| **Excel** | Datos en tablas. Cada tabla va en una hoja; el resto del texto no se incluye |
+
+Mientras lo prepara se ve **Generando un documento…**, y al terminar el archivo aparece en la conversación, con su título y la fecha en el nombre. Se abre al pulsarlo, como los demás [documentos](#adjuntar-archivos), y se puede descargar. En WhatsApp y Telegram, el contacto lo recibe como un archivo.
+
+- El agente genera hasta 3 documentos por respuesta, de hasta 100.000 caracteres y 10 MB cada uno. Para algo más largo, pedirlo en varias partes.
+- Los documentos tienen títulos, párrafos, listas y tablas. No incluyen imágenes, y en los PDF no aparecen los emojis.
+- Si no puede crearlo, el agente explica el motivo.
+
+<Screenshot src="/img/conversaciones/documento-generado.png" alt="Documento PDF generado por un agente en Conversaciones de ConsulPoint" caption="Un documento generado por el agente" />
+
 ### Qué hizo el agente
 
 Encima de cada respuesta, una línea resume lo que hizo el agente para responder: **Realizó 3 acciones**, o la acción misma si fue solo una. Mientras responde, la línea muestra en directo lo que está haciendo (**Buscando en los documentos…**), y debajo se indica la etapa: **Pensando...**, **Revisando las fuentes…** mientras lee lo que encontró, **Generando imagen...** o **Generando audio...**. Al pulsarla se ven los pasos y, en cada uno, lo que el agente pidió (**Consulta** o **Entrada**) y el **Resultado**; en las búsquedas web, las **Páginas consultadas**.

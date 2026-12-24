@@ -44,6 +44,7 @@ Each person only receives the notifications that apply to them based on what the
 |---|---|
 | **Processing documents** / **Document ready** | A folder's documents are being prepared for the agents, or one is now available. See [Agent knowledge](/centro-de-conocimiento/conocimiento-de-los-agentes) |
 | **PDF converted** / **The PDF could not be converted** | A PDF conversion has finished |
+| **Document not saved in the folder** | An agent you created delivered a document in the chat, but couldn't save the copy in its folder. See [Generate documents](/control/estudio/agentes#generar-documentos) |
 | **Emails processed** | The [Smart Inbox](/modulos/bandeja-inteligente) checked emails and saved their files |
 | **New message** | Someone wrote in a shared conversation |
 | **Supervision requested** / **Conversation unattended** | A channel conversation needs a human, or has gone unanswered for a while. See [Channels and human support](/conversaciones/canales-y-atencion-humana) |

@@ -44,6 +44,36 @@ Brings together what the agent can do, in a list of sections on the left, each w
 
 <Screenshot src="/img/en/estudio/capacidades-agente.png" alt="Capabilities tab in an agent's detail" caption="Agent detail → Capabilities" />
 
+#### Generate documents {#generar-documentos}
+
+With the **Generate documents** function, the agent creates PDF, Word or Excel files when asked and delivers them in the conversation (see [Documents the agent generates](/conversaciones/conversar-con-un-agente#documentos-que-genera-el-agente)). It can also save a copy of each one in a Knowledge Hub folder.
+
+To choose the folder:
+
+1. On the **Generate documents** card, click the gear (**Set up**).
+2. In **Destination folder for documents**, choose one of your folders or one shared with you.
+3. If the agent doesn't have edit permission on the folder, the window says so. **Give edit permission** grants it right away.
+4. Click **Save changes**.
+
+<Screenshot src="/img/en/estudio/generar-documentos.png" alt="Generate documents window of an agent, with the destination folder" caption="Destination folder for documents" maxWidth={560} />
+
+The folder is optional: without it, documents stay only in the chat. To set it up you need permission to edit **Studio** and access to the **Knowledge Hub**. It can't be chosen for catalog agents.
+
+| What the card shows | What it means |
+|---|---|
+| **Documents stay only in the chat** | There is no destination folder |
+| **Saved in "…"** | A copy is saved in that folder |
+| **The destination folder is no longer available** | It was deleted. Choose another one or remove it |
+| **The agent can't save in this folder** | The agent lost its edit permission. Give it again or choose another folder |
+
+- If the agent gets its access from a parent folder, the permission is changed on that folder. If you can't share it, ask its owner.
+- The copy is just another file in the folder: the agent doesn't use it in its answers until it is [prepared for agents](/centro-de-conocimiento/conocimiento-de-los-agentes).
+- If a copy can't be saved, the document is still delivered in the chat and whoever created the agent gets the **Document not saved in the folder** notification.
+
+:::warning The permission also opens the folder to the agent
+With permission on the folder, the agent can use the prepared documents it contains in its answers. A folder used only for generated documents works best.
+:::
+
 #### Data queries and writes {#consulta-y-escritura-de-datos}
 
 An agent can work with the records of your organization's integrated apps: for example, look up the status of an order or save the delivery address a customer gives. Each data model first decides which fields agents can read or fill in (see [Data for agents](/aplicaciones-integradas/modelos-y-acceso-a-los-datos#datos-para-los-agentes)); then, in these sections, you choose which agents use them.

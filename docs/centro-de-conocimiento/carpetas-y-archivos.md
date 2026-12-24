@@ -73,7 +73,7 @@ Cada carpeta y cada archivo tiene un menú de acciones. Las de una carpeta está
 | **Ver detalles** | Carpetas | Ubicación, fechas, configuración de extracción y quién tiene acceso |
 | **Eliminar** | Ambos | Ver más abajo |
 
-Al abrir un archivo se muestra su vista previa. **Mostrar información** indica, entre otras cosas, su **Disponibilidad para agentes** (ver [Conocimiento de los agentes](/centro-de-conocimiento/conocimiento-de-los-agentes)).
+Al abrir un archivo se muestra su vista previa. Si el archivo está dañado o no se puede leer, la ventana lo indica. **Mostrar información** indica, entre otras cosas, su **Disponibilidad para agentes** (ver [Conocimiento de los agentes](/centro-de-conocimiento/conocimiento-de-los-agentes)).
 
 Si el archivo llegó desde la [Bandeja Inteligente](/modulos/bandeja-inteligente), la información muestra también su origen: quién lo guardó (**Guardado por**), **Ver correo original**, los adjuntos del correo con su estado y, si una regla lo analizó, el **Análisis del correo** (regla, extractor y dónde se guardó el resultado, con **Ver resultado del análisis**).
 

@@ -17,7 +17,7 @@ There are two ways, with the same result:
 - From the Knowledge Hub: **Share** the folder and add the agent (see [Sharing and permissions](/centro-de-conocimiento/compartir-y-permisos)).
 - From [Studio](/modulos/estudio): link the folder in the agent's settings.
 
-An agent always has **Read only** access: it consults the content but does not change it. A folder can be shared with up to 5 agents.
+With **Can view**, the agent consults the content but doesn't change it. With **Can edit**, it also saves in the folder the [documents it generates](/control/estudio/agentes#generar-documentos). A folder can be shared with up to 5 agents.
 
 ## What the agent reads {#qué-lee-el-agente}
 

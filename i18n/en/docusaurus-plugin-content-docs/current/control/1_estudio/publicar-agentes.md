@@ -25,7 +25,7 @@ To see how each organization receives it, see [Catalog agents](/control/estudio/
 | The assigned skills | Permissions and workspaces |
 | The data schemas they use | Conversations |
 | The own documents of the agent and its specialists | What the agent remembers about each person |
-| The agent's image | |
+| The agent's image | The destination folder of [Generate documents](/control/estudio/agentes#generar-documentos) |
 
 Organizations that install it can use it, but they don't see its instructions, the content of its documents or that of its skills.
 

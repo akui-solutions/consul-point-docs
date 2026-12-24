@@ -130,6 +130,8 @@ If the file hasn't been extracted yet, the section says so (**This file has no e
 | **Notes** | A free-text note about the extraction, up to 500 characters |
 | **Delete extraction** | Deletes the extracted data. The file is not affected |
 
+If the file is already being extracted, the platform shows **An extraction is already running** and the result appears right there when it finishes.
+
 These actions, and the note, only appear to the file's owner or to anyone with **Can manage** on the folder (the folder owner has it on what others upload to it).
 
 If the data does not match the schema, the section says so (**The data does not match the schema**) and lists the problems with **View issues**. Review them before using that data in another application.
