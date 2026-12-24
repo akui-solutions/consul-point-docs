@@ -73,7 +73,7 @@ Cada registro incluye `_id` y `_rev`. El `_rev` es la versión del registro y ha
 | `createdAt` | Fecha de creación |
 | `updatedAt` | Fecha de la última modificación. Solo existe si el registro se modificó alguna vez |
 
-La aplicación no puede escribir estos campos: si los envía, se ignoran. Tampoco debe usar el nombre `assistantMeta`, que la plataforma reserva para los registros creados por un agente.
+La aplicación no puede escribir estos campos: si los envía, se ignoran. Tampoco debe usar los nombres `assistantMeta`, reservado para los registros creados por un agente, ni `publicOrigin`, reservado para los que llegan desde una [vista pública](/aplicaciones-integradas/desarrollar/vistas-publicas#crear-un-registro).
 
 ## Buscar y contar
 
@@ -138,6 +138,8 @@ Una persona con solo parte de los valores de un registro puede verlo, pero no mo
 Un modelo puede declarar qué campos puede consultar un agente y en cuáles puede guardar datos, con un registro por conversación o por contacto. Se configura en la pestaña **Acceso de agentes** del modelo y se asigna al agente en el Estudio. Ver [Datos para los agentes](/aplicaciones-integradas/modelos-y-acceso-a-los-datos#datos-para-los-agentes) y [Consulta y escritura de datos](/control/estudio/agentes#consulta-y-escritura-de-datos).
 
 Los registros que crea un agente pueden no tener todos los campos obligatorios del esquema y llevan el campo `assistantMeta`. La aplicación debe mostrarlos aunque les falten datos.
+
+Un agente también puede guardar campos que son objetos o listas de objetos, si el esquema describe su forma. Cada campo se valida por separado: uno incorrecto no impide guardar los demás.
 
 ## Respuestas que conviene manejar
 

@@ -112,6 +112,8 @@ const sidebars: SidebarsConfig = {
         'aplicaciones-integradas/desarrollar/datos-propios',
         'aplicaciones-integradas/desarrollar/archivos-y-extracciones',
         'aplicaciones-integradas/desarrollar/conexiones-externas',
+        'aplicaciones-integradas/desarrollar/whatsapp',
+        'aplicaciones-integradas/desarrollar/vistas-publicas',
         'aplicaciones-integradas/desarrollar/comunicacion',
       ]),
       'aplicaciones-integradas/referencia',

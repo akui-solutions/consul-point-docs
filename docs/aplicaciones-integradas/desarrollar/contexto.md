@@ -18,7 +18,7 @@ Al abrir una aplicación, ConsulPoint le entrega un objeto con todo lo que neces
 | `theme` | `light` · `dark` | Tema visual activo |
 | `token` | texto | Sesión temporal para llamar a la API |
 | `apiBaseUrl` | dirección | Base de la API. No debe escribirse fija en el código |
-| `miniAppId` | identificador | Identificador de la aplicación |
+| `miniAppId` | identificador | Identificador de la aplicación. No llega en una [vista pública](/aplicaciones-integradas/desarrollar/vistas-publicas#reconocer-el-modo-público) |
 
 ## Parámetros según el lugar
 
@@ -31,8 +31,9 @@ Al abrir una aplicación, ConsulPoint le entrega un objeto con todo lo que neces
 | Conversaciones | `aiResponseEnabled` | `"true"` o `"false"`, según estén activas las respuestas automáticas |
 | Conversaciones | `contactId` | Contacto vinculado a la conversación, si lo hay |
 | Conversaciones | `lastMessageAt` | Fecha del último mensaje (ISO 8601), si hay mensajes |
+| Vista pública | `publicView` | Vista abierta desde un enlace, sin cuenta. Ver [Desarrollar una vista pública](/aplicaciones-integradas/desarrollar/vistas-publicas#reconocer-el-modo-público) |
 
-Todos los valores son texto. Un parámetro que no corresponde al lugar no está presente.
+Todos los valores son texto, salvo `publicView`, que es un objeto. Un parámetro que no corresponde al lugar no está presente.
 
 ## Cómo leerlo
 

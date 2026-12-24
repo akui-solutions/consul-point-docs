@@ -85,14 +85,15 @@ An app only accesses the resources it has been granted:
 | **Knowledge Hub** | Read · Create · Update · Delete |
 | **Smart Inbox** | Read · Create · Update (also to run a rule's extraction) · Delete |
 | **Conversations** | Read (view a conversation's analysis) · Create (regenerate it) |
-| **Contacts** | Read · Create · Update. Never delete |
+| **Contacts** | Read people and entities · Create and update, separately for **People** and **Entities**. Never delete |
+| **WhatsApp messages** | Send templates · Check their status. See [Send WhatsApp templates](/aplicaciones-integradas/desarrollar/whatsapp) |
 | **Users** | Read only |
 
-The app acts **on behalf of the person using it**: besides the app's permission, that person needs access to the resource through their role. The exception is **Contacts**, where the app's permission is enough.
+The app acts **on behalf of the person using it**: besides the app's permission, that person needs access to the resource through their role. The exceptions are **Contacts** and **WhatsApp messages**, where the app's permission is enough.
 
 Viewing a conversation's analysis generates it if it doesn't exist, and uses the organization's AI credits.
 
-Without permission, the API responds `403`. Treat it as "unavailable" and keep the rest working, not as a full-screen error.
+Without permission, the API responds `403` with `code: MINI_APP_PERMISSION_DENIED`. Treat it as "unavailable" and keep the rest working, not as a full-screen error.
 
 Permissions are granted when you [publish](/aplicaciones-integradas/publicar) or [manage](/aplicaciones-integradas/administrar#permisos) the app. [External connections](/aplicaciones-integradas/desarrollar/conexiones-externas) and [own data](/aplicaciones-integradas/desarrollar/datos-propios) don't require any permission.
 
@@ -127,6 +128,54 @@ Rules:
 - If the new contacts don't fit within the subscription limit, none is created; updates are still applied.
 
 The response is `200` even if some contact fails, with `created`, `updated` and `failed`. Each failure gives its position (`index`) and a `code`, for example `INVALID_PHONE`, `CANNOT_CREATE`, `TAG_NOT_ALLOWED`, `EMAIL_TAKEN` or `PLAN_LIMIT_REACHED`.
+
+Contacts isn't available inside a workspace.
+
+### Create and update entities {#crear-y-actualizar-entidades}
+
+With create or update permission on **Entities**, the app can save companies or organizations, for example those in an ERP or a spreadsheet.
+
+```text
+POST {apiBaseUrl}/companies/mini-app/upsert
+```
+
+```json
+{
+  "defaultCallingCode": "+34",
+  "companies": [
+    { "externalId": "00123", "legalName": "Northern Supplies Ltd.", "phone": "983000112" }
+  ]
+}
+```
+
+| Field of each entity | Content |
+|---|---|
+| `companyId` | Identifier in ConsulPoint. If you send it, that entity is updated; it's never created |
+| `externalId` | Identifier in the organization's system, always as text and up to 100 characters. It's case-sensitive and can't be repeated |
+| `legalName` | Legal name. Required to create |
+| `tradeName` · `email` · `phone` | Trade name, main email and main phone number |
+| `address` | Main address: `label`, `street`, `city`, `state`, `postalCode` and `countryCode` (two letters, such as `ES`) |
+| `contactTypeIds` · `tagIds` | Types and tags allowed for the app. The list you send replaces the current one, without touching those the app can't assign |
+| `allowDuplicate` | `true` creates the entity even if it looks like another one |
+
+From 1 to 100 entities per request. The platform searches by `companyId` first and then by `externalId`; if it can't find it by `externalId`, it creates it.
+
+:::warning Here the data is replaced
+Unlike with people, a new value replaces the saved one, and `null` or an empty text **deletes it**. Fields you don't send don't change. When importing a spreadsheet, leave out empty cells. The address is replaced as a whole.
+:::
+
+The response has the same shape as the one for people. These are the most common failures in `failed`:
+
+| `code` | What's happening | What to do |
+|---|---|---|
+| `POSSIBLE_DUPLICATE` | There's already an entity with the same legal name and no external ID. It usually comes in `detail` | Ask the person. If it's the same one, repeat with `companyId`; if it's another, with `allowDuplicate: true` |
+| `NAME_REQUIRED` | It would have to be created and `legalName` is missing | Fill in the name |
+| `EXTERNAL_ID_TAKEN` | Another entity already uses that external ID | Check the identifier |
+| `EMAIL_TAKEN` · `PHONE_TAKEN` | The email or phone number belongs to another record | Check the value |
+| `CANNOT_CREATE` · `CANNOT_UPDATE` | That permission is missing | Show the action as unavailable |
+| `TAKEN_CONCURRENTLY` | Another request saved the same value at the same time | Retry that entity |
+
+An invalid format, such as a numeric `externalId` or a country that doesn't exist, rejects the **whole** request with `400`. Validate the rows before sending them.
 
 To let the person review and save the contact themselves, see the [`CREATE_CONTACT`](/aplicaciones-integradas/desarrollar/comunicacion#crear-un-contacto) message.
 

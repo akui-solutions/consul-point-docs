@@ -18,7 +18,7 @@ Tablas de consulta para quien desarrolla. Cada tema se explica en su página; aq
 | `theme` | Siempre | `light` · `dark` |
 | `token` | Siempre | Sesión temporal |
 | `apiBaseUrl` | Siempre | Base de la API |
-| `miniAppId` | Siempre | Identificador de la aplicación |
+| `miniAppId` | Siempre, salvo en una vista pública | Identificador de la aplicación |
 | `applicationId` | Inicio | Identificador de la aplicación |
 | `folderId` | Carpeta del Centro de Conocimiento | Identificador de la carpeta |
 | `id` | Vista previa de un archivo | Identificador de la extracción |
@@ -26,6 +26,7 @@ Tablas de consulta para quien desarrolla. Cada tema se explica en su página; aq
 | `aiResponseEnabled` | Conversaciones | `"true"` · `"false"` |
 | `contactId` | Conversaciones, si hay contacto vinculado | Identificador del contacto |
 | `lastMessageAt` | Conversaciones, si hay mensajes | Fecha del último mensaje (ISO 8601) |
+| `publicView` | Vista pública | Objeto con `key`, `route`, `params` y `trackingUrlBase` |
 
 ## Mensajes hacia la plataforma
 
@@ -99,8 +100,21 @@ Todas son relativas a `apiBaseUrl` y requieren las cabeceras `Authorization` y `
 | `GET /contacts` · `/contacts/{id}` · `/contacts/{id}/image` | Personas | Contactos |
 | `POST /contacts/mini-app/upsert` | Crear o actualizar personas por teléfono | Contactos (lectura y creación o actualización) |
 | `GET /contacts/mini-app/allowed-options` | Etiquetas y tipos de contacto que puede asignar | Contactos |
-| `GET /companies` · `/companies/{id}` · `/companies/{id}/members` · `/companies/{id}/image` | Empresas | Contactos |
+| `GET /companies` · `/companies/{id}` · `/companies/{id}/members` · `/companies/{id}/image` | Entidades | Contactos |
+| `POST /companies/mini-app/upsert` | Crear o actualizar entidades por identificador | Entidades (creación o actualización) |
+| `POST /mini-app-runtime/whatsapp/messages` | Enviar una plantilla de WhatsApp | Mensajes de WhatsApp (envío) |
+| `GET /mini-app-runtime/whatsapp/messages/{id}` | Estado de un mensaje enviado | Mensajes de WhatsApp |
 | `GET /users` · `/users/{id}` | Usuarios de la organización | Usuarios |
+
+### Rutas de una vista pública
+
+Solo funcionan con la sesión de una [vista pública](/aplicaciones-integradas/desarrollar/vistas-publicas) y llevan `Authorization`, sin `X-Mini-App-Id`. Las rutas anteriores no aceptan esa sesión.
+
+| Ruta | Para qué |
+|---|---|
+| `GET /mini-app-public-runtime/session` | Vista abierta |
+| `POST /mini-app-public-runtime/models/{nombre}/query` · `/count` | Leer y contar registros |
+| `POST /mini-app-public-runtime/models/{nombre}/records` | Crear un registro |
 
 ## Límites
 
@@ -115,7 +129,10 @@ Todas son relativas a `apiBaseUrl` y requieren las cabeceras `Authorization` y `
 | Registros propios por página | 500 (25 por defecto) |
 | Condiciones de una búsqueda de registros | 10 · 50 valores en `in` · 100 caracteres en `contains` |
 | Conteo de registros | Se detiene en 10.000 |
-| Contactos por petición de alta o actualización | 100 |
+| Personas o entidades por petición de alta o actualización | 100 |
+| Plantillas de WhatsApp | 20 envíos por minuto · clave única válida 24 horas |
+| Vistas públicas | 10 por aplicación · 50 enlaces por vista |
+| Visita a una vista pública | 5 envíos cada 10 minutos · 60 lecturas por minuto · 64 KB por envío |
 | Llamadas a servicios externos | 50 pendientes por aplicación · 200 por organización · 60 por minuto |
 | Cuerpo de una llamada a un servicio externo | 1 MB en JSON · 10 archivos de 10 MB, 25 MB en total |
 | Reintentos manuales de una llamada | 3 |
@@ -131,7 +148,7 @@ Todas son relativas a `apiBaseUrl` y requieren las cabeceras `Authorization` y `
 |---|---|---|
 | `401` | La sesión venció | Renovarla y repetir la petición una vez |
 | `400` | Datos no válidos. Con `code`, la causa concreta | Corregir la petición; reintentar igual no sirve |
-| `403` | Falta un permiso, la ruta no está abierta a aplicaciones o el registro tiene acceso limitado (`MINI_APP_RECORD_ACCESS_DENIED`) | Mostrar la función como no disponible |
+| `403` | Falta un permiso (`MINI_APP_PERMISSION_DENIED`), la ruta no está abierta a aplicaciones o el registro tiene acceso limitado (`MINI_APP_RECORD_ACCESS_DENIED`) | Mostrar la función como no disponible |
 | `404` | El recurso no existe, no pertenece a la organización o la persona no tiene acceso a él | Tratarlo como inexistente |
 | `409` | Según `code`: otra persona modificó el registro (`MINI_APP_RECORD_CONFLICT`), el esquema del modelo tiene un error (`MODEL_SCHEMA_UNUSABLE`) o la conexión externa no está lista (`failureCode`) | Releer y reintentar solo en el primer caso |
 | `413` | El archivo o el cuerpo supera el tamaño permitido | Avisar antes de enviar |
@@ -139,4 +156,4 @@ Todas son relativas a `apiBaseUrl` y requieren las cabeceras `Authorization` y `
 | `429` | Demasiadas peticiones. En las conexiones externas, la cabecera `Retry-After` indica cuánto esperar | Esperar y reintentar |
 | `503` | Una llamada a un servicio externo no se pudo poner en cola | Reintentar en unos segundos |
 
-Los códigos de las respuestas de cada tema están en [Datos propios](/aplicaciones-integradas/desarrollar/datos-propios#respuestas-que-conviene-manejar) y [Conexiones externas](/aplicaciones-integradas/desarrollar/conexiones-externas#respuestas-y-fallos).
+Los códigos de las respuestas de cada tema están en [Datos propios](/aplicaciones-integradas/desarrollar/datos-propios#respuestas-que-conviene-manejar), [Conexiones externas](/aplicaciones-integradas/desarrollar/conexiones-externas#respuestas-y-fallos), [Enviar plantillas de WhatsApp](/aplicaciones-integradas/desarrollar/whatsapp#motivos-por-los-que-no-se-envía) y [Desarrollar una vista pública](/aplicaciones-integradas/desarrollar/vistas-publicas#respuestas-que-conviene-manejar).

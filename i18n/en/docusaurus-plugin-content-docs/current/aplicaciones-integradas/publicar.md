@@ -80,7 +80,7 @@ Only the `src`, `href` and `data-src` attributes of `index.html` are adapted. Pa
 | **Permissions** | Specify which organization resources it accesses and with which operations. See [Calling the API](/aplicaciones-integradas/desarrollar/api-y-sesion) |
 | **Connections** | Declare the external services it communicates with. See [External connections](/aplicaciones-integradas/desarrollar/conexiones-externas) |
 
-They must be set up before users open the app. To grant access to **Contacts** or **Users**, the person granting it must be an administrator or have read access on that module.
+They must be set up before users open the app. To grant access to **Contacts** or **Users**, the person granting it must be an administrator or have read access on that module. For **WhatsApp messages**, read access on **Integrations**.
 
 ## Activate and deactivate {#activar-y-desactivar}
 
@@ -95,6 +95,7 @@ Publishing in the [Integrations catalog](/organizacion/catalogo-de-aplicaciones)
 - the data models it uses, with their access field and what agents can look up and save, if applicable;
 - the permissions it needs, with their justification;
 - the external connections it uses: service, authentication and address;
+- the [public views](/aplicaciones-integradas/desarrollar/vistas-publicas#declarar-la-vista), if it has screens for people without an account;
 - the folders, extractors and schemas it must create when installed, if it needs them.
 
 A new version in the catalog doesn't reach organizations on its own: each one decides when to **Update**.

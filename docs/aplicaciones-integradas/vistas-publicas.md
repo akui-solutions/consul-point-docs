@@ -14,7 +14,7 @@ Una **vista pública** es una pantalla de una aplicación integrada que cualquie
 
 Esta página no requiere conocimientos de programación.
 
-Las vistas las define quien publica la aplicación. La organización decide cuáles se activan y qué enlaces se comparten. Se gestionan en **Configuración → Aplicaciones**, en la pestaña **Vistas públicas** del detalle de la aplicación. La pestaña solo aparece en las aplicaciones **Del catálogo** que tienen alguna.
+Las vistas las define quien publica la aplicación (ver [Desarrollar una vista pública](/aplicaciones-integradas/desarrollar/vistas-publicas)). La organización decide cuáles se activan y qué enlaces se comparten. Se gestionan en **Configuración → Aplicaciones**, en la pestaña **Vistas públicas** del detalle de la aplicación. La pestaña solo aparece en las aplicaciones **Del catálogo** que tienen alguna.
 
 <Screenshot src="/img/aplicaciones-integradas/vistas-publicas.png" alt="Pestaña Vistas públicas de una aplicación en ConsulPoint" caption="Pestaña Vistas públicas de una aplicación de ejemplo" />
 

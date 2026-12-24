@@ -18,7 +18,7 @@ When an app is opened, ConsulPoint hands it an object with everything it needs t
 | `theme` | `light` · `dark` | Active visual theme |
 | `token` | text | Temporary session for calling the API |
 | `apiBaseUrl` | address | API base. Don't hard-code it |
-| `miniAppId` | identifier | The app's identifier |
+| `miniAppId` | identifier | The app's identifier. It isn't sent in a [public view](/aplicaciones-integradas/desarrollar/vistas-publicas#reconocer-el-modo-público) |
 
 ## Parameters by place {#parámetros-según-el-lugar}
 
@@ -31,8 +31,9 @@ When an app is opened, ConsulPoint hands it an object with everything it needs t
 | Conversations | `aiResponseEnabled` | `"true"` or `"false"`, depending on whether automatic replies are on |
 | Conversations | `contactId` | Contact linked to the conversation, if any |
 | Conversations | `lastMessageAt` | Date of the last message (ISO 8601), if there are messages |
+| Public view | `publicView` | View opened from a link, without an account. See [Develop a public view](/aplicaciones-integradas/desarrollar/vistas-publicas#reconocer-el-modo-público) |
 
-All values are text. A parameter that doesn't apply to the place isn't present.
+All values are text, except `publicView`, which is an object. A parameter that doesn't apply to the place isn't present.
 
 ## How to read it {#cómo-leerlo}
 
