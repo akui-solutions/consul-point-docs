@@ -8,7 +8,7 @@ description: How to connect a Telegram bot to ConsulPoint so an agent handles it
 
 # Telegram
 
-<PageMeta route="/settings/connectors">administrator</PageMeta>
+<PageMeta route="/settings/connectors">the relevant one on **Integrations**</PageMeta>
 
 A Telegram bot connected to ConsulPoint receives the messages from whoever writes to it, replies to them with an agent and shows them in [Conversations](/modulos/conversaciones). You can also add it to groups: see [Telegram groups](/conversaciones/canales-y-atencion-humana#grupos-de-telegram).
 

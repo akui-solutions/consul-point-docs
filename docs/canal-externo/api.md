@@ -30,14 +30,13 @@ Un administrador de la organización crea el canal y entrega:
 
 | Dato | Para qué |
 |---|---|
-| **Identificador del canal** (`integrationId`) | Va en la ruta de cada petición. Por ahora se pide a soporte de ConsulPoint |
+| **URL de entrada** | La dirección completa a la que se envían los mensajes. Incluye la dirección de la API y el identificador del canal (`integrationId`). Aparece al crear el canal y en el detalle de la integración |
 | **Clave de API** | Autentica cada petición, en la cabecera `x-api-key` |
 | **Secreto de firma** | Firma los mensajes que se envían (si la firma es obligatoria) y permite comprobar la firma de las respuestas |
-| **Dirección de la API** | La misma que usa la plataforma; la indica soporte junto con el identificador |
 
 Y el sistema externo aporta su **URL de entrega** (HTTPS, en un dominio público, sin redirecciones) y una **Clave de API de entrega**, que el administrador configura en el canal.
 
-Las rutas de esta página son relativas a la dirección de la API.
+Las rutas de esta página son relativas a la dirección de la API: la parte de la **URL de entrada** anterior a `/webhooks`.
 
 ## Enviar un mensaje
 

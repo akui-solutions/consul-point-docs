@@ -8,7 +8,7 @@ description: Cómo conectar un bot de Telegram a ConsulPoint para que un agente 
 
 # Telegram
 
-<PageMeta route="/settings/connectors">administrador</PageMeta>
+<PageMeta route="/settings/connectors">el que corresponda sobre **Integraciones**</PageMeta>
 
 Un bot de Telegram conectado a ConsulPoint recibe los mensajes de quien le escriba, los responde con un agente y los muestra en [Conversaciones](/modulos/conversaciones). También se puede añadir a grupos: ver [Grupos de Telegram](/conversaciones/canales-y-atencion-humana#grupos-de-telegram).
 
@@ -18,7 +18,7 @@ El bot se crea en Telegram, con **@BotFather**: se le envía `/newbot`, se elige
 
 ## Conectar el bot
 
-En **Configuración → Conectores**, pulsar **Agregar integración → Telegram**. Se abre **Conectar Bot de Telegram**, en dos pasos.
+En **Configuración → Conectores**, pulsar **Añadir integración → Telegram**. Se abre **Conectar Bot de Telegram**, en dos pasos.
 
 <Screenshot src="/img/canales/telegram.png" alt="Diálogo Conectar Bot de Telegram" caption="Conectar Bot de Telegram" maxWidth={600} />
 

@@ -8,7 +8,7 @@ description: How to connect a WhatsApp Business number to ConsulPoint, with Meta
 
 # WhatsApp
 
-<PageMeta route="/settings/connectors/whatsapp/new">administrator</PageMeta>
+<PageMeta route="/settings/connectors/whatsapp/new">the one to create **Integrations**</PageMeta>
 
 Connecting a WhatsApp Business number lets an agent reply to the messages that reach that number and lets the team handle them from [Conversations](/modulos/conversaciones). You start in **Settings → Connectors**, with **Add integration → WhatsApp**.
 
@@ -51,9 +51,23 @@ In coexistence, WhatsApp can share the **conversation history** when connecting.
 
 ### When the connection expires {#cuando-la-conexión-caduca}
 
-The guided connection's authorization expires after 60 days. Seven days before, administrators receive the **Connection about to expire** notice, and once it has expired the card shows **Expired**: the line doesn't send or receive messages.
+The guided connection's authorization expires after 60 days. Seven days before, administrators receive the **Connection about to expire** notice, which opens the line that has to be renewed, and the card changes to **Expires soon** with the date. Once it has expired the card shows **Expired**: the line doesn't send or receive messages.
 
-To renew it, click **Reconnect** on the line's card or in its details and choose the same number in the Meta window. The name, the agent and the conversations are kept. Numbers connected manually don't expire.
+To renew it:
+
+1. Click **Reconnect** on the line's card or in its details. You need permission to edit **Integrations**; without it, the line tells you to ask an administrator.
+2. Click **Continue with Meta** and, in the Meta window, choose the number the platform shows.
+3. When it's done you see **Line reconnected**. The name, the agent and the conversations are kept.
+
+| Notice | What to do |
+|---|---|
+| **You chose another number and the line hasn't changed** | Repeat it, choosing the number shown |
+| **Another number was connected and this line hasn't been renewed** | Repeat it with the number shown. The other number stays connected as a separate integration |
+| **Assign an agent and a person in charge before reconnecting the line.** or **The person in charge or the agent is no longer valid** | Assign them in **Manage team** and reconnect again |
+| **It isn't receiving messages yet.** | Wait a few minutes and try again without closing the window |
+| **The PIN is still needed to send and receive messages.** | Register the number with its PIN |
+
+An expired line doesn't send or receive messages, and can't be chosen to start conversations, until it's reconnected. Numbers connected manually don't expire.
 
 ## Manual connection {#conexión-manual}
 
@@ -86,7 +100,30 @@ WhatsApp only lets a business write first with a **template approved** by Meta. 
 In [Conversations](/modulos/conversaciones), choose **WhatsApp** and **New WhatsApp conversation**:
 
 1. Choose the **WhatsApp connection** and enter the **Phone number** (and, if the contact doesn't exist, their name).
-2. Choose the **Approved template** and fill in its variables. The **Message preview** shows how it will arrive.
+2. Choose the **Approved template** and fill in what it asks for: see [What a template can include](#qué-puede-llevar-una-plantilla). The **Message preview** shows how it will arrive.
 3. Click **Start conversation**.
 
 If the connection has no approved templates, you have to create and approve one in Meta Business Manager. See [Channels and human support](/conversaciones/canales-y-atencion-humana#iniciar-una-conversación-por-whatsapp-o-telegram).
+
+### What a template can include {#qué-puede-llevar-una-plantilla}
+
+| Part | What you fill in when sending it |
+|---|---|
+| **Header image** | A JPG or PNG file, up to 5 MB |
+| **Header video** | An MP4 or 3GP file, up to 16 MB |
+| **Header document** | A PDF, up to 16 MB. The contact sees the file name |
+| Header and text variables | The value of each one |
+| Button with a variable link | **End of the "…" link**: the last part of the address the button opens |
+
+Templates with a GIF or a location in the header, with variables that have a name instead of a number, or with buttons to copy a code, for a verification code, for a catalog or for several products can't be sent from the platform. They are disabled and show the reason.
+
+### If it can't be sent {#si-no-se-puede-enviar}
+
+| Notice | What to do |
+|---|---|
+| **This contact has opted out and can't receive templates.** | See [Opting out of templates](/conversaciones/canales-y-atencion-humana#baja-de-las-plantillas-de-whatsapp) |
+| **The WhatsApp connection has expired.** | [Reconnect the line](#cuando-la-conexión-caduca) |
+| **The WhatsApp connection is turned off.** | Turn it on in **Connectors** |
+| **This connection has no agent assigned or no one to handle its conversations.** | Complete it in **Manage team** |
+| **This template is no longer approved in this language.** | Choose another one |
+| **We don't know if the message was sent** | WhatsApp didn't respond. Check with the contact whether it arrived before sending it again, so it isn't repeated |
