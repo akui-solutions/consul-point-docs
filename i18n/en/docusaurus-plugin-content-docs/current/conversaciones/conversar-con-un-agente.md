@@ -75,7 +75,7 @@ Above each answer, a line sums up what the agent did to answer: **Took 3 actions
 | **Searched the documents** | It consulted the Knowledge Hub |
 | **Searched the web for "…"** / **Read a web page** | It used web search |
 | **Searched certified sources** | It used certified sources |
-| **Looked up the data extracted from the documents** | It consulted data from [smart extraction](/centro-de-conocimiento/extraccion-inteligente) folders |
+| **Looked up the data extracted from the documents** | It consulted data from [Fast ETL](/centro-de-conocimiento/fast-etl) folders |
 | **Looked up the audio and video transcripts** | It consulted media files |
 | **Searched the documents for images** / **Shared images from the documents** | It used images from the documents |
 | **Generated an image** | It created a new image for the answer |
@@ -110,7 +110,7 @@ If a message can't be sent, it stays in the conversation marked **Not sent**, an
 | Group | What it shows |
 |---|---|
 | **Documents** | Each document consulted, with how many fragments were used and the highest relevance. Open it to see the fragments, each with its relevance; **Search details** shows **The agent searched for:**, with the search that found it |
-| **Folders** | Data extracted from [Smart Extract](/centro-de-conocimiento/extraccion-inteligente) folders, with the number of files |
+| **Folders** | Data extracted from [Fast ETL](/centro-de-conocimiento/fast-etl) folders, with the number of files |
 | **Multimedia** | Video or audio transcripts, by folder and resource |
 | **App data** | Data from [integrated apps](/control/estudio/agentes#consulta-y-escritura-de-datos), with the number of records found |
 | **Web sources** | Internet pages consulted. They open in a new tab |

@@ -32,7 +32,7 @@ description: Soluciones a los problemas más habituales de la Bandeja Inteligent
 | No se puede cambiar la cuenta de una regla | No se puede después de crearla. Crear otra regla para la otra cuenta |
 | No aparece un extractor | Solo se ofrecen los microagentes de tipo **Lector de correo** activos. **Aún no hay extractores. Créalos en Estudio.** indica que no hay ninguno |
 | Un extractor aparece deshabilitado | No encaja con la carpeta de destino: la carpeta tiene un esquema y el extractor es de **Resumen**, usa otra versión del esquema, o la carpeta ya guarda el otro tipo de resultado. Elegir otro extractor u otra carpeta |
-| Una carpeta aparece como **No disponible** | El motivo aparece debajo: **extracción inteligente activa**, **solo puedes verla** (compartida sin permiso de edición) o no encaja con el extractor. Elegir otra |
+| Una carpeta aparece como **No disponible** | El motivo aparece debajo: **Fast ETL activo**, **solo puedes verla** (compartida sin permiso de edición) o no encaja con el extractor. Elegir otra |
 | **No se puede guardar aquí:** al elegir la carpeta | La carpeta no encaja con el extractor. Elegir otra carpeta u otro extractor |
 | La regla aparece con **Sin carpeta** | Analiza o archiva, pero no tiene carpeta de destino, así que no guarda nada. Editarla y elegir una carpeta |
 | La regla aparece con **Extractor inactivo** | Su extractor se desactivó o se eliminó en el Estudio. Editar la regla y elegir uno activo |

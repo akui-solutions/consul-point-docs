@@ -15,7 +15,7 @@ A **data schema** defines which data is extracted from a document and in what sh
 A schema can be linked to:
 
 - **Micro-agents**, as the structure of their response (see [Micro-agents](/control/estudio/microagentes)).
-- [Smart Extract](/centro-de-conocimiento/extraccion-inteligente) **folders**, to check that the extracted data matches it.
+- [Fast ETL](/centro-de-conocimiento/fast-etl) **folders**, to check that the extracted data matches it.
 - Integrated **apps** that show or use that data.
 
 A micro-agent can also have its own structure, defined in its form. The library is useful when several items share the same structure or when an app depends on it.
@@ -73,7 +73,7 @@ The micro-agent's version wins. The folder warns you with a message, so you can 
 
 ## How the data is checked {#cómo-se-comprueban-los-datos}
 
-In a Smart Extract folder, when data is extracted with a schema from the library, the platform checks that the result matches it. If it doesn't, the document is marked **Extracted with warnings** and the preview lists the problems. A micro-agent's own structures aren't checked this way. Fields that aren't in the schema count as a problem; an empty field doesn't.
+In a Fast ETL folder, when data is extracted with a schema from the library, the platform checks that the result matches it. If it doesn't, the document is marked **Extracted with warnings** and the preview lists the problems. A micro-agent's own structures aren't checked this way. Fields that aren't in the schema count as a problem; an empty field doesn't.
 
 ## Delete {#eliminar}
 

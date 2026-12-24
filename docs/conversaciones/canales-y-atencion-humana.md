@@ -70,7 +70,7 @@ En la pantalla de inicio de **Nueva conversación**, el **Canal de conversación
 
 Cada opción solo aparece con permiso sobre las integraciones y con al menos una conexión de ese canal activa (en WhatsApp, además, sin vencer). Se ofrecen todas las conexiones activas de ese canal, y el campo de la conexión permite buscarla por nombre. En Telegram, el contacto se busca entre todos los de la agenda.
 
-Algunas plantillas de WhatsApp todavía no se pueden enviar desde la plataforma y aparecen como **Todavía no se puede enviar desde aquí**: las que tienen una imagen, un vídeo, un documento o una ubicación en la cabecera, variables en la cabecera, o botones que llevan un dato propio (copiar un código, un código de verificación, un catálogo o un enlace con variable). Se pueden usar las que solo tienen texto, variables en el cuerpo y botones fijos.
+La plantilla puede llevar una imagen, un vídeo o un documento en el encabezado, variables en el encabezado y en el texto, y botones con un enlace que termina en un dato propio: el formulario pide cada cosa. Las que no se pueden enviar desde la plataforma aparecen desactivadas con su motivo, por ejemplo **No se puede enviar desde aquí: encabezado de ubicación**: son las que tienen un GIF o una ubicación en el encabezado, variables con nombre en lugar de número, o botones de copiar código, de código de verificación, de catálogo o de varios productos.
 
 ## Contactos
 

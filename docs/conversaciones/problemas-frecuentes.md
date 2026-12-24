@@ -75,7 +75,7 @@ Si el agente usa un [modelo propio de la organización](/organizacion/proveedore
 | No se ven las conversaciones de un WhatsApp o Telegram | No se forma parte del equipo de esa integración |
 | **Conecta … para ver sus conversaciones aquí.** | No hay ninguna integración de ese canal. **Ir a Conectores** lleva a crearla. Ver [Integraciones y canales](/modulos/integraciones) |
 | No aparece **WhatsApp** o **Telegram** en **Nueva conversación** | No hay ninguna conexión activa de ese canal (o la de WhatsApp venció), o el rol no tiene permiso sobre las integraciones |
-| Una plantilla de WhatsApp aparece como **Todavía no se puede enviar desde aquí** | Usa un formato que la plataforma aún no envía. Ver [Iniciar una conversación por WhatsApp o Telegram](/conversaciones/canales-y-atencion-humana#iniciar-una-conversación-por-whatsapp-o-telegram) |
+| Una plantilla de WhatsApp aparece desactivada con **No se puede enviar desde aquí** | Usa un formato que la plataforma no envía; el motivo aparece junto al aviso. Ver [Iniciar una conversación por WhatsApp o Telegram](/conversaciones/canales-y-atencion-humana#iniciar-una-conversación-por-whatsapp-o-telegram) |
 | **Esta conexión no tiene plantillas aprobadas.** | Crear y aprobar una plantilla en Meta Business Manager |
 | **Esta conexión no tiene un agente asignado.** o **…no tiene un usuario o equipo…** | Completar la integración en [Integraciones y canales](/modulos/integraciones) |
 | No aparece **Asignar contacto** o **Quitar contacto asignado** | Hace falta permiso para crear o eliminar en **Contactos**, y que la suscripción lo incluya. En los grupos de Telegram no se asigna contacto |

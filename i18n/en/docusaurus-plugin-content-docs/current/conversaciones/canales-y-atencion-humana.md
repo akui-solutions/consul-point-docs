@@ -70,7 +70,7 @@ On the **New conversation** start screen, the **WhatsApp** or **Telegram** **Con
 
 Each option only appears with permission on the integrations and with at least one active connection for that channel (on WhatsApp, also not expired). All active connections for that channel are offered, and you can search the connection field by name. On Telegram, the contact is searched among all the contacts in your address book.
 
-Some WhatsApp templates can't be sent from the platform yet and show as **Can't be sent from here yet**: those with an image, a video, a document or a location in the header, variables in the header, or buttons that carry their own data (copy a code, a verification code, a catalog or a link with a variable). You can use the ones with only text, variables in the body and fixed buttons.
+The template can have an image, a video or a document in the header, variables in the header and in the text, and buttons with a link that ends in a value of its own: the form asks for each one. The ones that can't be sent from the platform are disabled and show the reason, for example **Can't be sent from here: location header**: those with a GIF or a location in the header, variables with a name instead of a number, or buttons to copy a code, for a verification code, for a catalog or for several products.
 
 ## Contacts {#contactos}
 
@@ -92,7 +92,7 @@ A connected Telegram bot can also be added to a group. Each group is a single co
 
 - In the list, on Home and in the header it shows with the group's name and the **Group** badge. If the group has no name, it shows **Telegram group**.
 - The agent answers the group messages the bot receives. By default, Telegram only delivers the messages that mention the bot or reply to it; for it to receive all of them, turn off the bot's privacy mode in @BotFather or make it an administrator of the group.
-- A group isn't linked to a contact, because several people write in it. In **Conversation Details**, the **Group name** appears under **Conversation Information**. If the group was linked to a contact before, it shows as **Assigned contact** and you can remove it with **Remove assigned contact**.
+- A group isn't linked to a contact, because several people write in it. In **Conversation details**, the **Group name** appears under **Conversation information**. If the group was linked to a contact before, it shows as **Assigned contact** and you can remove it with **Remove assigned contact**.
 - The agent doesn't keep [memory](/control/estudio/memoria) of a group.
 
 ## Contact memory {#memoria-del-contacto}

@@ -64,7 +64,7 @@ If one of the app's data models has an error, the dialog shows **This applicatio
 
 ## Update {#actualizar}
 
-When there's a new version, the card and **Installed** show **New version**, and the app's **General** tab shows **Update available**. When you click **Update**:
+When there's a new version, the card, **Installed** and the app's **General** tab show **New version**. When you click **Update**:
 
 - If the new version only changes the app's code, it updates right away.
 - If it changes anything else, the **Update application** dialog shows **From version … to …** and what changes.

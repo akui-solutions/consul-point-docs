@@ -51,7 +51,7 @@ If a file with the same name already exists in the folder, the new one is saved 
 | Text | `.txt` | No. It is stored; to let agents read it, save it as `.md` |
 | Images | `.png`, `.jpg`, `.jpeg` | No. They are stored, but agents don't read standalone images |
 
-[Smart Extract](/centro-de-conocimiento/extraccion-inteligente) folders accept PDF, images and Markdown. [Multimedia](/centro-de-conocimiento/multimedia) folders do not accept files: they work with YouTube links.
+[Fast ETL](/centro-de-conocimiento/fast-etl) folders accept PDF, images and Markdown. [Multimedia](/centro-de-conocimiento/multimedia) folders do not accept files: they work with YouTube links.
 
 :::tip Images with text
 For an agent to read the content of an image, for example a scanned document, save it as a PDF.
@@ -61,7 +61,7 @@ For an agent to read the content of an image, for example a scanned document, sa
 
 If the folder, or any folder above it, is shared with an agent, each file is prepared automatically so the agent can read it. It takes a few minutes and the platform sends a notification if it fails. If it is not shared with any agent, the file is only stored. See [Agent knowledge](/centro-de-conocimiento/conocimiento-de-los-agentes).
 
-In a [Smart Extract](/centro-de-conocimiento/extraccion-inteligente) folder, the data from each file is also extracted.
+In a [Fast ETL](/centro-de-conocimiento/fast-etl) folder, the data from each file is also extracted.
 
 ## Text version of PDFs {#versión-en-texto-de-los-pdf}
 

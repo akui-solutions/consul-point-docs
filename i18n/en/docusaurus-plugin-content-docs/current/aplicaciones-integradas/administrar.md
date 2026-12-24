@@ -32,7 +32,7 @@ Each row shows the icon, the name, the type and the origin (for example **Extens
 - The buttons on the right switch between list and grid. Your choice is remembered in that browser.
 - **Create application** only appears if you have create permission on **Apps**. See [Publish](/aplicaciones-integradas/publicar).
 
-Each row's **⋮** menu offers **Open App** (if it's active) and **View details**. For custom apps it adds **Edit**, **Activate** or **Deactivate**, and **Delete**, which you can only use once the app is deactivated.
+Each row's **⋮** menu offers **Open app** (if it's active) and **View details**. For custom apps it adds **Edit**, **Activate** or **Deactivate**, and **Delete**, which you can only use once the app is deactivated.
 
 ## The detail {#el-detalle}
 
@@ -55,9 +55,9 @@ Data models and data access are explained in [Models and data access](/aplicacio
 ### General {#general}
 
 - **General information**: description, type, visibility, categories, data schema and dates. For custom apps, also the **Access path**, which you can copy.
-- **Installation** (apps from the catalog): the installed version, the date and whether it's **Up to date**. If there's a new version, **Update available** with the **Update application** button. See [Install, update and uninstall](/aplicaciones-integradas/instalar-y-administrar#actualizar).
+- **Installation** (apps from the catalog): the installed version, the date and whether it's **Up to date**. If there's a new version, **New version** with the **Update application** button. See [Install, update and uninstall](/aplicaciones-integradas/instalar-y-administrar#actualizar).
 - **Current version** (custom apps): the latest published version and its date.
-- **Linked Folders**: the Knowledge Hub folders the app has access to. You link them from the folder itself.
+- **Linked folders**: the Knowledge Hub folders the app has access to. You link them from the folder itself.
 
 ## Permissions {#permisos}
 
@@ -70,7 +70,7 @@ The table shows each **Resource**, its **Status** (**Active** or **Inactive**), 
 | Resource | Possible operations |
 |---|---|
 | **Knowledge Hub** | View, create folders and upload files, move and rename, delete |
-| **Contacts** | View (always included), create and modify. Apps can't delete contacts |
+| **Contacts** | View people and entities (always included) and, separately under **People** and **Entities**, create and modify. Apps can't delete either |
 | **Smart Inbox** | View rules and extractions, create rules, modify them and run extractions, delete rules |
 | **Conversations** | View a conversation's analysis (if it doesn't exist, it's generated and uses credits) and regenerate it |
 | **Users** | View only |

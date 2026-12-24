@@ -67,4 +67,4 @@ The usage card shows how many times the skill has been used, when it was last us
 
 ## Skills from the catalog {#habilidades-del-catálogo}
 
-In the [Integrations catalog](/organizacion/catalogo-de-aplicaciones), the **Skills** tab offers ready-made skills. When you install one, it's added to the library with the source **From the catalog**. If **Update available** appears later, **Update skill** replaces its instructions and files, and keeps the name, the status and the assigned agents. **Uninstall skill** removes it from the library and from the agents.
+In the [Integrations catalog](/organizacion/catalogo-de-aplicaciones), the **Skills** tab offers ready-made skills. When you install one, it's added to the library with the source **From the catalog**. If **New version** appears later, **Update skill** replaces its instructions and files, and keeps the name, the status and the assigned agents. **Uninstall skill** removes it from the library and from the agents.

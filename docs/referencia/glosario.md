@@ -26,7 +26,7 @@ Los términos que aparecen en la plataforma y en esta documentación, en orden a
 ## C
 
 - **Capacidades**: pestaña del agente que reúne sus **funciones integradas** y sus **habilidades**. Ver [Agentes](/control/estudio/agentes#capacidades).
-- **Carpeta**: unidad con la que se organiza y se comparte el conocimiento. Puede ser **Estándar**, **Multimedia** o de **Extracción inteligente**. Ver [Carpetas y archivos](/centro-de-conocimiento/carpetas-y-archivos).
+- **Carpeta**: unidad con la que se organiza y se comparte el conocimiento. Puede ser **Estándar**, **Multimedia** o de **Fast ETL**. Ver [Carpetas y archivos](/centro-de-conocimiento/carpetas-y-archivos).
 - **Catálogo de integraciones**: lugar desde el que la organización instala aplicaciones, conectores, habilidades y agentes ya hechos. Ver [Catálogo de integraciones](/organizacion/catalogo-de-aplicaciones).
 - **Centro de Conocimiento**: repositorio de documentos de la organización, del que leen los agentes. Ver [Centro de Conocimiento](/modulos/centro-de-conocimiento).
 - **Clave de API**: credencial con la que un sistema externo consulta los agentes de la organización. Ver [Claves de API](/organizacion/claves-de-api).
@@ -48,7 +48,7 @@ Los términos que aparecen en la plataforma y en esta documentación, en orden a
 - **Esquema de datos**: estructura que define qué datos se extraen de un documento y con qué forma. Ver [Biblioteca de esquemas](/control/estudio/esquemas-de-datos).
 - **Estudio**: módulo donde se crean y configuran agentes, especialistas, microagentes y esquemas de datos. Ver [Estudio](/modulos/estudio).
 - **Etiqueta**: palabra compartida por toda la organización para clasificar personas, entidades y habilidades. Ver [Etiquetas](/organizacion/etiquetas).
-- **Extracción inteligente**: tipo de carpeta que extrae datos estructurados de cada documento que se sube. Ver [Extracción inteligente](/centro-de-conocimiento/extraccion-inteligente).
+- **Fast ETL**: tipo de carpeta que extrae datos estructurados de cada documento que se sube. Ver [Fast ETL](/centro-de-conocimiento/fast-etl).
 
 ## F
 

@@ -16,7 +16,7 @@ A team is a named group of people in the organization. It lets you assign severa
 
 ## Create a team {#crear-un-equipo}
 
-1. Click **Create Team**.
+1. Click **Create team**.
 2. Fill in:
    - **Name**: required, between 2 and 64 characters, not the same as another team's.
    - **Description**: optional, up to 255 characters.

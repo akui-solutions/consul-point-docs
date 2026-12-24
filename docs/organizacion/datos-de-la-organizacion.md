@@ -8,7 +8,7 @@ description: Los datos generales de la organización en ConsulPoint (nombre, log
 
 # Organización
 
-<PageMeta route="/settings/organization">permiso sobre **Organización**; para editar, administrador</PageMeta>
+<PageMeta route="/settings/organization">permiso de ver **Organización**; para editar, permiso de editar</PageMeta>
 
 En **Configuración → Organización** se consultan los datos generales de la organización: su nombre y logo, la persona propietaria y una descripción.
 
@@ -24,7 +24,7 @@ En **Configuración → Organización** se consultan los datos generales de la o
 
 ## Editar los datos
 
-Solo los administradores pueden editarlos, con **Editar**:
+Se editan con **Editar**, que aparece a quien tiene permiso de editar **Organización**:
 
 | Campo | Restricción |
 |---|---|

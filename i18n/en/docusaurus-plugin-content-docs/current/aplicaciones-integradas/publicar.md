@@ -20,9 +20,9 @@ In **Settings → Apps**, click **Create application**.
 
 | Field | Content |
 |---|---|
-| **App Name** | Between 3 and 64 characters |
+| **App name** | Between 3 and 64 characters |
 | **Description** | What it does and who it's for |
-| **Application Type** | **Extension**, **Viewer** or **Filter**. Determines [where it appears](/aplicaciones-integradas/donde-aparecen) |
+| **Application type** | **Extension**, **Viewer** or **Filter**. Determines [where it appears](/aplicaciones-integradas/donde-aparecen) |
 | **Categories** | To classify it in listings |
 | **Access path** | Optional. Readable identifier, lowercase with hyphens |
 | **Visibility** | **Private**, **Public** or **Internal** |
@@ -41,7 +41,7 @@ In the **Versions** tab, click **Publish version**.
 | Field | Content |
 |---|---|
 | **Version** | `X.Y.Z` format, for example `1.2.0` |
-| **ZIP File** | The app's package |
+| **ZIP file** | The app's package |
 
 ### Version statuses {#estados-de-una-versión}
 

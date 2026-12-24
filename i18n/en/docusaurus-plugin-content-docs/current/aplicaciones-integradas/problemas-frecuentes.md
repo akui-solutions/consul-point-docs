@@ -21,7 +21,7 @@ Common issues, ordered by when they appear. Each row gives the symptom, the most
 | An app-not-available message appears | It is a draft, deactivated or has no published version | Activate it and check the **Versions** tab |
 | "This application is no longer available" | The publisher removed it from the catalog | Uninstall it from **Installed** |
 | It opens with **Open app** but does not appear in Home or in Conversations | Its type does not match that place | See [Where they appear](/aplicaciones-integradas/donde-aparecen) |
-| The **App view** tab does not appear on a file | The file has no extraction yet, or the folder has no app assigned | Check the folder's **Smart Extract** |
+| The **App view** tab does not appear on a file | The file has no extraction yet, or the folder has no app assigned | Check the folder's **Fast ETL** |
 | Opened directly in the browser, it loads no data | Outside ConsulPoint it gets no session | Always open it from the platform |
 
 ## While it is in use {#mientras-se-usa}

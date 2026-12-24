@@ -132,7 +132,7 @@ La carpeta se elige entre **Mis carpetas** y **Compartidas conmigo**. Con un ext
 | **Esquema compatible** | La carpeta tiene el mismo [esquema de datos](/control/estudio/esquemas-de-datos) que el extractor |
 | **Sin esquema de datos** | La carpeta no tiene esquema |
 | **El esquema del extractor se sustituirá por el de esta carpeta** / **El extractor usará el esquema de esta carpeta** | Se usará el esquema de la carpeta |
-| **No disponible: extracción inteligente activa** | Es una carpeta de [Extracción inteligente](/centro-de-conocimiento/extraccion-inteligente) |
+| **No disponible: Fast ETL activo** | Es una carpeta de [Fast ETL](/centro-de-conocimiento/fast-etl) |
 | **No disponible: no admite resultados de tipo resumen** | La carpeta tiene un esquema y el extractor hace resúmenes |
 | **No disponible: usa otra versión del esquema que el extractor** | La carpeta y el extractor tienen versiones distintas del esquema |
 | **No disponible: otra regla ya guarda aquí datos estructurados** / **…resúmenes** | Una carpeta guarda un solo tipo de resultado, y otra regla ya la usa con el otro |

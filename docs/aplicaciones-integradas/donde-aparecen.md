@@ -28,7 +28,7 @@ Las extensiones y los filtros pueden abrirse también en su página propia y fij
 | **Barra lateral** | Las que se fijen | Al instalarla desde el catálogo, con el botón de fijar de su detalle (solo para quien la fija) o en **Configuración → Barra lateral**, donde los administradores la fijan para **Toda la organización**. Máximo 10 elementos |
 | **Inicio**, widget **Mis aplicaciones** | Extensiones | Nada |
 | **Carpeta del Centro de Conocimiento**, panel lateral | Extensiones asignadas a la carpeta | En la carpeta, **Gestionar aplicaciones**. Hasta 7 por carpeta |
-| **Vista previa de un archivo**, pestaña **Vista de la app** | El visualizador de la carpeta | En la carpeta, activar **Extracción inteligente** y elegir **Aplicación (opcional)**. Una por carpeta |
+| **Vista previa de un archivo**, pestaña **Vista de la app** | El visualizador de la carpeta | En la carpeta, activar **Fast ETL** y elegir **Aplicación (opcional)**. Una por carpeta |
 | **Conversaciones**, panel lateral | Extensiones activas | Nada |
 
 :::info Pestaña Vista de la app

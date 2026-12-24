@@ -8,7 +8,7 @@ description: The organization's general details in ConsulPoint (name, logo, owne
 
 # Organization
 
-<PageMeta route="/settings/organization">permission on **Organization**; to edit, administrator</PageMeta>
+<PageMeta route="/settings/organization">permission to view **Organization**; to edit, permission to edit it</PageMeta>
 
 In **Settings → Organization** you see the organization's general details: its name and logo, the owner and a description.
 
@@ -24,7 +24,7 @@ In **Settings → Organization** you see the organization's general details: its
 
 ## Edit the details {#editar-los-datos}
 
-Only administrators can edit them, with **Edit**:
+You edit them with **Edit**, which appears to anyone with permission to edit **Organization**:
 
 | Field | Restriction |
 |---|---|

@@ -34,7 +34,7 @@ In a shared conversation, the agent icon next to the message box pauses it (**Ta
 Opens another conversation next to the current one, for example to compare how two agents answer the same question.
 
 1. In the header, click **Open side panel**.
-2. Choose **Second Conversation**.
+2. Choose **Second conversation**.
 3. Start a **New conversation** or continue an existing one.
 
 Drag the divider between the two, or move it with the arrow keys, to resize them; double-click it to go back to half and half. A message can be sent from one conversation to the other, unless its files are no longer available. **Close second conversation** removes it from the panel.
@@ -51,8 +51,8 @@ Clicking the conversation title opens its details:
 
 | Section | Content |
 |---|---|
-| **Agent Information** | Its model; its **Capabilities**, with the built-in functions and [skills](/control/estudio/habilidades) together in one list; **Specialists** and **Connectors**. If the agent has memory, the list offers **What it remembers about you** (or **See what it remembers**, in channel conversations). If the agent is no longer available, it says so |
-| **Conversation Information** | Type, channel, participants, who created it and when. In a Telegram group, also the **Group name** |
+| **Agent information** | Its model; its **Capabilities**, with the built-in functions and [skills](/control/estudio/habilidades) together in one list; **Specialists** and **Connectors**. If the agent has memory, the list offers **What it remembers about you** (or **See what it remembers**, in channel conversations). If the agent is no longer available, it says so |
+| **Conversation information** | Type, channel, participants, who created it and when. In a Telegram group, also the **Group name** |
 | **Contact information** | In channel conversations: the number or identifier and the linked contact. **View contact** only appears with permission to view **Contacts**. It doesn't appear in Telegram groups |
 | **Shared files** | The attached files, to download them |
 

@@ -1,18 +1,18 @@
 ---
 id: proveedores-de-ia
-title: AI Providers
-sidebar_label: AI Providers
+title: AI providers
+sidebar_label: AI providers
 sidebar_position: 8
 description: The AI models available in ConsulPoint and how to register your organization's own models (OpenAI, Anthropic, Google or an OpenAI-compatible server).
 ---
 
-# AI Providers
+# AI providers
 
 <PageMeta route="/settings/providers">administrator</PageMeta>
 
-In **Settings → AI Providers** you can see the AI models available to the agents and register the organization's **own models**: models connected through the organization's account with an AI provider, which don't use ConsulPoint credits.
+In **Settings → AI providers** you can see the AI models available to the agents and register the organization's **own models**: models connected through the organization's account with an AI provider, which don't use ConsulPoint credits.
 
-<Screenshot src="/img/en/configuracion/proveedores-de-ia.png" alt="List of models in AI Providers" caption="Settings → AI Providers" />
+<Screenshot src="/img/en/configuracion/proveedores-de-ia.png" alt="List of models in AI providers" caption="Settings → AI providers" />
 
 ## The list {#la-lista}
 
@@ -38,7 +38,7 @@ The subscription has to include **Own AI models**; if it doesn't, the screen say
    | **Model ID** | The exact identifier the provider uses, for example `gpt-4o`. It can't be repeated within the organization |
    | **Display name (optional)** | The name shown when choosing the model |
    | **Type** | **Text**, **Multimodal** or **Code** |
-   | **API Key** | The key of the organization's account with that provider. It's stored encrypted and never shown again |
+   | **API key** | The key of the organization's account with that provider. It's stored encrypted and never shown again |
    | **Server address** | Only for an own server: a public HTTPS address. IP addresses and internal network addresses aren't accepted |
    | **Temperature** | From 0 to 1. Default: 0.1 |
 
@@ -54,7 +54,7 @@ Own models have these actions:
 |---|---|
 | **Test connection** | Checks that the provider accepts the key and recognizes the model ID. It can take up to 15 seconds. If it fails, it tells you why: key rejected, unknown ID, rate limit, timeout or server unreachable |
 | **Edit** | Changes the name, the type or the temperature. The provider can't be changed: to use another one, register a new model |
-| **Change API Key** | Replaces the stored key |
+| **Change API key** | Replaces the stored key |
 | **Delete** | Deletes the model. Not possible while an agent is using it: assign those agents another model first |
 
 ConsulPoint models have no actions.

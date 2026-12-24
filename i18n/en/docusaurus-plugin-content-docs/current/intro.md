@@ -47,7 +47,7 @@ The documentation has three tabs in the top bar. Each one has its own menu.
     Using the platform day to day: talking to agents, uploading documents, creating agents in Studio, working with the Smart Inbox.
   </ModuleCard>
   <ModuleCard icon="settings" title="Administration" href="/control/configuracion">
-    For whoever sets up the organization: everything under **Settings** in the platform (users and roles, channels and integrations), workspaces, and **Audit & Reports**.
+    For whoever sets up the organization: everything under **Settings** in the platform (users and roles, channels and integrations), workspaces, and **Audit & reports**.
   </ModuleCard>
   <ModuleCard icon="schema" title="Developers" href="/aplicaciones-integradas/desarrollar/primera-aplicacion">
     Build and publish integrated apps that are shown inside ConsulPoint. Requires programming knowledge.

@@ -82,7 +82,7 @@ Las solicitudes de suscripción de la organización.
 <Screenshot src="/img/configuracion/solicitudes.png" alt="Solicitudes de suscripción con una solicitud en curso" caption="Suscripción → Resumen → Solicitudes (datos de ejemplo)" />
 
 - Si hay una solicitud pendiente, aparece arriba como **Solicitud en curso**, con la suscripción pedida, la fecha y los botones **Cancelar solicitud** y **Ver detalles**.
-- Debajo, **Solicitudes de suscripción** lista el historial con la **Suscripción solicitada**, el **Estado**, quién la pidió (**Solicitada por**) y la **Fecha de solicitud**.
+- Debajo, **Solicitudes de suscripción** lista el historial con la **Suscripción**, el **Estado**, quién la pidió (**Solicitada por**) y la **Fecha de solicitud**.
 - Los filtros **Todas**, **Pendientes**, **Aprobadas**, **Rechazadas** y **Canceladas** acotan la lista.
 - Pulsar una fila abre el detalle de la solicitud: su estado, las fechas, la nota y, si se usó un código de descuento, el **Importe solicitado**. Ese importe no acredita que se haya hecho un pago.
 
@@ -108,7 +108,7 @@ La tabla muestra de cada código:
 | **Código** | Con un botón para copiarlo, si todavía se puede usar |
 | **Descuento** | Porcentaje o importe |
 | **Usos** | Cuántas veces se ha usado y cuántos usos quedan, o **Sin límite** |
-| **Suscripción aplicable** | La suscripción a la que se aplica, o **Todas las suscripciones** |
+| **Válido para** | La suscripción a la que se aplica, o **Todas las suscripciones** |
 | **Caducidad** | La fecha, o **Sin caducidad** |
 | **Estado** | **Activo**, **Próximo a caducar**, **Caducado**, **Agotado** o **Desactivado** |
 
@@ -150,7 +150,7 @@ La **Comparativa de suscripciones** muestra:
 
 ### Solicitar una suscripción
 
-1. En la suscripción elegida, pulsar **Solicitar suscripción**, o **Solicitar cambio de suscripción** si la organización ya tiene una.
+1. En la suscripción elegida, pulsar **Solicitar suscripción**, o **Solicitar cambio** si la organización ya tiene una.
 2. Opcionalmente, escribir una **Nota para el equipo** (hasta 500 caracteres) y un **Código de descuento**. Con un código válido se ven el **Precio de catálogo**, el descuento y el **Precio final**.
 3. Pulsar **Enviar solicitud**.
 

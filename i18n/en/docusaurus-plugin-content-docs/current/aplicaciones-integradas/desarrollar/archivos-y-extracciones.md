@@ -8,7 +8,7 @@ description: How an integrated app works with folders, files and data extracted 
 
 # Files and extractions
 
-With the **Knowledge Hub** permission, an app can work with the folders and files of the person using it, and with the data that **Smart Extract** obtains from each document.
+With the **Knowledge Hub** permission, an app can work with the folders and files of the person using it, and with the data that **Fast ETL** obtains from each document.
 
 For the concepts of folder, file and extraction, see [Knowledge Hub](/modulos/centro-de-conocimiento).
 

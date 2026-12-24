@@ -69,12 +69,12 @@ Nombres de módulos y conceptos, como los muestra la plataforma en inglés.
 |---|---|
 | Inicio | Home |
 | Conversaciones | Conversations |
-| Artículos y novedades | Articles & Updates |
+| Artículos y novedades | Articles & updates |
 | Centro de Conocimiento | Knowledge Hub |
 | Contactos | Contacts |
 | Estudio | Studio |
 | Catálogo de integraciones | Integrations catalog |
-| Auditoría y Reportes | Audit & Reports |
+| Auditoría y Reportes | Audit & reports |
 | Configuración | Settings |
 | Espacio de trabajo | Workspace |
 | Bandeja Inteligente | Smart Inbox |
@@ -85,9 +85,9 @@ Nombres de módulos y conceptos, como los muestra la plataforma en inglés.
 | Funciones integradas (de un agente) | Built-in functions |
 | Habilidad | Skill |
 | Biblioteca de esquemas | Schema library |
-| Extracción inteligente | Smart Extract |
+| Fast ETL | Fast ETL |
 | Reglas de correo / Carpeta para los resultados | Email rules / Results folder |
-| Lector de correo / Resultado (Datos estructurados, Resumen) | Mail Reader / Result (Structured data, Summary) |
+| Lector de correo / Resultado (Datos estructurados, Resumen) | Mail reader / Result (Structured data, Summary) |
 | Mis documentos / Compartidos conmigo | My documents / Shared with me |
 | Disponible para agentes | Available to agents |
 | Atención humana | Human support |
@@ -97,14 +97,14 @@ Nombres de módulos y conceptos, como los muestra la plataforma en inglés.
 | Carpeta | Folder |
 | Conectores | Connectors |
 | Integraciones | Integrations |
-| Proveedores de IA | AI Providers |
+| Proveedores de IA | AI providers |
 | Claves de API | API keys |
 | Equipos | Teams |
 | Usuarios / Roles | Users / Roles |
 | Suscripción | Subscription |
 | Créditos | Credits |
 | Fijados | Pinned |
-| Configuración de cuenta | Account Settings |
+| Configuración de cuenta | Account settings |
 | Organización favorita | Favorite organization |
 | Grupos de Configuración: Administración / IA e integraciones / Datos / Personalización / Desarrolladores / Acceso | Administration / AI and integrations / Data / Customization / Developers / Access |
 | Aplicaciones (pestaña de Configuración y módulo de permisos) | Apps |

@@ -45,7 +45,7 @@ Both are shown **only once**. Copy them and hand them over to the other system's
 Then, in **Reply delivery (optional)**, you set where ConsulPoint will send the replies:
 
 - **Reply delivery URL**: the HTTPS address of the other system that receives the replies.
-- **Delivery API Key**: a key the other system will check on each delivery.
+- **Delivery API key**: a key the other system will check on each delivery.
 
 You can **Skip** this and complete it later with **Edit**. Until it's set up, the card shows **Not connected**: messages come in, but replies don't go out.
 

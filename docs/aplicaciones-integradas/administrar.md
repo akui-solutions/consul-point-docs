@@ -55,7 +55,7 @@ Los modelos de datos y el acceso a los datos se explican en [Modelos y acceso a 
 ### General
 
 - **Información general**: descripción, tipo, visibilidad, categorías, esquema de datos y fechas. En las propias, también la **Ruta de acceso**, que se puede copiar.
-- **Instalación** (aplicaciones del catálogo): la versión instalada, la fecha y si está **Al día**. Si hay una versión nueva, **Actualización disponible** con el botón **Actualizar aplicación**. Ver [Instalar, actualizar y desinstalar](/aplicaciones-integradas/instalar-y-administrar#actualizar).
+- **Instalación** (aplicaciones del catálogo): la versión instalada, la fecha y si está **Al día**. Si hay una versión nueva, **Nueva versión** con el botón **Actualizar aplicación**. Ver [Instalar, actualizar y desinstalar](/aplicaciones-integradas/instalar-y-administrar#actualizar).
 - **Versión en uso** (aplicaciones propias): la última versión publicada y su fecha.
 - **Carpetas vinculadas**: las carpetas del Centro de Conocimiento a las que tiene acceso. Se vinculan desde la propia carpeta.
 
@@ -70,7 +70,7 @@ La tabla muestra cada **Recurso**, su **Estado** (**Activo** o **Inactivo**), la
 | Recurso | Operaciones posibles |
 |---|---|
 | **Centro de conocimiento** | Consultar, crear carpetas y subir archivos, mover y renombrar, eliminar |
-| **Contactos** | Consultar (siempre incluida), crear y modificar. Las aplicaciones no pueden eliminar contactos |
+| **Contactos** | Consultar personas y entidades (siempre incluida) y, por separado en **Personas** y en **Entidades**, crear y modificar. Las aplicaciones no pueden eliminar ninguna |
 | **Bandeja inteligente** | Consultar reglas y extracciones, crear reglas, modificarlas y lanzar extracciones, eliminar reglas |
 | **Conversaciones** | Consultar el análisis de una conversación (si no existe, se genera y consume créditos) y regenerarlo |
 | **Usuarios** | Solo consultar |

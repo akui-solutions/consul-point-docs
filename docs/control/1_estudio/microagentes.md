@@ -18,7 +18,7 @@ Cada microagente tiene un **tipo**, que decide dónde se puede usar. El tipo se 
 
 | Tipo | Qué hace | Dónde se usa |
 |---|---|---|
-| **Extractor de documentos** | Extrae texto y datos de imágenes, PDF y documentos escaneados | Carpetas de [Extracción inteligente](/centro-de-conocimiento/extraccion-inteligente) |
+| **Extractor de documentos** | Extrae texto y datos de imágenes, PDF y documentos escaneados | Carpetas de [Fast ETL](/centro-de-conocimiento/fast-etl) |
 | **Lector de correo** | Lee los correos de la Bandeja Inteligente y guarda datos o un resumen. Ver [Lector de correo](#lector-de-correo) | Reglas de la [Bandeja Inteligente](/modulos/bandeja-inteligente) |
 | **Descriptor de imágenes** | Describe las imágenes de los PDF (gráficos, fotos, diagramas) para que los agentes puedan entenderlas | **Conversión de PDF** de las carpetas del Centro de Conocimiento (ver [Carpetas y archivos](/centro-de-conocimiento/carpetas-y-archivos#conversión-de-pdf)) |
 | **Analizador de conversaciones** | Analiza conversaciones para generar resumen, sentimiento, categoría y sugerencias de respuesta | Análisis de las conversaciones |

@@ -51,9 +51,9 @@ En coexistencia, WhatsApp puede compartir el **historial de conversaciones** al 
 
 ### Cuando la conexión caduca
 
-La autorización de la conexión asistida caduca a los 60 días. Siete días antes, los administradores reciben el aviso **Conexión a punto de caducar**, y una vez caducada la tarjeta muestra **Caducada — reconectar**: el número deja de funcionar.
+La autorización de la conexión asistida caduca a los 60 días. Siete días antes, los administradores reciben el aviso **Conexión a punto de caducar**, y una vez caducada la tarjeta muestra **Caducada**: la línea no envía ni recibe mensajes.
 
-Para renovarla, repetir **Conexión asistida** con el mismo número: la plataforma la reconoce como una reconexión y conserva la integración, su asignación y sus conversaciones. Los números conectados de forma manual no caducan.
+Para renovarla, pulsar **Reconectar** en la tarjeta o en el detalle de la línea y elegir el mismo número en la ventana de Meta. Se conservan el nombre, el agente y las conversaciones. Los números conectados de forma manual no caducan.
 
 ## Conexión manual
 

@@ -44,7 +44,7 @@ When the agent's model can't answer, the response says why:
 | **This model doesn't support the tools the agent uses.** or **The model doesn't support one of the options configured in the agent.** | Whoever manages the agent must change its model or its capabilities in [Studio](/control/estudio/agentes) |
 | **The model couldn't authenticate with its provider.** or **The configured model is not available.** | Contact support |
 
-If the agent uses [your organization's own model](/organizacion/proveedores-de-ia), the message refers to that model: a rejected API key, a model ID the provider doesn't recognize or a server that doesn't respond. Administrators also see **Review model**, which takes them to **AI Providers**.
+If the agent uses [your organization's own model](/organizacion/proveedores-de-ia), the message refers to that model: a rejected API key, a model ID the provider doesn't recognize or a server that doesn't respond. Administrators also see **Review model**, which takes them to **AI providers**.
 
 ## Files {#archivos}
 
@@ -75,7 +75,7 @@ If the agent uses [your organization's own model](/organizacion/proveedores-de-i
 | You cannot see the conversations of a WhatsApp or Telegram | You are not part of that integration's team |
 | **Connect … to see its conversations here.** | There is no integration for that channel. **Go to Connectors** takes you to create it. See [Integrations and channels](/modulos/integraciones) |
 | **WhatsApp** or **Telegram** doesn't appear in **New conversation** | There is no active connection for that channel (or the WhatsApp one expired), or your role has no permission on the integrations |
-| A WhatsApp template shows as **Can't be sent from here yet** | It uses a format the platform doesn't send yet. See [Starting a conversation on WhatsApp or Telegram](/conversaciones/canales-y-atencion-humana#iniciar-una-conversación-por-whatsapp-o-telegram) |
+| A WhatsApp template is disabled with **Can't be sent from here** | It uses a format the platform doesn't send; the reason appears next to the notice. See [Starting a conversation on WhatsApp or Telegram](/conversaciones/canales-y-atencion-humana#iniciar-una-conversación-por-whatsapp-o-telegram) |
 | **This connection has no approved templates.** | Create and approve a template in Meta Business Manager |
 | **This connection has no agent assigned.** or **…has no user or team…** | Complete the integration in [Integrations and channels](/modulos/integraciones) |
 | **Assign contact** or **Remove assigned contact** doesn't appear | You need permission to create or delete in **Contacts**, and the subscription has to include it. In Telegram groups no contact is assigned |

@@ -3,7 +3,7 @@ id: tu-cuenta
 title: Your account
 sidebar_label: Your account
 sidebar_position: 5
-description: The ConsulPoint user menu and Account Settings. Personal details, photo, password change, theme, language and log out.
+description: The ConsulPoint user menu and Account settings. Personal details, photo, password change, theme, language and log out.
 ---
 
 # Your account
@@ -17,16 +17,16 @@ Each person manages their account from the **user menu**: the name and photo in 
 | Option | What it does |
 |---|---|
 | Email | The account's email, at the top of the menu |
-| **Account Settings** | Opens your personal details and password. See [below](#configuración-de-cuenta) |
+| **Account settings** | Opens your personal details and password. See [below](#configuración-de-cuenta) |
 | **Change appearance** | Turns dark mode on or off |
 | **Change language** | **Spanish** or **English** |
 | **Log out** | Leaves the platform |
 
 Theme and language are saved in the browser: on another computer or browser you have to choose them again.
 
-## Account Settings {#configuración-de-cuenta}
+## Account settings {#configuración-de-cuenta}
 
-<Screenshot src="/img/en/acceso/configuracion-de-cuenta.png" alt="Account Settings in ConsulPoint" caption="Account Settings (sample data)" />
+<Screenshot src="/img/en/acceso/configuracion-de-cuenta.png" alt="Account settings in ConsulPoint" caption="Account settings (sample data)" />
 
 ### Personal Information {#información-personal}
 

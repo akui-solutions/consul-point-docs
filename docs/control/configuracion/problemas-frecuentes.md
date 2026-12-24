@@ -15,11 +15,11 @@ Qué hacer ante los avisos y situaciones más habituales al administrar una orga
 | Síntoma | Causa y solución |
 |---|---|
 | **Llegaste al tope de tu suscripción** al invitar | La organización tiene tantas personas activas como permite la suscripción. Desactivar a alguien o solicitar una suscripción mayor. Las invitaciones pendientes no cuentan. Ver [Usuarios](/organizacion/usuarios#invitar-a-una-persona) |
-| **Se ha producido un error al enviar la invitación.** | Ese correo ya pertenece a la organización. Buscar a la persona en la lista |
-| La persona no recibe el correo de invitación | Revisar la carpeta de spam. Después, **Enviar recordatorio** si está **Pendiente**, o **Reenviar invitación** si está **Expirado**. Ambos generan un enlace nuevo |
+| **Este correo ya pertenece a un usuario de la organización.** | La persona ya está en la organización. Buscarla en la lista y, si está inactiva, activarla |
+| La persona no recibe el correo de invitación | Revisar la carpeta de spam. Después, **Enviar recordatorio** si está **Pendiente**, o **Reenviar invitación** si está **Caducado**. Ambos generan un enlace nuevo |
 | Quien ya tenía cuenta no recibió enlace para crear contraseña | Es lo esperado: entra con su contraseña de siempre y la organización aparece en su lista. Ver [Acceder a la plataforma](/introduccion/acceder-a-la-plataforma#aceptar-una-invitación) |
 | La persona ve **Enlace de invitación expirado** | **Reenviar invitación** desde la lista de usuarios |
-| No aparece **Eliminar usuario** | Solo se pueden eliminar invitaciones **Pendiente** o **Expirado**. A quien ya aceptó se le desactiva. Ver [Usuarios](/organizacion/usuarios#acciones) |
+| No aparece **Eliminar usuario** | Solo se pueden eliminar invitaciones **Pendiente** o **Caducado**. A quien ya aceptó se le desactiva. Ver [Usuarios](/organizacion/usuarios#acciones) |
 | Una persona no ve aún el cambio de rol | Los cambios de rol tardan unos minutos en aplicarse a las sesiones abiertas |
 | Una persona no puede entrar | Puede estar desactivada. **Activar usuario** desde la lista |
 
@@ -30,7 +30,7 @@ Qué hacer ante los avisos y situaciones más habituales al administrar una orga
 | Un módulo no aparece en el menú | El rol no tiene **Ver** sobre ese módulo. Ver [Roles](/organizacion/roles) |
 | **No tienes acceso a esta sección** al abrir un enlace | Igual que el anterior: el rol de esa persona no puede ver la página |
 | **Este módulo no está disponible** | La suscripción de la organización no incluye ese módulo, aunque el rol tenga el permiso. Ver [Matriz de permisos](/referencia/permisos) |
-| Alguien con permisos no ve Usuarios, Roles, Equipos, Suscripción, Proveedores de IA o Conectores | Esas secciones son solo para el rol **Administrador**. Ver [Matriz de permisos](/referencia/permisos#secciones-solo-para-administradores) |
+| Alguien con permisos no ve Usuarios, Roles, Equipos, Suscripción o Proveedores de IA | Esas secciones son solo para el rol **Administrador**. Ver [Matriz de permisos](/referencia/permisos#secciones-solo-para-administradores) |
 | No aparece **Configuración** | Se está dentro de un espacio de trabajo. Volver a **Principal** en el selector de la barra superior |
 | **No se puede eliminar el rol** | Hay personas con ese rol, también desactivadas o con la invitación pendiente. Cambiar su rol o eliminar sus invitaciones primero |
 | **Debes asignar al menos un permiso a un módulo.** | Un rol necesita al menos un permiso |
@@ -63,7 +63,7 @@ Qué hacer ante los avisos y situaciones más habituales al administrar una orga
 | Síntoma | Causa y solución |
 |---|---|
 | **Tu suscripción alcanzó el límite de integraciones.** | Solo cuentan las integraciones activas. Desactivar o eliminar alguna, o solicitar una suscripción mayor |
-| WhatsApp: **Caducada — reconectar** o el aviso **Conexión a punto de caducar** | La conexión asistida dura 60 días. Repetir la conexión asistida con el mismo número. Ver [Cuando la conexión caduca](/organizacion/canales/whatsapp#cuando-la-conexión-caduca) |
+| WhatsApp: **Caduca pronto**, **Caducada** o el aviso **Conexión a punto de caducar** | La conexión asistida dura 60 días. Pulsar **Reconectar** en la tarjeta o en el detalle de la línea. Ver [Cuando la conexión caduca](/organizacion/canales/whatsapp#cuando-la-conexión-caduca) |
 | WhatsApp: el agente deja de responder con una conexión manual | El token de Meta caducó. Usar un token permanente. Ver [Conexión manual](/organizacion/canales/whatsapp#conexión-manual) |
 | WhatsApp: error al conectar | Ver la tabla de [Si algo falla](/organizacion/canales/whatsapp#si-algo-falla). Si **Meta no respondió**, esperar unos minutos e intentarlo de nuevo |
 | **Número creado sin asignar** | Asignar un agente o un equipo al número desde los detalles de la integración. Sin asignar, nadie responde |

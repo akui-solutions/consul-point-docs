@@ -43,10 +43,10 @@ The role is only one part of access: each folder, agent or conversation also has
 
 ## Create a role {#crear-un-rol}
 
-1. Click **Create Role**.
+1. Click **Create role**.
 2. In **Create new role**, type the **Role name** (between 2 and 20 characters, not the same as another role's) and, if you want, a **Description** (up to 800 characters).
 3. Click **Next**. The role is created, still without permissions.
-4. In **Assign permissions**, turn on at least one permission and click **Save Permissions**.
+4. In **Assign permissions**, turn on at least one permission and click **Save permissions**.
 
 The subscription sets the organization's maximum number of roles, and the three default roles count.
 

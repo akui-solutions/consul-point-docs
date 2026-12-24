@@ -19,7 +19,7 @@ Cómo organizar el contenido del Centro de Conocimiento: crear carpetas, encontr
    |---|---|
    | **Nombre de la carpeta** | Obligatorio, entre 2 y 60 caracteres. No puede repetirse dentro de la misma carpeta |
    | **Descripción** | Opcional, entre 2 y 255 caracteres |
-   | **Tipo de carpeta** | **Estándar**, **Extracción inteligente** o **Multimedia**. Una carpeta **Estándar** se puede convertir después en una de extracción inteligente; los demás tipos no cambian. Ver [Extracción inteligente](/centro-de-conocimiento/extraccion-inteligente) |
+   | **Tipo de carpeta** | **Estándar**, **Fast ETL** o **Multimedia**. Una carpeta **Estándar** se puede convertir después en una de Fast ETL; los demás tipos no cambian. Ver [Fast ETL](/centro-de-conocimiento/fast-etl) |
    | **Opciones avanzadas** | Cómo se convierten a texto los PDF de la carpeta. Ver más abajo |
 
 3. Pulsar **Crear carpeta**.
@@ -65,7 +65,7 @@ Cada carpeta y cada archivo tiene un menú de acciones. Las de una carpeta está
 | **Descargar** | Archivos | Descarga el archivo original |
 | **Editar carpeta** | Carpetas | Cambia nombre, descripción y configuración |
 | **Configuración de búsqueda** | Carpetas compartidas con agentes | Cómo se preparan los documentos y cómo buscan los agentes. Ver [Búsqueda de los agentes](/centro-de-conocimiento/busqueda-de-los-agentes) |
-| **Extraer datos** | Carpetas de extracción inteligente | Extrae los datos de los documentos de la carpeta. Solo en el menú del nombre de la carpeta. Ver [Extracción inteligente](/centro-de-conocimiento/extraccion-inteligente#extraer-los-datos-de-toda-la-carpeta) |
+| **Extraer datos** | Carpetas de Fast ETL | Extrae los datos de los documentos de la carpeta. Solo en el menú del nombre de la carpeta. Ver [Fast ETL](/centro-de-conocimiento/fast-etl#extraer-los-datos-de-toda-la-carpeta) |
 | **Cambiar nombre** | Archivos | Entre 1 y 100 caracteres, sin espacios ni los caracteres `/ : ; ' "` |
 | **Crear versión en texto** | PDF | Convierte el PDF a texto. Ver [Subir documentos](/centro-de-conocimiento/subir-documentos#versión-en-texto-de-los-pdf) |
 | **Mover a…** | Ambos | Lleva el elemento a otra carpeta |

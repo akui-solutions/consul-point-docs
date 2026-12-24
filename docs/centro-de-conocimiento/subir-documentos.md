@@ -51,7 +51,7 @@ Si ya existe un archivo con el mismo nombre en la carpeta, el nuevo se guarda co
 | Texto | `.txt` | No. Se guarda; para que los agentes lo lean, conviene guardarlo como `.md` |
 | Imágenes | `.png`, `.jpg`, `.jpeg` | No. Se guardan, pero los agentes no leen imágenes sueltas |
 
-Las carpetas de [Extracción inteligente](/centro-de-conocimiento/extraccion-inteligente) admiten PDF, imágenes y Markdown. Las carpetas [Multimedia](/centro-de-conocimiento/multimedia) no admiten archivos: trabajan con enlaces de YouTube.
+Las carpetas de [Fast ETL](/centro-de-conocimiento/fast-etl) admiten PDF, imágenes y Markdown. Las carpetas [Multimedia](/centro-de-conocimiento/multimedia) no admiten archivos: trabajan con enlaces de YouTube.
 
 :::tip Imágenes con texto
 Para que un agente lea el contenido de una imagen, por ejemplo un documento escaneado, conviene guardarla como PDF.
@@ -61,7 +61,7 @@ Para que un agente lea el contenido de una imagen, por ejemplo un documento esca
 
 Si la carpeta, o alguna carpeta por encima, está compartida con un agente, cada archivo se prepara automáticamente para que el agente lo lea. Tarda unos minutos y la plataforma avisa con una notificación si falla. Si no está compartida con ningún agente, el archivo solo se guarda. Ver [Conocimiento de los agentes](/centro-de-conocimiento/conocimiento-de-los-agentes).
 
-En una carpeta de [Extracción inteligente](/centro-de-conocimiento/extraccion-inteligente), además, se extraen los datos de cada archivo.
+En una carpeta de [Fast ETL](/centro-de-conocimiento/fast-etl), además, se extraen los datos de cada archivo.
 
 ## Versión en texto de los PDF
 

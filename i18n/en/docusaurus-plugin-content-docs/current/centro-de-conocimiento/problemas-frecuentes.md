@@ -72,10 +72,10 @@ If the document is available and the agent still does not use it, the problem is
 |---|---|---|
 | A folder cannot be deleted | It is not empty | First move or delete its content |
 | **An item with this name already exists in this location.** | Repeated name in the same folder | Choose another name |
-| A folder's type cannot be changed | Only a **Standard** folder can change to **Smart Extract**, from **Edit folder** | For other changes, create a new folder of the type you want and move the content |
+| A folder's type cannot be changed | Only a **Standard** folder can change to **Fast ETL**, from **Edit folder** | For other changes, create a new folder of the type you want and move the content |
 | **This folder couldn't be opened** | The folder was deleted or you no longer have access | Go back to the start of the workspace and ask the person who shared it for access |
 
-## Smart Extract {#extracción-inteligente}
+## Fast ETL {#fast-etl}
 
 | Status or message | Solution |
 |---|---|
@@ -86,7 +86,7 @@ If the document is available and the agent still does not use it, the problem is
 | **No pending documents** | They all have data. To repeat them, **All documents** |
 | **No supported documents** | Upload the documents as PDF, PNG, JPG or Markdown |
 | **There are no credits available to extract the data.** | See [Credits and limits](/organizacion/creditos-y-limites) |
-| **This folder no longer has smart extraction on or has no agent.** | Check the settings in **Edit folder** |
+| **This folder no longer has Fast ETL on or has no agent.** | Check the settings in **Edit folder** |
 | **You've started too many extractions in a row.** | Wait a minute |
 | **You don't have permission to extract the data in this folder.** | You need **Can edit** or **Can manage** on the folder |
 | **Folder created, setup incomplete** | The folder was created, but the extraction settings weren't saved. Open **Edit folder**, review them and **Save changes** |

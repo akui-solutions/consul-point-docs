@@ -20,9 +20,9 @@ The screen is split into two columns: on the left, what you work with; on the ri
 
 | Column | Block | Content | Shown if… |
 |---|---|---|---|
-| Work | **My Applications** | Launcher with the organization's apps and, below it, the user's **Shortcuts** | The user has access to the apps or to the shortcuts |
+| Work | **My applications** | Launcher with the organization's apps and, below it, the user's **Shortcuts** | The user has access to the apps or to the shortcuts |
 | Work | **Recent conversations** | The user's last 5 conversations | The user has access to Conversations |
-| Reading | **Articles and news** | Carousel with the 3 most recent active articles | The user has access to Articles & Updates and there are active articles |
+| Reading | **Articles and news** | Carousel with the 3 most recent active articles | The user has access to Articles & updates and there are active articles |
 | Reading | **Help center** | Guides from this documentation | Always |
 
 Each user sees only the blocks for the modules they have access to. If they have none of the work column, the articles and help take the full width.
@@ -31,7 +31,7 @@ Each user sees only the blocks for the modules they have access to. If they have
 
 In organizations on a trial, a card above the blocks shows how many days are left. Administrators also see a button that takes them to the available subscriptions.
 
-## My Applications and shortcuts {#mis-aplicaciones-y-accesos-rápidos}
+## My applications and shortcuts {#mis-aplicaciones-y-accesos-rápidos}
 
 The block shows up to 6 apps and 6 shortcuts. **View all**, in the corner of the block, opens **Apps & Shortcuts** with every item, split into tabs and with a search box.
 
@@ -74,7 +74,7 @@ Clicking one opens it in [Conversations](/modulos/conversaciones). **View all** 
 
 ## Articles and news {#artículos-y-novedades}
 
-Carousel with the 3 most recent active articles from [Articles & Updates](/modulos/articulos-y-novedades). It moves on by itself every 7 seconds; it stops while the pointer is over it and has a button to pause it. Clicking an article opens it in full, and **View all** takes you to the section.
+Carousel with the 3 most recent active articles from [Articles & updates](/modulos/articulos-y-novedades). It moves on by itself every 7 seconds; it stops while the pointer is over it and has a button to pause it. Clicking an article opens it in full, and **View all** takes you to the section.
 
 ## Help center {#centro-de-ayuda}
 

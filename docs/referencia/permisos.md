@@ -52,7 +52,8 @@ Estas secciones de Configuración solo las ve el rol **Administrador**, aunque o
 | [Equipos](/organizacion/equipos) | Permiso de ver **Equipos** |
 | [Suscripción](/organizacion/suscripcion) | — |
 | [Proveedores de IA](/organizacion/proveedores-de-ia) | — |
-| [Conectores](/modulos/integraciones) (integraciones y conectores) | Permiso de ver **Integraciones** o **Conectores** |
+
+[Conectores](/modulos/integraciones) la ve cualquier rol con permiso de ver **Integraciones** o **Conectores**. Añadir, editar o eliminar una integración exige además **Crear**, **Editar** o **Eliminar** sobre **Integraciones**.
 
 El rol **Administrador** tiene todos los permisos y no se puede editar.
 

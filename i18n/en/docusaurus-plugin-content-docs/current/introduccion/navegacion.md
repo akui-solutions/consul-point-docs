@@ -18,7 +18,7 @@ description: Structure of the ConsulPoint sidebar and which modules each role ca
   main={[
     { icon: 'dashboard', label: 'Home' },
     { icon: 'chat', label: 'Conversations' },
-    { icon: 'articles', label: 'Articles & Updates' },
+    { icon: 'articles', label: 'Articles & updates' },
     { icon: 'knowledge', label: 'Knowledge Hub' },
     { icon: 'contacts', label: 'Contacts' },
   ]}
@@ -27,7 +27,7 @@ description: Structure of the ConsulPoint sidebar and which modules each role ca
   footer={[
     { icon: 'studio', label: 'Studio' },
     { icon: 'store', label: 'Integrations catalog' },
-    { icon: 'reports', label: 'Audit & Reports' },
+    { icon: 'reports', label: 'Audit & reports' },
     { icon: 'settings', label: 'Settings' },
   ]}
 />
@@ -43,7 +43,7 @@ The sidebar has two blocks: at the top, the modules used every day; at the botto
   <ModuleCard icon="chat" title="Conversations" href="/modulos/conversaciones">
     Interaction with the agents.
   </ModuleCard>
-  <ModuleCard icon="articles" title="Articles & Updates" href="/modulos/articulos-y-novedades">
+  <ModuleCard icon="articles" title="Articles & updates" href="/modulos/articulos-y-novedades">
     Internal content.
   </ModuleCard>
   <ModuleCard icon="knowledge" title="Knowledge Hub" href="/modulos/centro-de-conocimiento">
@@ -58,7 +58,7 @@ The sidebar has two blocks: at the top, the modules used every day; at the botto
   <ModuleCard icon="store" title="Integrations catalog" href="/organizacion/catalogo-de-aplicaciones">
     Apps and connectors that can be installed.
   </ModuleCard>
-  <ModuleCard icon="reports" title="Audit & Reports" href="/control/auditoria-y-reportes">
+  <ModuleCard icon="reports" title="Audit & reports" href="/control/auditoria-y-reportes">
     Credit usage and user activity.
   </ModuleCard>
   <ModuleCard icon="settings" title="Settings" href="/control/configuracion">
