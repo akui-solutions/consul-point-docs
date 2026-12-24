@@ -15,7 +15,7 @@ Un **esquema de datos** define qué datos se extraen de un documento y con qué 
 Un esquema se puede vincular a:
 
 - **Microagentes**, como estructura de su respuesta (ver [Microagentes](/control/estudio/microagentes)).
-- **Carpetas** de [Extracción inteligente](/centro-de-conocimiento/extraccion-inteligente), para comprobar que los datos extraídos lo cumplen.
+- **Carpetas** de [Fast ETL](/centro-de-conocimiento/fast-etl), para comprobar que los datos extraídos lo cumplen.
 - **Aplicaciones** integradas que muestran o usan esos datos.
 
 Un microagente también puede tener una estructura propia, definida en su formulario. La biblioteca conviene cuando la misma estructura la comparten varios elementos o cuando una aplicación depende de ella.
@@ -73,7 +73,7 @@ Manda la del microagente. La carpeta lo avisa con un mensaje, para poder alinear
 
 ## Cómo se comprueban los datos
 
-En una carpeta de extracción inteligente, cuando los datos se extraen con un esquema de la biblioteca, la plataforma comprueba que el resultado lo cumple. Si no, el documento queda como **Extraídos con avisos** y la vista previa lista los problemas. Las estructuras propias de un microagente no se comprueban de esta forma. Los campos que no están en el esquema se consideran un problema; un campo vacío, no.
+En una carpeta de Fast ETL, cuando los datos se extraen con un esquema de la biblioteca, la plataforma comprueba que el resultado lo cumple. Si no, el documento queda como **Extraídos con avisos** y la vista previa lista los problemas. Las estructuras propias de un microagente no se comprueban de esta forma. Los campos que no están en el esquema se consideran un problema; un campo vacío, no.
 
 ## Eliminar
 

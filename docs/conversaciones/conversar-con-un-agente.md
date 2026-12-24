@@ -75,7 +75,7 @@ Encima de cada respuesta, una línea resume lo que hizo el agente para responder
 | **Buscó en los documentos** | Consultó el Centro de Conocimiento |
 | **Buscó "…" en la web** / **Leyó una página web** | Usó la búsqueda web |
 | **Buscó en fuentes certificadas** | Usó las fuentes certificadas |
-| **Consultó los datos extraídos de los documentos** | Consultó datos de carpetas de [extracción inteligente](/centro-de-conocimiento/extraccion-inteligente) |
+| **Consultó los datos extraídos de los documentos** | Consultó datos de carpetas de [Fast ETL](/centro-de-conocimiento/fast-etl) |
 | **Consultó las transcripciones de audio y vídeo** | Consultó archivos multimedia |
 | **Buscó imágenes en los documentos** / **Compartió imágenes de los documentos** | Usó imágenes de los documentos |
 | **Generó una imagen** | Creó una imagen nueva para la respuesta |
@@ -110,7 +110,7 @@ Si un mensaje no se puede enviar, queda en la conversación marcado con **No env
 | Grupo | Qué muestra |
 |---|---|
 | **Documentos** | Cada documento consultado, con cuántos fragmentos se usaron y la relevancia más alta. Al abrirlo se ven los fragmentos, cada uno con su relevancia; **Detalles de búsqueda** muestra **El agente buscó:**, con la búsqueda que lo encontró |
-| **Carpetas** | Datos extraídos de carpetas con [extracción inteligente](/centro-de-conocimiento/extraccion-inteligente), con el número de archivos |
+| **Carpetas** | Datos extraídos de carpetas con [Fast ETL](/centro-de-conocimiento/fast-etl), con el número de archivos |
 | **Multimedia** | Transcripciones de vídeos o audios, por carpeta y recurso |
 | **Datos de aplicaciones** | Datos de [aplicaciones integradas](/control/estudio/agentes#consulta-y-escritura-de-datos), con el número de registros encontrados |
 | **Fuentes web** | Páginas de internet consultadas. Se abren en una pestaña nueva |

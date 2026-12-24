@@ -1,28 +1,28 @@
 ---
 id: auditoria-y-reportes
-title: Audit & Reports
-sidebar_label: Audit & Reports
+title: Audit & reports
+sidebar_label: Audit & reports
 sidebar_position: 1
 description: Your organization's credit usage in ConsulPoint, how it evolves and splits by provider and operation, each user's activity and the subscription limits.
 ---
 
-# Audit & Reports
+# Audit & reports
 
-<PageMeta route="/consumption">permission on **Audit & Reports**; with the default roles, only administrators</PageMeta>
+<PageMeta route="/consumption">permission on **Audit & reports**; with the default roles, only administrators</PageMeta>
 
-**Audit & Reports** shows how many credits your organization uses, what they go on, each person's activity and how much is left of each subscription limit. It has three tabs:
+**Audit & reports** shows how many credits your organization uses, what they go on, each person's activity and how much is left of each subscription limit. It has three tabs:
 
 | Tab | Path | Contents |
 |---|---|---|
 | **Usage** | `/consumption/reports` | The organization's balance, your own usage and the history |
-| **User Activity** | `/consumption/user-activity` | Each person's activity and usage |
+| **User activity** | `/consumption/user-activity` | Each person's activity and usage |
 | **Limits** | `/consumption/limits` | Each resource's usage against the subscription maximum |
 
 Anyone with access sees the data for the **whole organization**, except **My usage**, which is personal.
 
 ## Usage {#consumo}
 
-<Screenshot src="/img/en/control/auditoria-estadisticas.png" alt="Usage tab in Audit & Reports" caption="Audit & Reports → Usage (sample data)" />
+<Screenshot src="/img/en/control/auditoria-estadisticas.png" alt="Usage tab in Audit & reports" caption="Audit & reports → Usage (sample data)" />
 
 ### Organization balance {#saldo-de-la-organización}
 
@@ -68,15 +68,15 @@ Smaller categories are grouped; **Show … more** lists them.
 
 ## User Activity {#actividad-de-usuarios}
 
-<Screenshot src="/img/en/control/auditoria-actividad.png" alt="User Activity tab" caption="Audit & Reports → User Activity (sample data)" />
+<Screenshot src="/img/en/control/auditoria-actividad.png" alt="User Activity tab" caption="Audit & reports → User Activity (sample data)" />
 
-One row per person, with their **Conversations**, **Messages**, **Credits Used** and **Most used model**. Credits include all their usage, not just conversations (also analyses, audio and tools).
+One row per person, with their **Conversations**, **Messages**, **Credits used** and **Most used model**. Credits include all their usage, not just conversations (also analyses, audio and tools).
 
 You can search for a person and narrow by dates; with no dates, it shows the whole history. **Clear filters** shows everything again.
 
 ## Limits {#límites}
 
-<Screenshot src="/img/en/control/auditoria-limites.png" alt="Limits tab in Audit & Reports" caption="Audit & Reports → Limits (sample data)" />
+<Screenshot src="/img/en/control/auditoria-limites.png" alt="Limits tab in Audit & reports" caption="Audit & reports → Limits (sample data)" />
 
 Each resource's usage against the subscription maximum. At the top, a summary with how many resources are **Over the limit**, how many have **No limit** and how many **Resource types** there are.
 

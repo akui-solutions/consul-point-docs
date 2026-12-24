@@ -18,7 +18,7 @@ On a role's permissions screen, each module has four permissions: **View**, **Cr
 |---|---|
 | **Home** | [Home](/modulos/inicio) |
 | **Conversations** | [Conversations](/modulos/conversaciones) |
-| **Resources** | [Articles & Updates](/modulos/articulos-y-novedades) |
+| **Resources** | [Articles & updates](/modulos/articulos-y-novedades) |
 | **Knowledge Hub** | [Knowledge Hub](/modulos/centro-de-conocimiento) |
 | **Smart Inbox** | [Smart Inbox](/modulos/bandeja-inteligente) and its [Email rules](/bandeja-inteligente/reglas-de-correo) |
 | **Studio** | [Studio](/modulos/estudio): agents, specialists and micro-agents, and the **Agents** tab of the Integrations catalog |
@@ -37,7 +37,7 @@ On a role's permissions screen, each module has four permissions: **View**, **Cr
 | **Users** | [Users](/organizacion/usuarios) |
 | **Teams** | [Teams](/organizacion/equipos) |
 | **Organization** | [Organization](/organizacion/datos-de-la-organizacion) |
-| **Audit & Reports** | [Audit & Reports](/control/auditoria-y-reportes) |
+| **Audit & reports** | [Audit & reports](/control/auditoria-y-reportes) |
 
 In **Studio**, some actions also require an [access](/control/estudio/agentes#acceso) level on the agent itself: editing it, turning a catalog agent on or off, and deleting a published agent from the catalog.
 
@@ -51,8 +51,9 @@ Only the **Administrator** role sees these Settings sections, even if another ro
 | [Roles](/organizacion/roles) | — |
 | [Teams](/organizacion/equipos) | Permission to view **Teams** |
 | [Subscription](/organizacion/suscripcion) | — |
-| [AI Providers](/organizacion/proveedores-de-ia) | — |
-| [Connectors](/modulos/integraciones) (integrations and connectors) | Permission to view **Integrations** or **Connectors** |
+| [AI providers](/organizacion/proveedores-de-ia) | — |
+
+[Connectors](/modulos/integraciones) is visible to any role with permission to view **Integrations** or **Connectors**. Adding, editing or deleting an integration also requires **Create**, **Edit** or **Delete** on **Integrations**.
 
 The **Administrator** role has all permissions and cannot be edited.
 
@@ -62,7 +63,7 @@ A permission only takes effect if the module is included in the organization's s
 
 ## When a permission is missing {#cuando-falta-un-permiso}
 
-Buttons and menu options the role has no permission for do not appear. If an action still reaches the platform without permission, for example from a saved link, the **Access Denied** notice opens, with the error code and a link to contact support. **Return** closes it.
+Buttons and menu options the role has no permission for do not appear. If an action still reaches the platform without permission, for example from a saved link, the **Access denied** notice opens, with the error code and a link to contact support. **Return** closes it.
 
 Some rejections have their own notice instead of this one:
 

@@ -18,9 +18,9 @@ The bot is created in Telegram, with **@BotFather**: send it `/newbot`, choose a
 
 ## Connect the bot {#conectar-el-bot}
 
-In **Settings → Connectors**, click **Add integration → Telegram**. **Connect Telegram Bot** opens, in two steps.
+In **Settings → Connectors**, click **Add integration → Telegram**. **Connect Telegram bot** opens, in two steps.
 
-<Screenshot src="/img/en/canales/telegram.png" alt="Connect Telegram Bot dialog" caption="Connect Telegram Bot" maxWidth={600} />
+<Screenshot src="/img/en/canales/telegram.png" alt="Connect Telegram bot dialog" caption="Connect Telegram Bot" maxWidth={600} />
 
 **1. Configure bot**
 

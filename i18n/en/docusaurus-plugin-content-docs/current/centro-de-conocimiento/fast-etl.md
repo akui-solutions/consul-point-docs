@@ -1,14 +1,14 @@
 ---
-id: extraccion-inteligente
-title: Smart Extract
-sidebar_label: Smart Extract
+id: fast-etl
+title: Fast ETL
+sidebar_label: Fast ETL
 sidebar_position: 6
 description: ConsulPoint Knowledge Hub folders that extract structured data from each document, such as invoices, delivery notes or forms.
 ---
 
-# Smart Extract
+# Fast ETL
 
-A **Smart Extract** folder pulls data from each document uploaded to it and stores it in a structured way: for example, the supplier, date and amount of each invoice. The extraction is done by an agent, following a schema that defines which data matters.
+A **Fast ETL** folder pulls data from each document uploaded to it and stores it in a structured way: for example, the supplier, date and amount of each invoice. The extraction is done by an agent, following a schema that defines which data matters.
 
 **Use cases:** invoices, delivery notes, orders, forms and any recurring documentation with a stable structure.
 
@@ -30,8 +30,8 @@ Optionally:
 
 ## Set up the folder {#configurar-la-carpeta}
 
-1. Create a folder and choose the **Smart Extract** type (see [Create a folder](/centro-de-conocimiento/carpetas-y-archivos#crear-una-carpeta)).
-2. In **Smart Extract settings**, fill in:
+1. Create a folder and choose the **Fast ETL** type (see [Create a folder](/centro-de-conocimiento/carpetas-y-archivos#crear-una-carpeta)).
+2. In **Fast ETL settings**, fill in:
 
    | Field | Description |
    |---|---|
@@ -51,7 +51,7 @@ A new folder inside an extraction folder suggests the same type and copies its s
 
 ### Turn on extraction in an existing folder {#activar-la-extracción-en-una-carpeta-existente}
 
-You can convert a **Standard** folder into an extraction folder from **Edit folder**, with the **Smart Extract** switch. When you save, **Turn on Smart Extract?** asks you to confirm because:
+You can convert a **Standard** folder into an extraction folder from **Edit folder**, with the **Fast ETL** switch. When you save, **Turn on Fast ETL?** asks you to confirm because:
 
 - It can't be turned off later.
 - Only PDF, PNG, JPG and Markdown files can be uploaded.
@@ -59,15 +59,15 @@ You can convert a **Standard** folder into an extraction folder from **Edit fold
 - The files already in the folder aren't processed on their own: you extract them with [Extract data](#extraer-los-datos-de-toda-la-carpeta), in the menu next to the folder's name.
 - [Smart Inbox](/bandeja-inteligente/reglas-de-correo) rules that save results to that folder will no longer be able to.
 
-**Multimedia** and **Smart Extract** folders don't change type.
+**Multimedia** and **Fast ETL** folders don't change type.
 
 ### Change the settings {#cambiar-la-configuración}
 
-**Edit folder** lets you change the agent, the schema or the app. When you replace the agent or the schema, **Change the Smart Extract settings?** reminds you that documents already extracted keep their data: new ones will use the new settings and, to update the earlier ones, you have to use **Extract data** with **All documents**.
+**Edit folder** lets you change the agent, the schema or the app. When you replace the agent or the schema, **Change the Fast ETL settings?** reminds you that documents already extracted keep their data: new ones will use the new settings and, to update the earlier ones, you have to use **Extract data** with **All documents**.
 
 ## Extraction statuses {#estados-de-la-extracción}
 
-In list view, the **Smart Extract** column shows each document's status:
+In list view, the **Fast ETL** column shows each document's status:
 
 | Status | Meaning |
 |---|---|
@@ -96,7 +96,7 @@ Anyone without permission to extract sees the cause along with a note to ask an 
 
 In **Extract data from documents** you choose what to process:
 
-<Screenshot src="/img/en/centro-de-conocimiento/extraer-datos.png" alt="Extract data from documents window of a Smart Extract folder" caption="Extract data from documents" maxWidth={560} />
+<Screenshot src="/img/en/centro-de-conocimiento/extraer-datos.png" alt="Extract data from documents window of a Fast ETL folder" caption="Extract data from documents" maxWidth={560} />
 
 | Option | What it includes |
 |---|---|
@@ -119,7 +119,7 @@ If nothing was sent, no credits are used. **Extract data** appears with edit per
 
 ## View and manage the data {#ver-y-gestionar-los-datos}
 
-When you open a file, the **Smart Extract** section shows the status, the **Reason** if it failed, the result (**View the data**), the **First extracted** date and, if it changed later, the **Last modified** date (it also changes when you edit the note or move the file). The preview also has the **Extracted data** tab and, if the folder has an app, **App view**.
+When you open a file, the **Fast ETL** section shows the status, the **Reason** if it failed, the result (**View the data**), the **First extracted** date and, if it changed later, the **Last modified** date (it also changes when you edit the note or move the file). The preview also has the **Extracted data** tab and, if the folder has an app, **App view**.
 
 If the file hasn't been extracted yet, the section says so (**This file has no extracted data yet.**) and, if you can't extract it, tells you that the person who uploaded it can. If the data doesn't load, it offers **Retry**.
 

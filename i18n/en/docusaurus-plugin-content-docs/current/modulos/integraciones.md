@@ -8,7 +8,7 @@ description: "Channels you connect to ConsulPoint (WhatsApp, Telegram, email, ex
 
 # Integrations and channels
 
-<PageMeta route="/settings/connectors">administrator</PageMeta>
+<PageMeta route="/settings/connectors">permission to view **Integrations** or **Connectors**</PageMeta>
 
 An **integration** connects a channel to ConsulPoint: a WhatsApp number, a Telegram bot, an email account, an external app or Google Calendar. Conversations from the channels arrive in [Conversations](/modulos/conversaciones), and email arrives in the [Smart Inbox](/modulos/bandeja-inteligente).
 
@@ -22,7 +22,8 @@ In **Settings → Connectors**, the **Connectors & integrations** screen shows a
 |---|---|
 | **Connected** | The channel is working |
 | **Not connected** | The connection isn't complete yet, for example the email account hasn't been authorized |
-| **Expired — reconnect** | WhatsApp only: the authorization expired and the number has to be connected again. Until then, the channel doesn't work. See [When the connection expires](/organizacion/canales/whatsapp#cuando-la-conexión-caduca) |
+| **Expires soon** | WhatsApp only: the authorization expires in the next few days. **Reconnect** before that date |
+| **Expired** | WhatsApp only: the authorization expired and the line doesn't send or receive messages until you click **Reconnect**. See [When the connection expires](/organizacion/canales/whatsapp#cuando-la-conexión-caduca) |
 
 ## Channels {#canales}
 
@@ -59,7 +60,7 @@ The details requested depend on the channel:
 | **Telegram** | **Integration name**, **Description** (optional) and **Bot token** | **Owner** and **AI agent**, required |
 | **Gmail and Microsoft** | **Integration name**, **Description** (optional) and **Visibility**: **Private** or **Global**. The account is authorized with the provider | Not assigned |
 | **IMAP** | **Integration name**, **Description** (optional), **Email provider**, **Email address**, **Password**, **IMAP server**, **Port** and **Secure connection** | Not assigned |
-| **External app** | **Integration name**, **Description** (optional), **Time without activity before starting a new conversation (minutes)** (30 by default) and **Require partner signature**. Optionally, in **Configure delivery**: **Reply delivery URL** and **Delivery API Key** | In the **Team** step: **Owner**, **AI agent** and team or people. Optional |
+| **External app** | **Integration name**, **Description** (optional), **Time without activity before starting a new conversation (minutes)** (30 by default) and **Require partner signature**. Optionally, in **Connection**: **Reply delivery URL** and **Delivery API key** | In the **Team** step: **Owner**, **AI agent** and team or people. Optional |
 
 The name can be up to 50 characters long and the description, if filled in, between 10 and 255.
 

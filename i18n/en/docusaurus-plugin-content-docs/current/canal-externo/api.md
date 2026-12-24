@@ -35,7 +35,7 @@ An administrator of the organization creates the channel and hands over:
 | **Signing secret** | Signs the messages you send (if the signature is required) and lets you verify the signature of the replies |
 | **API address** | The same one the platform uses; support gives it to you together with the identifier |
 
-The external system provides its **delivery URL** (HTTPS, on a public domain, with no redirects) and a **Delivery API Key**, which the administrator configures in the channel.
+The external system provides its **delivery URL** (HTTPS, on a public domain, with no redirects) and a **Delivery API key**, which the administrator configures in the channel.
 
 The paths on this page are relative to the API address.
 
@@ -118,7 +118,7 @@ If the agent has [memory](/control/estudio/memoria), the `externalUserId` also i
 
 ## Receive the replies {#recibir-las-respuestas}
 
-Every time the agent or the team replies, ConsulPoint makes a `POST` to the delivery URL, with the **Delivery API Key** in `x-api-key` and the signature in `x-signature` and `x-signature-timestamp`:
+Every time the agent or the team replies, ConsulPoint makes a `POST` to the delivery URL, with the **Delivery API key** in `x-api-key` and the signature in `x-signature` and `x-signature-timestamp`:
 
 ```json
 {

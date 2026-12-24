@@ -46,12 +46,12 @@ A file in a folder that is not shared with any agent is stored, but no agent rea
 
 ## Folder types {#tipos-de-carpeta}
 
-You choose it when you create the folder. Only a **Standard** folder can change later, to **Smart Extract**.
+You choose it when you create the folder. Only a **Standard** folder can change later, to **Fast ETL**.
 
 | Type | What it is for |
 |---|---|
 | **Standard** | Any type of document. It is the usual option for giving knowledge to agents |
-| **Smart Extract** | An agent extracts data from each document uploaded and stores it, for example from invoices or forms. See [Smart Extract](/centro-de-conocimiento/extraccion-inteligente) |
+| **Fast ETL** | An agent extracts data from each document uploaded and stores it, for example from invoices or forms. See [Fast ETL](/centro-de-conocimiento/fast-etl) |
 | **Multimedia** | YouTube videos and audio, from which the transcript is obtained. See [Multimedia](/centro-de-conocimiento/multimedia) |
 
 ## Where to start {#por-dónde-empezar}
@@ -65,7 +65,7 @@ You choose it when you create the folder. Only a **Standard** folder can change 
 | Update the documents after a change | [Update the documents](/centro-de-conocimiento/actualizar-los-documentos) |
 | Share the same search settings across folders | [Search templates](/centro-de-conocimiento/plantillas-de-busqueda) |
 | Give access to other people or to a workspace | [Sharing and permissions](/centro-de-conocimiento/compartir-y-permisos) |
-| Get data from invoices, delivery notes or forms | [Smart Extract](/centro-de-conocimiento/extraccion-inteligente) |
+| Get data from invoices, delivery notes or forms | [Fast ETL](/centro-de-conocimiento/fast-etl) |
 | Work with YouTube videos or audio | [Multimedia](/centro-de-conocimiento/multimedia) |
 | Solve a problem | [Common issues](/centro-de-conocimiento/problemas-frecuentes) |
 

@@ -15,7 +15,7 @@ What to do about the most common warnings and situations when administering an o
 | Symptom | Cause and solution |
 |---|---|
 | **You've reached your subscription's limit** when inviting | The organization has as many active people as the subscription allows. Deactivate someone or request a bigger subscription. Pending invitations do not count. See [Users](/organizacion/usuarios#invitar-a-una-persona) |
-| **An error occurred while sending the invitation.** | That email already belongs to the organization. Look for the person in the list |
+| **This email already belongs to a user of the organization.** | The person is already in the organization. Look for them in the list and, if they are inactive, activate them |
 | The person does not receive the invitation email | Check the spam folder. Then use **Send reminder** if they are **Pending**, or **Resend invitation** if they are **Expired**. Both generate a new link |
 | Someone who already had an account did not get a link to create a password | This is expected: they sign in with their usual password and the organization appears in their list. See [Signing in to the platform](/introduccion/acceder-a-la-plataforma#aceptar-una-invitación) |
 | The person sees **Invitation link expired** | Use **Resend invitation** from the users list |
@@ -30,7 +30,7 @@ What to do about the most common warnings and situations when administering an o
 | A module does not appear in the menu | The role does not have **View** on that module. See [Roles](/organizacion/roles) |
 | **You do not have access to this section** when opening a link | Same as above: that person's role cannot see the page |
 | **This module is not available** | The organization's subscription does not include that module, even if the role has the permission. See [Permissions matrix](/referencia/permisos) |
-| Someone with permissions cannot see Users, Roles, Teams, Subscription, AI Providers or Connectors | Those sections are only for the **Administrator** role. See [Permissions matrix](/referencia/permisos#secciones-solo-para-administradores) |
+| Someone with permissions cannot see Users, Roles, Teams, Subscription or AI providers | Those sections are only for the **Administrator** role. See [Permissions matrix](/referencia/permisos#secciones-solo-para-administradores) |
 | **Settings** does not appear | You are inside a workspace. Go back to **Main** in the selector in the top bar |
 | **Cannot delete role** | There are people with that role, including deactivated ones or ones with a pending invitation. Change their role or delete their invitations first |
 | **You must assign at least one permission to a module.** | A role needs at least one permission |
@@ -43,7 +43,7 @@ What to do about the most common warnings and situations when administering an o
 | **An active subscription is required**, create buttons disabled | The organization has no active subscription: the trial ended or the subscription expired. Everything can be viewed, nothing can be created or changed. Request one in [Subscription](/organizacion/suscripcion). See [No active subscription](/organizacion/creditos-y-limites#sin-suscripción-activa) |
 | **Your subscription expires soon** / **Subscription expired** | Renew from [Subscription](/organizacion/suscripcion) before the grace period ends |
 | **Credits exhausted** | There is a short grace period to top up. After that, agents stop answering, except those that use an own model. See [No credits](/organizacion/creditos-y-limites#sin-créditos) |
-| **You've reached your subscription's limit** when creating something | The maximum for that resource has been reached. The usage of each one is in [Audit & Reports](/control/auditoria-y-reportes#límites). Free up space or request a bigger subscription |
+| **You've reached your subscription's limit** when creating something | The maximum for that resource has been reached. The usage of each one is in [Audit & reports](/control/auditoria-y-reportes#límites). Free up space or request a bigger subscription |
 | Deactivating contacts does not free up space | Inactive contacts also count. Only deleting them frees up space |
 | **You already have a pending request…** | Cancel the pending request before requesting another subscription |
 | **This code is not valid, has expired, or has no uses left.** | Check the discount code or request the subscription without it |
@@ -52,18 +52,18 @@ What to do about the most common warnings and situations when administering an o
 
 | Symptom | Cause and solution |
 |---|---|
-| **The connection failed** when testing a model | The reason appears below. If **The provider rejected the API Key**, use **Change API Key**; if it **doesn't recognize this model ID**, fix it with **Edit**. See [AI Providers](/organizacion/proveedores-de-ia) |
+| **The connection failed** when testing a model | The reason appears below. If **The provider rejected the API Key**, use **Change API key**; if it **doesn't recognize this model ID**, fix it with **Edit**. See [AI providers](/organizacion/proveedores-de-ia) |
 | **The address is not valid** | The model's address must be HTTPS and public |
 | A model cannot be deleted | There are agents using it. Assign them another model first |
 | **Your subscription doesn't include own AI models** | The subscription does not include this feature. Models already registered are kept but cannot be used in agents. See [Own models](/organizacion/creditos-y-limites#modelos-propios) |
-| Agents warn that the own model rejected the API Key or ran out of balance | The provider key expired or the provider account needs a top-up. Fix it at the provider and, if the key changed, with **Change API Key** |
+| Agents warn that the own model rejected the API Key or ran out of balance | The provider key expired or the provider account needs a top-up. Fix it at the provider and, if the key changed, with **Change API key** |
 
 ## Channels {#canales}
 
 | Symptom | Cause and solution |
 |---|---|
 | **Your subscription has reached its integrations limit.** | Only active integrations count. Deactivate or delete one, or request a bigger subscription |
-| WhatsApp: **Expired — reconnect** or the **Connection about to expire** warning | The assisted connection lasts 60 days. Repeat the assisted connection with the same number. See [When the connection expires](/organizacion/canales/whatsapp#cuando-la-conexión-caduca) |
+| WhatsApp: **Expires soon**, **Expired** or the **Connection about to expire** warning | The guided connection lasts 60 days. Click **Reconnect** on the line's card or in its details. See [When the connection expires](/organizacion/canales/whatsapp#cuando-la-conexión-caduca) |
 | WhatsApp: the agent stops answering with a manual connection | The Meta token expired. Use a permanent token. See [Manual connection](/organizacion/canales/whatsapp#conexión-manual) |
 | WhatsApp: error when connecting | See the table in [If something fails](/organizacion/canales/whatsapp#si-algo-falla). If **Meta did not respond**, wait a few minutes and try again |
 | **Number created without assignment** | Assign an agent or a team to the number from the integration details. Without an assignment, nobody answers |
@@ -103,7 +103,7 @@ What to do about the most common warnings and situations when administering an o
 | **Cannot regenerate** | The key is deactivated. Activate it before regenerating |
 | A key or a webhook cannot be deleted | Deactivate it first |
 | A webhook does not arrive | The receiving system has to respond in less than 10 seconds, and the webhook has to be **Active**. Notifications are not retried. See [Webhooks](/control/webhooks#qué-se-envía) |
-| A conversation webhook does not notify about all of them | **All Conversations Updated** only covers the conversations of the person who created it |
+| A conversation webhook does not notify about all of them | **All conversations updated** only covers the conversations of the person who created it |
 
 ## Workspaces {#espacios-de-trabajo}
 

@@ -72,10 +72,10 @@ Si el documento está disponible y el agente sigue sin usarlo, el problema suele
 |---|---|---|
 | No se puede eliminar una carpeta | No está vacía | Mover o eliminar antes su contenido |
 | **Ya existe un elemento con este nombre en esta ubicación** | Nombre repetido en la misma carpeta | Elegir otro nombre |
-| No se puede cambiar el tipo de una carpeta | Solo una carpeta **Estándar** puede pasar a **Extracción inteligente**, desde **Editar carpeta** | Para otros cambios, crear una carpeta nueva del tipo deseado y mover el contenido |
+| No se puede cambiar el tipo de una carpeta | Solo una carpeta **Estándar** puede pasar a **Fast ETL**, desde **Editar carpeta** | Para otros cambios, crear una carpeta nueva del tipo deseado y mover el contenido |
 | **No se ha podido abrir esta carpeta** | La carpeta se eliminó o ya no se tiene acceso | Volver al inicio del espacio y pedir acceso a quien la compartió |
 
-## Extracción inteligente
+## Fast ETL
 
 | Estado o mensaje | Solución |
 |---|---|
@@ -86,7 +86,7 @@ Si el documento está disponible y el agente sigue sin usarlo, el problema suele
 | **Sin documentos pendientes** | Todos tienen datos. Para repetirlos, **Todos los documentos** |
 | **Sin documentos compatibles** | Subir los documentos en PDF, PNG, JPG o Markdown |
 | **No hay créditos disponibles para extraer los datos.** | Ver [Créditos y límites](/organizacion/creditos-y-limites) |
-| **Esta carpeta ya no tiene la extracción inteligente activa o no tiene agente.** | Revisar la configuración en **Editar carpeta** |
+| **Esta carpeta ya no tiene Fast ETL activo o no tiene agente.** | Revisar la configuración en **Editar carpeta** |
 | **Has lanzado demasiadas extracciones seguidas.** | Esperar un minuto |
 | **No tienes permiso para extraer los datos de esta carpeta.** | Hace falta **Puede editar** o **Puede administrar** sobre la carpeta |
 | **Carpeta creada, falta su configuración** | La carpeta se creó, pero no se guardó la configuración de la extracción. Abrir **Editar carpeta**, revisarla y **Guardar cambios** |

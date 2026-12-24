@@ -40,7 +40,7 @@
     "description": "The label of footer link with label=Integraciones y canales linking to /modulos/integraciones"
   },
   "link.item.label.Auditoría y Reportes": {
-    "message": "Audit & Reports",
+    "message": "Audit & reports",
     "description": "The label of footer link with label=Auditoría y Reportes linking to /control/auditoria-y-reportes"
   },
   "link.item.label.Matriz de permisos": {

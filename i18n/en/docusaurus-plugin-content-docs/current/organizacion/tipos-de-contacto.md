@@ -28,7 +28,7 @@ Click **New type** and fill in:
 | Field | Content |
 |---|---|
 | **Name** | Required, up to 100 characters, and not the same as another type's |
-| **Colour** | One from the palette or a **Custom color**. It identifies the type in lists and records |
+| **Color** | One from the palette or a **Custom color**. It identifies the type in lists and records |
 | **Position in the list** | Under **More options**: **Before "…"** another type or **At the end**. This is how it appears in selectors and in the table |
 
 The **Preview** shows how the type will look. **Create type** saves it. Your own types are edited from their row's menu, with the same fields.

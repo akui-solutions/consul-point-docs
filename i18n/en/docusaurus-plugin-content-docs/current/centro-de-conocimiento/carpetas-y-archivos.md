@@ -19,7 +19,7 @@ How to organize the content of the Knowledge Hub: create folders, find files and
    |---|---|
    | **Folder name** | Required, between 2 and 60 characters. It cannot be repeated within the same folder |
    | **Description** | Optional, between 2 and 255 characters |
-   | **Folder type** | **Standard**, **Smart Extract** or **Multimedia**. A **Standard** folder can later be converted into a Smart Extract folder; the other types don't change. See [Smart Extract](/centro-de-conocimiento/extraccion-inteligente) |
+   | **Folder type** | **Standard**, **Fast ETL** or **Multimedia**. A **Standard** folder can later be converted into a Fast ETL folder; the other types don't change. See [Fast ETL](/centro-de-conocimiento/fast-etl) |
    | **Advanced options** | How the folder's PDFs are converted to text. See below |
 
 3. Click **Create folder**.
@@ -65,7 +65,7 @@ Each folder and each file has an actions menu. A folder's actions are also in th
 | **Download** | Files | Downloads the original file |
 | **Edit folder** | Folders | Changes the name, description and settings |
 | **Search settings** | Folders shared with agents | How the documents are prepared and how agents search. See [Agents' search](/centro-de-conocimiento/busqueda-de-los-agentes) |
-| **Extract data** | Smart Extract folders | Extracts the data from the folder's documents. Only in the menu next to the folder's name. See [Smart Extract](/centro-de-conocimiento/extraccion-inteligente#extraer-los-datos-de-toda-la-carpeta) |
+| **Extract data** | Fast ETL folders | Extracts the data from the folder's documents. Only in the menu next to the folder's name. See [Fast ETL](/centro-de-conocimiento/fast-etl#extraer-los-datos-de-toda-la-carpeta) |
 | **Rename** | Files | Between 1 and 100 characters, without spaces or the characters `/ : ; ' "` |
 | **Create text version** | PDF | Converts the PDF to text. See [Upload documents](/centro-de-conocimiento/subir-documentos#versión-en-texto-de-los-pdf) |
 | **Move to…** | Both | Moves the item to another folder |

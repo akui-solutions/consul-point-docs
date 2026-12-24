@@ -12,7 +12,7 @@ description: How a distributor organization publishes its agents to the ConsulPo
 
 A **distributor** is an organization that manages other ConsulPoint organizations, its clients. It can build an agent once and **publish it to the catalog** so those organizations install it ready to use, without seeing its instructions or documents. When it improves the agent, it publishes a new version and it reaches all of them.
 
-ConsulPoint sets up which organizations are distributors. In the platform, distributors have **Distributor Panel** in the user menu.
+ConsulPoint sets up which organizations are distributors. In the platform, distributors have **Distributor panel** in the user menu.
 
 To see how each organization receives it, see [Catalog agents](/control/estudio/agentes-del-catalogo).
 

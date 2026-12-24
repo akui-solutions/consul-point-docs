@@ -27,7 +27,7 @@ When you open an email in the Smart Inbox, it is also marked as read in the emai
 | **Email account** | In the header. Changes the account shown. Only active accounts appear |
 | **Refresh** | Checks the account again |
 | **List view** / **Split view** | Just the list, or the list and the email side by side (default) |
-| **AI Analysis** | Opens the panel with the analysis of the selected email. See [AI analysis](/bandeja-inteligente/analisis-con-ia) |
+| **AI analysis** | Opens the panel with the analysis of the selected email. See [AI analysis](/bandeja-inteligente/analisis-con-ia) |
 | **Search inbox...** | Searches the account's emails, with suggestions as you type |
 | **Emails shown** | Above the list. **All emails** or only those of a rule |
 | **Manage rules** gear | Next to the selector. Opens [Email rules](/bandeja-inteligente/reglas-de-correo) |

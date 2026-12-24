@@ -104,7 +104,7 @@ You choose what to do with each captured email:
 
 | Field | Description |
 |---|---|
-| **Extractor** | Required. A micro-agent of type [Mail Reader](/control/estudio/microagentes#lector-de-correo), created in Studio. They are grouped by their result, **Structured data** or **Summary** |
+| **Extractor** | Required. A micro-agent of type [Mail reader](/control/estudio/microagentes#lector-de-correo), created in Studio. They are grouped by their result, **Structured data** or **Summary** |
 | **Also process the attachments** | Includes the attachments in the analysis. When you turn it on, you choose the **File types** that are read |
 | **Destination folder** | Required. One file per email is saved, in monthly subfolders (`2026-12`, `2027-01`…) |
 
@@ -132,7 +132,7 @@ You choose the folder from **My folders** and **Shared with me**. With an extrac
 | **Compatible schema** | The folder has the same [data schema](/control/estudio/esquemas-de-datos) as the extractor |
 | **No data schema** | The folder has no schema |
 | **The extractor's schema will be replaced by this folder's** / **The extractor will use this folder's schema** | The folder's schema will be used |
-| **Unavailable: Smart Extract on** | It is a [Smart Extract](/centro-de-conocimiento/extraccion-inteligente) folder |
+| **Unavailable: Fast ETL on** | It is a [Fast ETL](/centro-de-conocimiento/fast-etl) folder |
 | **Unavailable: doesn't accept summary results** | The folder has a schema and the extractor writes summaries |
 | **Unavailable: uses a different schema version than the extractor** | The folder and the extractor have different versions of the schema |
 | **Unavailable: another rule already saves structured data here** / **…summaries here** | A folder holds a single kind of result, and another rule already uses it with the other one |

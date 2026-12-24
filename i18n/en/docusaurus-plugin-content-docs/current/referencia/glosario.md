@@ -14,7 +14,7 @@ The terms that appear on the platform and in this documentation, in alphabetical
 
 - **Agent**: AI assistant that talks to people, on the platform or on a connected channel. See [Agents](/control/estudio/agentes).
 - **API key**: credential an external system uses to query the organization's agents. See [API keys](/organizacion/claves-de-api).
-- **Articles & Updates**: module for publishing content for the organization, such as announcements or internal guides. See [Articles & Updates](/modulos/articulos-y-novedades).
+- **Articles & updates**: module for publishing content for the organization, such as announcements or internal guides. See [Articles & updates](/modulos/articulos-y-novedades).
 
 ## B {#b}
 
@@ -46,7 +46,7 @@ The terms that appear on the platform and in this documentation, in alphabetical
 
 ## F {#f}
 
-- **Folder**: unit used to organize and share knowledge. It can be **Standard**, **Multimedia** or **Smart Extract**. See [Folders and files](/centro-de-conocimiento/carpetas-y-archivos).
+- **Folder**: unit used to organize and share knowledge. It can be **Standard**, **Multimedia** or **Fast ETL**. See [Folders and files](/centro-de-conocimiento/carpetas-y-archivos).
 
 ## I {#i}
 
@@ -60,7 +60,7 @@ The terms that appear on the platform and in this documentation, in alphabetical
 
 ## M {#m}
 
-- **Mail Reader**: micro-agent that reads the emails of a Smart Inbox rule and saves structured data or a summary to the rule's folder, depending on the **Result** chosen when it was created. See [Mail Reader](/control/estudio/microagentes#lector-de-correo).
+- **Mail reader**: micro-agent that reads the emails of a Smart Inbox rule and saves structured data or a summary to the rule's folder, depending on the **Result** chosen when it was created. See [Mail reader](/control/estudio/microagentes#lector-de-correo).
 - **Memory**: built-in function that lets an agent remember what matters about each person or contact across conversations. See [Agent memory](/control/estudio/memoria).
 - **Sources consulted**: the information consulted to generate an answer: Knowledge Hub documents or web pages. You see it with **View sources**. See [Message sources](/conversaciones/conversar-con-un-agente#fuentes-del-mensaje).
 - **Micro-agent**: agent that does one specific task, such as reading an invoice, and returns the data in a fixed structure. It does not hold conversations. See [Micro-agents](/control/estudio/microagentes).
@@ -88,7 +88,7 @@ The terms that appear on the platform and in this documentation, in alphabetical
 - **Search agent**: micro-agent that searches the documents in folders using the organization's criteria and terminology. It's assigned to folders, not to agents. See [Search agent](/control/estudio/microagentes#agente-de-búsqueda).
 - **Search template**: named search settings shared by several Knowledge Hub folders. Linked folders follow its changes. See [Search templates](/centro-de-conocimiento/plantillas-de-busqueda).
 - **Skill**: reusable procedure, with instructions and, if needed, files and scripts, that is assigned to agents and specialists. The agent uses it when it needs it. See [Skills](/control/estudio/habilidades).
-- **Smart Extract**: folder type that extracts structured data from each document uploaded. See [Smart Extract](/centro-de-conocimiento/extraccion-inteligente).
+- **Fast ETL**: folder type that extracts structured data from each document uploaded. See [Fast ETL](/centro-de-conocimiento/fast-etl).
 - **Smart Inbox**: module that gathers the emails from connected accounts and brings their content into the Knowledge Hub. See [Smart Inbox](/modulos/bandeja-inteligente).
 - **Specialist**: agent that is an expert in a topic, which an agent consults during a conversation. It does not talk to people. See [Specialists](/control/estudio/especialistas).
 - **Subscription**: what the organization contracts with ConsulPoint: the credits for each cycle and the maximum for each resource. See [Subscription](/organizacion/suscripcion).
@@ -111,4 +111,4 @@ The terms that appear on the platform and in this documentation, in alphabetical
 
 ## Y {#y}
 
-- **Your own model**: AI model connected with the organization's own account, in **Settings → AI Providers**, if the subscription includes it. Its answers do not use credits.
+- **Your own model**: AI model connected with the organization's own account, in **Settings → AI providers**, if the subscription includes it. Its answers do not use credits.

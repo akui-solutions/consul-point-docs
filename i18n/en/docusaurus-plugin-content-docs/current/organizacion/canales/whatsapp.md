@@ -51,9 +51,9 @@ In coexistence, WhatsApp can share the **conversation history** when connecting.
 
 ### When the connection expires {#cuando-la-conexión-caduca}
 
-The guided connection's authorization expires after 60 days. Seven days before, administrators receive the **Connection about to expire** notice, and once it has expired the card shows **Expired — reconnect**: the number stops working.
+The guided connection's authorization expires after 60 days. Seven days before, administrators receive the **Connection about to expire** notice, and once it has expired the card shows **Expired**: the line doesn't send or receive messages.
 
-To renew it, repeat the **Guided connection** with the same number: the platform recognizes it as a reconnection and keeps the integration, its assignment and its conversations. Numbers connected manually don't expire.
+To renew it, click **Reconnect** on the line's card or in its details and choose the same number in the Meta window. The name, the agent and the conversations are kept. Numbers connected manually don't expire.
 
 ## Manual connection {#conexión-manual}
 

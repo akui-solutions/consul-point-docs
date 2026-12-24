@@ -36,7 +36,7 @@ Each role's permissions are set in [Roles](/organizacion/roles).
 
 <Screenshot src="/img/en/modulos/espacios-de-trabajo-lista.png" alt="Workspace list in ConsulPoint" caption="Workspace list" />
 
-The list shows each workspace's **Name**, **Description**, **Admin**, **Status** and **Created At**. You can search by name and filter by admin or status. The **Actions** menu on each row lets you **View** or **Edit** the workspace.
+The list shows each workspace's **Name**, **Description**, **Admin**, **Status** and **Created at**. You can search by name and filter by admin or status. The **Actions** menu on each row lets you **View** or **Edit** the workspace.
 
 ## Create a workspace {#crear-un-espacio}
 
@@ -64,9 +64,9 @@ The details have two tabs: **General** and **Users**. In the header, **Edit** ch
 
 | Block | Content |
 |---|---|
-| **General Information** | Creation date, last update, owner and description |
-| **Agents** | Agents available in the workspace. **Add Agent** assigns an existing one |
-| **Applications** | [Integrated apps](/aplicaciones-integradas) available in the workspace. **Add Application** assigns an existing one |
+| **General information** | Creation date, last update, owner and description |
+| **Agents** | Agents available in the workspace. **Add agent** assigns an existing one |
+| **Applications** | [Integrated apps](/aplicaciones-integradas) available in the workspace. **Add application** assigns an existing one |
 
 From each row's menu, **Unlink** removes the agent or app from the workspace. It does not delete it from the organization.
 
@@ -74,7 +74,7 @@ From each row's menu, **Unlink** removes the agent or app from the workspace. It
 
 It has two lists: **Members** and **Invitations**.
 
-In **Members**, the **User Type** distinguishes between **Internal** (from the organization) and **External** (from outside it). **Unlink** removes the person from the workspace, and they lose access to it.
+In **Members**, the **User type** distinguishes between **Internal** (from the organization) and **External** (from outside it). **Unlink** removes the person from the workspace, and they lose access to it.
 
 To add people, click **Add users**:
 
@@ -105,7 +105,7 @@ A workspace is **Active** or **Inactive**. When you deactivate it, it no longer 
 Inside a workspace, each member works with that workspace's own content in:
 
 - [Conversations](/modulos/conversaciones)
-- [Articles & Updates](/modulos/articulos-y-novedades)
+- [Articles & updates](/modulos/articulos-y-novedades)
 - [Knowledge Hub](/modulos/centro-de-conocimiento)
 - The shortcuts on [Home](/modulos/inicio)
 

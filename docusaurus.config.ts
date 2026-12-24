@@ -96,6 +96,10 @@ const config: Config = {
             from: '/centro-de-conocimiento/perfiles-de-busqueda',
             to: '/centro-de-conocimiento/plantillas-de-busqueda',
           },
+          {
+            from: '/centro-de-conocimiento/extraccion-inteligente',
+            to: '/centro-de-conocimiento/fast-etl',
+          },
         ],
       },
     ],

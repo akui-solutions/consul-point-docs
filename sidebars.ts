@@ -70,7 +70,7 @@ const sidebars: SidebarsConfig = {
         'centro-de-conocimiento/actualizar-los-documentos',
         'centro-de-conocimiento/plantillas-de-busqueda',
         'centro-de-conocimiento/compartir-y-permisos',
-        'centro-de-conocimiento/extraccion-inteligente',
+        'centro-de-conocimiento/fast-etl',
         'centro-de-conocimiento/multimedia',
         'centro-de-conocimiento/problemas-frecuentes',
       ]),

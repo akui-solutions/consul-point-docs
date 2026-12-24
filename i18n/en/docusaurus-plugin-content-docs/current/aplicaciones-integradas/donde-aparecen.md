@@ -26,9 +26,9 @@ Extensions and filters can also be opened on their own page and pinned to the si
 |---|---|---|
 | **App page** | All except viewers | Nothing. It opens with **Open** from the catalog or with **Open app** from **Settings → Apps** |
 | **Sidebar** | The pinned ones | When you install it from the catalog, with the pin button on its detail page (only for you) or in **Settings → Sidebar**, where administrators pin it for the **Whole organization**. Up to 10 items |
-| **Home**, **My Applications** widget | Extensions | Nothing |
+| **Home**, **My applications** widget | Extensions | Nothing |
 | **Knowledge Hub folder**, side panel | Extensions assigned to the folder | In the folder, **Manage apps**. Up to 7 per folder |
-| **File preview**, **App view** tab | The folder's viewer | In the folder, turn on **Smart Extract** and choose **App (optional)**. One per folder |
+| **File preview**, **App view** tab | The folder's viewer | In the folder, turn on **Fast ETL** and choose **App (optional)**. One per folder |
 | **Conversations**, side panel | Active extensions | Nothing |
 
 :::info App view tab

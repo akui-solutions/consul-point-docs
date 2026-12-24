@@ -1,18 +1,18 @@
 ---
 id: articulos-y-novedades
-title: Articles & Updates
-sidebar_label: Articles & Updates
+title: Articles & updates
+sidebar_label: Articles & updates
 sidebar_position: 2
 description: How to publish, read, edit and delete internal articles and updates in ConsulPoint, and how they show up on Home.
 ---
 
-# Articles & Updates
+# Articles & updates
 
-<PageMeta route="/resources">the relevant one on **Articles & Updates**</PageMeta>
+<PageMeta route="/resources">the relevant one on **Articles & updates**</PageMeta>
 
 A space to publish announcements, updates and articles for the whole organization: a new policy, the training calendar, a team announcement. The most recent articles also appear in the [Home](/modulos/inicio) carousel.
 
-<Screenshot src="/img/en/articulos-y-novedades/articulos.png" alt="List of articles in ConsulPoint" caption="Articles & Updates" />
+<Screenshot src="/img/en/articulos-y-novedades/articulos.png" alt="List of articles in ConsulPoint" caption="Articles & updates" />
 
 ## Who can do what {#quién-puede-hacer-qué}
 
@@ -60,7 +60,7 @@ The content supports headings, bold, italics, underline, strikethrough, lists, q
 
 From the open article:
 
-- **Edit** opens the form with the current content. **Update Post** saves the changes. The main image can be changed, removed or, before saving, reverted to the original.
+- **Edit** opens the form with the current content. **Update post** saves the changes. The main image can be changed, removed or, before saving, reverted to the original.
 - **Delete** removes the article.
 
 :::danger Permanent deletion

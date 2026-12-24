@@ -46,12 +46,12 @@ Un archivo en una carpeta que no está compartida con ningún agente se guarda, 
 
 ## Tipos de carpeta
 
-Se elige al crear la carpeta. Solo una carpeta **Estándar** puede cambiar después, a **Extracción inteligente**.
+Se elige al crear la carpeta. Solo una carpeta **Estándar** puede cambiar después, a **Fast ETL**.
 
 | Tipo | Para qué sirve |
 |---|---|
 | **Estándar** | Cualquier tipo de documento. Es la opción habitual para dar conocimiento a los agentes |
-| **Extracción inteligente** | Un agente extrae datos de cada documento que se sube y los guarda, por ejemplo de facturas o formularios. Ver [Extracción inteligente](/centro-de-conocimiento/extraccion-inteligente) |
+| **Fast ETL** | Un agente extrae datos de cada documento que se sube y los guarda, por ejemplo de facturas o formularios. Ver [Fast ETL](/centro-de-conocimiento/fast-etl) |
 | **Multimedia** | Vídeos y audios de YouTube, de los que se obtiene la transcripción. Ver [Multimedia](/centro-de-conocimiento/multimedia) |
 
 ## Por dónde empezar
@@ -65,7 +65,7 @@ Se elige al crear la carpeta. Solo una carpeta **Estándar** puede cambiar despu
 | Actualizar los documentos después de un cambio | [Actualizar los documentos](/centro-de-conocimiento/actualizar-los-documentos) |
 | Compartir la misma configuración de búsqueda entre carpetas | [Plantillas de búsqueda](/centro-de-conocimiento/plantillas-de-busqueda) |
 | Dar acceso a otras personas o a un espacio de trabajo | [Compartir y permisos](/centro-de-conocimiento/compartir-y-permisos) |
-| Sacar datos de facturas, albaranes o formularios | [Extracción inteligente](/centro-de-conocimiento/extraccion-inteligente) |
+| Sacar datos de facturas, albaranes o formularios | [Fast ETL](/centro-de-conocimiento/fast-etl) |
 | Trabajar con vídeos o audios de YouTube | [Multimedia](/centro-de-conocimiento/multimedia) |
 | Resolver un problema | [Problemas frecuentes](/centro-de-conocimiento/problemas-frecuentes) |
 

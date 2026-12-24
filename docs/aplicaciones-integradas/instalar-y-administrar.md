@@ -64,7 +64,7 @@ Si un modelo de datos de la aplicación tiene un error, el diálogo muestra **No
 
 ## Actualizar
 
-Cuando hay una versión nueva, la tarjeta y **Instaladas** muestran **Nueva versión**, y la pestaña **General** de la aplicación, **Actualización disponible**. Al pulsar **Actualizar**:
+Cuando hay una versión nueva, la tarjeta, **Instaladas** y la pestaña **General** de la aplicación muestran **Nueva versión**. Al pulsar **Actualizar**:
 
 - Si la versión nueva solo cambia el código de la aplicación, se actualiza al momento.
 - Si cambia algo más, el diálogo **Actualizar aplicación** indica **De la versión … a la …** y lo que cambia.

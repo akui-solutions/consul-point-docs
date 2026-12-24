@@ -18,20 +18,20 @@ The technical side, for whoever builds the integration, is in [Agents API](/api-
 
 ## The list {#la-lista}
 
-Each key shows its **Name**, the **API Key** (only the last characters), its **Status** (**Active**, **Inactive** or **Expired**), the **Created Date**, **Last Used** and when it **Expires**. Keys about to expire are marked **Expiring soon**.
+Each key shows its **Name**, the **API key** (only the last characters), its **Status** (**Active**, **Inactive** or **Expired**), the **Created date**, **Last used** and when it **Expires**. Keys about to expire are marked **Expiring soon**.
 
 ## Create a key {#crear-una-clave}
 
-1. Click **Create API Key**.
+1. Click **Create API key**.
 2. Fill in:
 
    | Field | Content |
    |---|---|
-   | **API Key Name** | Required, between 3 and 50 characters |
-   | **Expiration Date (optional)** | A future date. If you leave it blank, the key does not expire |
+   | **API key name** | Required, between 3 and 50 characters |
+   | **Expiration date (optional)** | A future date. If you leave it blank, the key does not expire |
    | **Agents** | Required. The agents that can be queried with this key (up to 20) |
 
-3. Click **Create API Key**. The platform shows the full key in **Your API Key**, with a button to copy it.
+3. Click **Create API key**. The platform shows the full key in **Your API key**, with a button to copy it.
 
 :::danger You only see the key once
 Copy it at that moment and store it like a password. Afterwards you only see its last characters; if you lose it, you have to regenerate it.
@@ -56,7 +56,7 @@ Each action requires the matching permission on **API keys**.
 
 It has three tabs:
 
-- **General**: the key, its dates, the **Queries remaining (per minute)** and the **Associated Agents**, with how many queries they answered successfully and how many failed.
+- **General**: the key, its dates, the **Queries remaining (per minute)** and the **Associated agents**, with how many queries they answered successfully and how many failed.
 - **Events**: the key's **Activity log**: answered queries, changes to agents or status, regenerations and **failed authentication attempts** (invalid, deactivated, deleted or expired key). If there are many failed attempts in one day, the record warns of possible suspicious activity.
 - **Recent executions**: each query, with the agent, its status, the tokens, the duration and whether it was charged (**Billable**). Queries to agents with an [own model](/organizacion/proveedores-de-ia) are not charged.
 
@@ -67,7 +67,7 @@ You can also see the queries each agent receives in its **API queries** tab, in 
 **Connect external tool** shows what an OpenAI-compatible tool (for example, a code editor) asks for:
 
 - **Base URL**: the address of the agents API. You don't need to add `/chat/completions` to it.
-- **API Key**: the key.
+- **API key**: the key.
 - **Model name**: the name of one of the key's agents.
 
 If two of the key's agents have the same name, use its identifier instead of the name.

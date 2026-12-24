@@ -30,9 +30,9 @@ description: Solutions to the most common issues with the ConsulPoint Smart Inbo
 | **This rule is inactive, so it shows no emails** | The rule is deactivated. Activate it from **Email rules** |
 | The rule captures too many emails | Keywords match even when they are part of another word. Use senders or domains, or more specific words |
 | A rule's account cannot be changed | It cannot be changed after the rule is created. Create another rule for the other account |
-| An extractor does not appear | Only active micro-agents of type **Mail Reader** are offered. **There are no extractors yet. Create them in Studio.** means there are none |
+| An extractor does not appear | Only active micro-agents of type **Mail reader** are offered. **There are no extractors yet. Create them in Studio.** means there are none |
 | An extractor is shown disabled | It does not fit the destination folder: the folder has a schema and the extractor is a **Summary** one, it uses a different schema version, or the folder already holds the other kind of result. Choose another extractor or another folder |
-| A folder shows as **Unavailable** | The reason appears below it: **Smart Extract on**, **you can only view it** (shared without edit permission) or it does not fit the extractor. Choose another one |
+| A folder shows as **Unavailable** | The reason appears below it: **Fast ETL on**, **you can only view it** (shared without edit permission) or it does not fit the extractor. Choose another one |
 | **Can't save here:** when choosing the folder | The folder does not fit the extractor. Choose another folder or another extractor |
 | The rule shows **No folder** | It analyzes or archives, but has no destination folder, so it saves nothing. Edit it and choose a folder |
 | The rule shows **Inactive extractor** | Its extractor was deactivated or deleted in Studio. Edit the rule and choose an active one |

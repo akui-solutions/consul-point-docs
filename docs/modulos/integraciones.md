@@ -8,7 +8,7 @@ description: "Los canales que se conectan a ConsulPoint (WhatsApp, Telegram, cor
 
 # Integraciones y canales
 
-<PageMeta route="/settings/connectors">administrador</PageMeta>
+<PageMeta route="/settings/connectors">el de ver **Integraciones** o **Conectores**</PageMeta>
 
 Una **integración** conecta un canal con ConsulPoint: un número de WhatsApp, un bot de Telegram, una cuenta de correo, una aplicación externa o Google Calendar. Las conversaciones de los canales llegan a [Conversaciones](/modulos/conversaciones), y el correo, a la [Bandeja Inteligente](/modulos/bandeja-inteligente).
 
@@ -22,7 +22,8 @@ En **Configuración → Conectores**, la pantalla **Conectores e integraciones**
 |---|---|
 | **Conectado** | El canal funciona |
 | **Sin conectar** | Falta completar la conexión, por ejemplo autorizar la cuenta de correo |
-| **Caducada — reconectar** | Solo WhatsApp: la autorización caducó y hay que volver a conectar el número. Mientras tanto, el canal no funciona. Ver [Cuando la conexión caduca](/organizacion/canales/whatsapp#cuando-la-conexión-caduca) |
+| **Caduca pronto** | Solo WhatsApp: la autorización caduca en los próximos días. Conviene **Reconectar** antes de esa fecha |
+| **Caducada** | Solo WhatsApp: la autorización caducó y la línea no envía ni recibe mensajes hasta pulsar **Reconectar**. Ver [Cuando la conexión caduca](/organizacion/canales/whatsapp#cuando-la-conexión-caduca) |
 
 ## Canales
 
@@ -59,7 +60,7 @@ Los datos que se piden cambian según el canal:
 | **Telegram** | **Nombre de la integración**, **Descripción** (opcional) y **Token del bot** | **Responsable** y **Agente de IA**, obligatorios |
 | **Gmail y Microsoft** | **Nombre de la integración**, **Descripción** (opcional) y **Visibilidad**: **Privada** o **Global**. La cuenta se autoriza con el proveedor | No se asignan |
 | **IMAP** | **Nombre de la integración**, **Descripción** (opcional), **Proveedor de correo**, **Correo electrónico**, **Contraseña**, **Servidor IMAP**, **Puerto** y **Conexión segura** | No se asignan |
-| **Aplicación externa** | **Nombre de la integración**, **Descripción** (opcional), **Tiempo sin actividad antes de abrir una conversación nueva (minutos)** (30 por defecto) y **Exigir firma a la plataforma externa**. Opcionalmente, en **Configurar salida**: **URL de entrega de respuestas** y **Clave de API de entrega** | En el paso **Equipo**: **Responsable**, **Agente de IA** y equipo o personas. Opcionales |
+| **Aplicación externa** | **Nombre de la integración**, **Descripción** (opcional), **Tiempo sin actividad antes de abrir una conversación nueva (minutos)** (30 por defecto) y **Exigir firma a la plataforma externa**. Opcionalmente, en **Conexión**: **URL de entrega de respuestas** y **Clave de API de entrega** | En el paso **Equipo**: **Responsable**, **Agente de IA** y equipo o personas. Opcionales |
 
 El nombre admite hasta 50 caracteres y la descripción, si se rellena, entre 10 y 255.
 

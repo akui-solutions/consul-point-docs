@@ -8,7 +8,7 @@ description: How the ConsulPoint Smart Inbox analyzes emails and their attachmen
 
 # AI analysis
 
-A [rule's](/bandeja-inteligente/reglas-de-correo) **extractor** reads each email the rule captures and saves the result to its destination folder. The extractor is a micro-agent of type [Mail Reader](/control/estudio/microagentes#lector-de-correo). Analysis uses credits.
+A [rule's](/bandeja-inteligente/reglas-de-correo) **extractor** reads each email the rule captures and saves the result to its destination folder. The extractor is a micro-agent of type [Mail reader](/control/estudio/microagentes#lector-de-correo). Analysis uses credits.
 
 The analysis covers the sender, recipients, subject, date and body of the email. If the rule has **Also process the attachments** turned on, the extractor also reads the attachments of the chosen types.
 
@@ -27,7 +27,7 @@ In the Knowledge Hub, the result shows which email it came from (**View original
 
 ## The analysis panel {#el-panel-de-análisis}
 
-**AI Analysis**, in the Smart Inbox header, opens the panel for the selected email. With enough room it appears as a third column, next to the email. Otherwise, it opens as a side panel over the inbox.
+**AI analysis**, in the Smart Inbox header, opens the panel for the selected email. With enough room it appears as a third column, next to the email. Otherwise, it opens as a side panel over the inbox.
 
 <Screenshot src="/img/en/bandeja-inteligente/panel-ia.png" alt="AI Analysis panel with the rule, the extractor, the folder it was saved in, the attachments read and the data extracted from an invoice" caption="An email's analysis panel" maxWidth={360} />
 
@@ -41,7 +41,7 @@ The **More analysis actions** menu groups **Analyze again**, **View rule** and *
 
 ## Analyze an email {#analizar-un-correo}
 
-1. Open the email and click **AI Analysis**.
+1. Open the email and click **AI analysis**.
 2. Click **Analyze and save**.
 3. The analysis takes a few seconds. You can keep browsing: the result appears in the panel.
 

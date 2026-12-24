@@ -40,11 +40,11 @@ The tab shows two cards.
 | Item | Meaning |
 |---|---|
 | **Available balance** | The credits left. If there are additional vouchers, **Total available balance**, split between **Subscription credits** and **Extra vouchers** |
-| **Usage this period** | The percentage of the period's credits already used, with **Used** and **Assigned**. The bar changes colour from 80 % |
+| **Usage this period** | The percentage of the period's credits already used, with **Used** and **Assigned**. The bar changes color from 80 % |
 | **Credits cycle** | How often they are topped up. Yearly subscriptions also top up credits every month |
 | **Next top-up** | The date of the next top-up. It does not appear during a trial or in the grace days |
 
-**View usage** opens the usage reports. Only people who can see [Audit & Reports](/control/auditoria-y-reportes) get it.
+**View usage** opens the usage reports. Only people who can see [Audit & reports](/control/auditoria-y-reportes) get it.
 
 If the organization has no subscription, the tab shows **No active subscription**.
 
@@ -82,7 +82,7 @@ The organization's subscription requests.
 <Screenshot src="/img/en/configuracion/solicitudes.png" alt="Subscription requests with one request in progress" caption="Subscription → Overview → Requests (sample data)" />
 
 - If there is a pending request, it appears at the top as **Request in progress**, with the requested subscription, the date and the **Cancel request** and **View details** buttons.
-- Below, **Subscription requests** lists the history with the **Requested subscription**, the **Status**, who asked for it (**Requested by**) and the **Request date**.
+- Below, **Subscription requests** lists the history with the **Subscription**, the **Status**, who asked for it (**Requested by**) and the **Request date**.
 - The **All**, **Pending**, **Approved**, **Rejected** and **Cancelled** filters narrow the list.
 - Clicking a row opens the request's details: its status, the dates, the note and, if a discount code was used, the **Requested amount**. That amount does not prove a payment was made.
 
@@ -108,7 +108,7 @@ The table shows, for each code:
 | **Code** | With a button to copy it, if it can still be used |
 | **Discount** | Percentage or amount |
 | **Uses** | How many times it has been used and how many uses are left, or **No limit** |
-| **Applicable subscription** | The subscription it applies to, or **All subscriptions** |
+| **Applies to** | The subscription it applies to, or **All subscriptions** |
 | **Expiration** | The date, or **No expiration** |
 | **Status** | **Active**, **Expiring soon**, **Expired**, **Used up** or **Disabled** |
 
@@ -150,7 +150,7 @@ The **Subscription comparison** shows:
 
 ### Request a subscription {#solicitar-una-suscripción}
 
-1. On the subscription you want, click **Request subscription**, or **Request subscription change** if the organization already has one.
+1. On the subscription you want, click **Request subscription**, or **Request change** if the organization already has one.
 2. Optionally, write a **Note for the team** (up to 500 characters) and a **Discount code**. With a valid code you see the **Catalogue price**, the discount and the **Final price**.
 3. Click **Send request**.
 

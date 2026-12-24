@@ -21,7 +21,7 @@ Problemas habituales, ordenados por el momento en que aparecen. Cada fila indica
 | Aparece un mensaje de aplicación no disponible | Está en borrador, desactivada o sin una versión publicada | Activarla y comprobar la pestaña **Versiones** |
 | «Esta aplicación ya no está disponible» | Quien la publica la retiró del catálogo | Desinstalarla desde **Instaladas** |
 | Se abre con **Abrir aplicación** pero no aparece en Inicio o en Conversaciones | Su tipo no corresponde a ese lugar | Consultar [Dónde aparecen](/aplicaciones-integradas/donde-aparecen) |
-| No aparece la pestaña **Vista de la app** en un archivo | El archivo aún no tiene extracción, o la carpeta no tiene aplicación asignada | Revisar la **Extracción inteligente** de la carpeta |
+| No aparece la pestaña **Vista de la app** en un archivo | El archivo aún no tiene extracción, o la carpeta no tiene aplicación asignada | Revisar **Fast ETL** en la carpeta |
 | Al abrirla directamente en el navegador no carga datos | Fuera de ConsulPoint no recibe sesión | Abrirla siempre desde la plataforma |
 
 ## Mientras se usa

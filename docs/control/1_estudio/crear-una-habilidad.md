@@ -67,4 +67,4 @@ La tarjeta de uso muestra cuántas veces se ha usado la habilidad, cuándo fue l
 
 ## Habilidades del catálogo
 
-En el [Catálogo de integraciones](/organizacion/catalogo-de-aplicaciones), la pestaña **Habilidades** ofrece habilidades ya hechas. Al instalar una, se añade a la biblioteca con origen **Del catálogo**. Si después aparece **Actualización disponible**, **Actualizar habilidad** sustituye sus instrucciones y archivos, y conserva el nombre, el estado y los agentes asignados. **Desinstalar habilidad** la quita de la biblioteca y de los agentes.
+En el [Catálogo de integraciones](/organizacion/catalogo-de-aplicaciones), la pestaña **Habilidades** ofrece habilidades ya hechas. Al instalar una, se añade a la biblioteca con origen **Del catálogo**. Si después aparece **Nueva versión**, **Actualizar habilidad** sustituye sus instrucciones y archivos, y conserva el nombre, el estado y los agentes asignados. **Desinstalar habilidad** la quita de la biblioteca y de los agentes.

@@ -1,14 +1,14 @@
 ---
-id: extraccion-inteligente
-title: Extracción inteligente
-sidebar_label: Extracción inteligente
+id: fast-etl
+title: Fast ETL
+sidebar_label: Fast ETL
 sidebar_position: 6
 description: Carpetas del Centro de Conocimiento de ConsulPoint que extraen datos estructurados de cada documento, como facturas, albaranes o formularios.
 ---
 
-# Extracción inteligente
+# Fast ETL
 
-Una carpeta de tipo **Extracción inteligente** saca datos de cada documento que se sube a ella y los guarda de forma estructurada: por ejemplo, el proveedor, la fecha y el importe de cada factura. La extracción la hace un agente, siguiendo un esquema que define qué datos interesan.
+Una carpeta de tipo **Fast ETL** saca datos de cada documento que se sube a ella y los guarda de forma estructurada: por ejemplo, el proveedor, la fecha y el importe de cada factura. La extracción la hace un agente, siguiendo un esquema que define qué datos interesan.
 
 **Casos de uso:** facturas, albaranes, pedidos, formularios y cualquier documentación recurrente de estructura estable.
 
@@ -30,8 +30,8 @@ Opcionalmente:
 
 ## Configurar la carpeta
 
-1. Crear una carpeta y elegir el tipo **Extracción inteligente** (ver [Crear una carpeta](/centro-de-conocimiento/carpetas-y-archivos#crear-una-carpeta)).
-2. En **Configuración de la extracción**, completar:
+1. Crear una carpeta y elegir el tipo **Fast ETL** (ver [Crear una carpeta](/centro-de-conocimiento/carpetas-y-archivos#crear-una-carpeta)).
+2. En **Configuración de Fast ETL**, completar:
 
    | Campo | Descripción |
    |---|---|
@@ -51,7 +51,7 @@ Una carpeta nueva dentro de una carpeta de extracción propone el mismo tipo y c
 
 ### Activar la extracción en una carpeta existente
 
-Una carpeta **Estándar** se puede convertir en una de extracción desde **Editar carpeta**, con el interruptor **Extracción inteligente**. Al guardar, **¿Activar la extracción inteligente?** pide confirmar porque:
+Una carpeta **Estándar** se puede convertir en una de extracción desde **Editar carpeta**, con el interruptor **Fast ETL**. Al guardar, **¿Activar Fast ETL?** pide confirmar porque:
 
 - No se podrá desactivar después.
 - Solo se podrán subir archivos PDF, PNG, JPG y Markdown.
@@ -59,15 +59,15 @@ Una carpeta **Estándar** se puede convertir en una de extracción desde **Edita
 - Los archivos que ya hay en la carpeta no se procesan solos: se extraen con [Extraer datos](#extraer-los-datos-de-toda-la-carpeta), en el menú del nombre de la carpeta.
 - Las reglas de la [Bandeja Inteligente](/bandeja-inteligente/reglas-de-correo) que guarden resultados en esa carpeta dejarán de poder hacerlo.
 
-Las carpetas **Multimedia** y las de **Extracción inteligente** no cambian de tipo.
+Las carpetas **Multimedia** y las de **Fast ETL** no cambian de tipo.
 
 ### Cambiar la configuración
 
-**Editar carpeta** permite cambiar el agente, el esquema o la aplicación. Al sustituir el agente o el esquema, **¿Cambiar la configuración de la extracción?** recuerda que los documentos ya extraídos conservan sus datos: los nuevos usarán la configuración nueva y, para actualizar los anteriores, hay que usar **Extraer datos** con **Todos los documentos**.
+**Editar carpeta** permite cambiar el agente, el esquema o la aplicación. Al sustituir el agente o el esquema, **¿Cambiar la configuración de Fast ETL?** recuerda que los documentos ya extraídos conservan sus datos: los nuevos usarán la configuración nueva y, para actualizar los anteriores, hay que usar **Extraer datos** con **Todos los documentos**.
 
 ## Estados de la extracción
 
-En la vista de lista, la columna **Extracción inteligente** muestra el estado de cada documento:
+En la vista de lista, la columna **Fast ETL** muestra el estado de cada documento:
 
 | Estado | Significado |
 |---|---|
@@ -96,7 +96,7 @@ Quien no tiene permiso para extraer ve la causa con la indicación de pedir ayud
 
 En **Extraer datos de los documentos** se elige qué procesar:
 
-<Screenshot src="/img/centro-de-conocimiento/extraer-datos.png" alt="Ventana Extraer datos de los documentos de una carpeta de extracción inteligente" caption="Extraer datos de los documentos" maxWidth={560} />
+<Screenshot src="/img/centro-de-conocimiento/extraer-datos.png" alt="Ventana Extraer datos de los documentos de una carpeta de Fast ETL" caption="Extraer datos de los documentos" maxWidth={560} />
 
 | Opción | Qué incluye |
 |---|---|
@@ -119,7 +119,7 @@ Si no se envió nada, no se consumen créditos. **Extraer datos** aparece con pe
 
 ## Ver y gestionar los datos
 
-Al abrir un archivo, la sección **Extracción inteligente** muestra el estado, el **Motivo** si falló, el resultado (**Ver los datos**), la fecha de la **Primera extracción** y, si cambió después, la de la **Última modificación** (también cambia al editar la nota o mover el archivo). La vista previa tiene, además, la pestaña **Datos extraídos** y, si la carpeta tiene aplicación, **Vista de la app**.
+Al abrir un archivo, la sección **Fast ETL** muestra el estado, el **Motivo** si falló, el resultado (**Ver los datos**), la fecha de la **Primera extracción** y, si cambió después, la de la **Última modificación** (también cambia al editar la nota o mover el archivo). La vista previa tiene, además, la pestaña **Datos extraídos** y, si la carpeta tiene aplicación, **Vista de la app**.
 
 Si el archivo todavía no se ha extraído, la sección lo dice (**Este archivo aún no tiene datos extraídos.**) y, a quien no puede extraerlo, indica que puede hacerlo quien lo subió. Si los datos no cargan, ofrece **Reintentar**.
 

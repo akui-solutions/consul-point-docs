@@ -52,7 +52,7 @@ Each subscription sets a maximum for resources such as users, roles, agents, con
 
 When you reach a maximum, only creating more is blocked; what already exists is kept. The platform shows **You've reached your subscription's limit**, with the **Upgrade subscription** option, which takes you to [Subscriptions](/organizacion/suscripcion#suscripciones). Before you reach it, administrators receive the **Limit almost reached** notice.
 
-You can see each resource's usage against its maximum in [Subscription → My subscription → View details](/organizacion/suscripcion#detalles-de-la-suscripción), which flags the resources close to the limit or over it, and in [Audit & Reports](/control/auditoria-y-reportes#límites).
+You can see each resource's usage against its maximum in [Subscription → My subscription → View details](/organizacion/suscripcion#detalles-de-la-suscripción), which flags the resources close to the limit or over it, and in [Audit & reports](/control/auditoria-y-reportes#límites).
 
 ### Own models {#modelos-propios}
 

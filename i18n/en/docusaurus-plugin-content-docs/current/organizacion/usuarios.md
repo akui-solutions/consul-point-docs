@@ -27,9 +27,9 @@ Each person appears with their **Name**, **Email**, **Role**, **Status** and **A
 
 ## Invite a person {#invitar-a-una-persona}
 
-1. Click **Invite User**.
+1. Click **Invite user**.
 2. Fill in the four fields, all required:
-   - **Name** and **Last Name**: between 2 and 64 characters, letters and spaces only.
+   - **Name** and **Last name**: between 2 and 64 characters, letters and spaces only.
    - **Email**.
    - **Select role**: the description of the chosen role is shown below it. See [Roles](/organizacion/roles).
 3. Click **Send invitation**.
@@ -39,6 +39,8 @@ Each person appears with their **Name**, **Email**, **Role**, **Status** and **A
 The person receives an email with a link to create their account and choose their password. Until they do, they appear as pending.
 
 If the email already has a ConsulPoint account in another organization, the person is added directly as active and receives an email telling them they have joined a new organization. They log in with the password they already had.
+
+If the email already belongs to someone in the organization, the field says so: **This email already belongs to a user of the organization.** Look for that person in the list and, if they are inactive, activate them.
 
 :::info Subscription and user limit
 To invite people, the organization needs an active subscription. The subscription sets the maximum number of active users; pending invitations do not count. When you reach the maximum, the platform shows **You've reached your subscription's limit** with the **Upgrade subscription** option.
@@ -50,8 +52,8 @@ The actions available for each person depend on their status:
 
 | Action | Status | What it does |
 |---|---|---|
-| **Change role** | Active | Assigns another role in **Role Type**, confirmed with **Save** |
-| **Deactivate user** | Active | The person can no longer enter. Their data is kept |
+| **Change role** | Active | Assigns another role in **Role type**, confirmed with **Save** |
+| **Deactivate user** | Active | The person can no longer enter, after you confirm in **Do you want to deactivate this user?** Their data is kept |
 | **Activate user** | Inactive | Lets them enter again |
 | **Send reminder** | Pending | Sends the invitation email again |
 | **Resend invitation** | Expired | Sends a new invitation |
