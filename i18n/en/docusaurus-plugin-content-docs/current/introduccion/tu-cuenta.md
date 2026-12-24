@@ -35,9 +35,9 @@ Theme and language are saved in the browser: on another computer or browser you 
 | Field | Description |
 |---|---|
 | Photo | JPG, JPEG, PNG or WEBP, up to 500 KB. **Upload photo** or drag it in; **Remove photo** removes it and **Undo** brings back the previous one before saving |
-| **Name** and **Last name** | Between 2 and 50 characters |
+| **Name** and **Last name** | Between 2 and 64 characters, letters and spaces only |
 | **Email** | Cannot be changed |
-| **Mobile** | Contact number |
+| **Mobile** | Optional. A number with 5 to 15 digits, for example +34 600 000 000 |
 
 Finish with **Save changes**. The name and photo are what other people in the organization see, for example in shared conversations.
 

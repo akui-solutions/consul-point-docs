@@ -76,7 +76,8 @@ The password must have:
 - At least 8 characters.
 - At least one uppercase and one lowercase letter.
 - At least one number.
-- At least one special character, for example `! @ # $ % & * - _ =`.
+- At least one special character, for example `! @ # $ % & * - _ =`. Any symbol is valid.
+- No spaces.
 
 The list on the screen ticks off each requirement as it is met.
 
@@ -91,7 +92,7 @@ Links in emails expire after a while. If **Invitation link expired** appears, as
 3. Open the email and follow the link to **Reset your password**.
 4. Enter the new password twice, with the same requirements as when [creating it](#crear-la-contraseña), and click **Reset password**.
 
-The link expires shortly: it is best to use it as soon as it arrives. If it doesn't show up, check the spam folder. A confirmation email arrives when the password is changed.
+The link expires shortly and can only be used once: it is best to use it as soon as it arrives. If **This link has expired or was already used.** appears, click **Request a new link**. If it doesn't show up, check the spam folder. A confirmation email arrives when the password is changed.
 
 While signed in, the password change is requested from [Your account](/introduccion/tu-cuenta#contraseña).
 
@@ -111,5 +112,6 @@ Open platform tabs stay in step: logging out in one logs out all of them in that
 | **Invalid credentials…** | Check the email and password. If you don't remember it, [reset it](#recuperar-la-contraseña) |
 | **You don't have permission to access this.** | The account exists but has no access. Check with the organization's administrator |
 | **You don't have any organizations associated with this account.** | The account doesn't belong to any active organization. Ask the administrator for an invitation |
-| **Invitation link expired** | Ask for the invitation to be resent. To reset the password, request a new link |
+| **Invitation link expired** | Ask for the invitation to be resent |
+| **This link has expired or was already used.** | When resetting the password: click **Request a new link** |
 | **Too many attempts…** | Wait a while before trying again |

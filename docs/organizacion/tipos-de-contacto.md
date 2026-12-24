@@ -18,8 +18,8 @@ Los tipos clasifican a las personas y entidades de [Contactos](/modulos/contacto
 
 | Origen | Tipos |
 |---|---|
-| **Predefinido** | **Cliente**, **Cliente potencial**, **Proveedor**, **Socio** y **Colaborador**. Están siempre disponibles y no se pueden editar ni eliminar: llevan un candado en lugar del menú |
-| **Personalizado** | Los que crea la organización |
+| **Predefinido** | **Cliente**, **Cliente potencial**, **Proveedor**, **Socio** y **Colaborador**. Están siempre disponibles y no se pueden editar ni eliminar: llevan un candado en lugar del menú. Su nombre se muestra en el idioma de la plataforma |
+| **Personalizado** | Los que crea la organización. Conservan el nombre que se les dio, en cualquier idioma |
 
 ## Crear un tipo
 

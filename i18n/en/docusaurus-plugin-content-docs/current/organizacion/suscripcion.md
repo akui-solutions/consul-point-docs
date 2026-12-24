@@ -84,7 +84,7 @@ The organization's subscription requests.
 - If there is a pending request, it appears at the top as **Request in progress**, with the requested subscription, the date and the **Cancel request** and **View details** buttons.
 - Below, **Subscription requests** lists the history with the **Subscription**, the **Status**, who asked for it (**Requested by**) and the **Request date**.
 - The **All**, **Pending**, **Approved**, **Rejected** and **Cancelled** filters narrow the list.
-- Clicking a row opens the request's details: its status, the dates, the note and, if a discount code was used, the **Requested amount**. That amount does not prove a payment was made.
+- Clicking a row opens the request's details: its status, the dates, the note, the **Rejection reason** if it was rejected and, if a discount code was used, the **Requested amount**. That amount does not prove a payment was made.
 
 You withdraw a pending request with **Cancel request**, from the card, the row's menu or the details. It stays in the history as **Cancelled**.
 
@@ -93,7 +93,7 @@ The platform also opens requests on its own:
 - **Renewal**: 7 days before the period of an active subscription ends, if there is no other pending request.
 - **End of trial**: as a trial nears its end, a request for the subscription ConsulPoint recommends.
 
-These requests have nobody under **Requested by**. While they are pending, they count as the request in progress.
+Under **Requested by**, these requests show **Automatic**, with **Period renewal** or **End of trial**. While they are pending, they count as the request in progress.
 
 ### Referral codes {#códigos-de-recomendación}
 
@@ -106,11 +106,11 @@ The table shows, for each code:
 | Column | Content |
 |---|---|
 | **Code** | With a button to copy it, if it can still be used |
+| **Status** | **Active**, **Expiring soon**, **Expired**, **Used up** or **Disabled** |
 | **Discount** | Percentage or amount |
 | **Uses** | How many times it has been used and how many uses are left, or **No limit** |
 | **Applies to** | The subscription it applies to, or **All subscriptions** |
 | **Expiration** | The date, or **No expiration** |
-| **Status** | **Active**, **Expiring soon**, **Expired**, **Used up** or **Disabled** |
 
 Clicking a code opens its details:
 

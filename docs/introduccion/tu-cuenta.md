@@ -35,9 +35,9 @@ El tema y el idioma se guardan en el navegador: en otro equipo o navegador hay q
 | Campo | Descripción |
 |---|---|
 | Foto | JPG, JPEG, PNG o WEBP, hasta 500 KB. **Cargar foto** o arrastrarla; **Eliminar foto** la quita y **Deshacer** recupera la anterior antes de guardar |
-| **Nombre** y **Apellidos** | Entre 2 y 50 caracteres |
+| **Nombre** y **Apellidos** | Entre 2 y 64 caracteres, solo letras y espacios |
 | **Correo electrónico** | No se puede cambiar |
-| **Móvil** | Número de contacto |
+| **Móvil** | Opcional. Un número de 5 a 15 cifras, por ejemplo +34 600 000 000 |
 
 Se termina con **Guardar cambios**. El nombre y la foto son los que ven las demás personas de la organización, por ejemplo en las conversaciones compartidas.
 
