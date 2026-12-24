@@ -8,7 +8,7 @@ description: Cómo conectar el calendario de Google de la organización para que
 
 # Google Calendar
 
-<PageMeta route="/settings/connectors">administrador</PageMeta>
+<PageMeta route="/settings/connectors">el de crear **Integraciones**</PageMeta>
 
 Conectar Google Calendar permite que los agentes **consulten la disponibilidad y agenden citas** en el calendario de la organización mientras atienden a un cliente por WhatsApp, Telegram o una aplicación externa.
 

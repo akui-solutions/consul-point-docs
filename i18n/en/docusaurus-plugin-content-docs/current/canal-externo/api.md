@@ -30,14 +30,13 @@ An administrator of the organization creates the channel and hands over:
 
 | Item | What for |
 |---|---|
-| **Channel identifier** (`integrationId`) | Goes in the path of every request. For now, ask ConsulPoint support for it |
+| **Inbound URL** | The full address you send the messages to. It includes the API address and the channel identifier (`integrationId`). It is shown when the channel is created and in the integration's details |
 | **API key** | Authenticates every request, in the `x-api-key` header |
 | **Signing secret** | Signs the messages you send (if the signature is required) and lets you verify the signature of the replies |
-| **API address** | The same one the platform uses; support gives it to you together with the identifier |
 
 The external system provides its **delivery URL** (HTTPS, on a public domain, with no redirects) and a **Delivery API key**, which the administrator configures in the channel.
 
-The paths on this page are relative to the API address.
+The paths on this page are relative to the API address: the part of the **Inbound URL** before `/webhooks`.
 
 ## Send a message {#enviar-un-mensaje}
 

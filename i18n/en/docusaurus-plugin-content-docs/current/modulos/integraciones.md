@@ -39,12 +39,14 @@ You add them with **Add integration**:
 
 ## Actions {#acciones}
 
-Each card has its own actions depending on the channel:
+Each card has its own actions depending on the channel. Only the ones your role allows appear: **Create**, **Edit** or **Delete** on **Integrations**.
 
 | Action | Channels | What it does |
 |---|---|---|
 | **Edit** | All | Changes the name, the description and the channel details |
 | **Manage team** | WhatsApp, Telegram, external app | Assigns the owner, the agent and the [team](/organizacion/equipos) that handle the conversations |
+| **Who can write** | WhatsApp, Telegram, external app | Blocks or allows contacts. See [Who can write](#quién-puede-escribir) |
+| **Reconnect** | WhatsApp with guided connection | Renews a line that has expired or is about to. See [When the connection expires](/organizacion/canales/whatsapp#cuando-la-conexión-caduca) |
 | **Connect account** / **Reconnect account** | Email | Authorizes (or re-authorizes) the account |
 | **Regenerate API key** / **Regenerate signing secret** | External app | Creates new credentials; the previous ones stop working |
 | **Connect Google Calendar** / **Disconnect** | Google Calendar | After disconnecting, agents can no longer check availability or book appointments |
@@ -65,6 +67,29 @@ The details requested depend on the channel:
 The name can be up to 50 characters long and the description, if filled in, between 10 and 255.
 
 To change the owner, the agent or the team later, use **Manage team** on the integration's card.
+
+## Who can write {#quién-puede-escribir}
+
+On WhatsApp, Telegram and external apps, **Who can write** decides whose messages are accepted. Open it from the card's menu, or from the integration's details with **View contacts**.
+
+<Screenshot src="/img/en/canales/quien-puede-escribir.png" alt="Who can write window of a WhatsApp integration in ConsulPoint" caption="Who can write to a WhatsApp line" maxWidth={600} />
+
+- **Blocked**: their new messages are always discarded.
+- **Allowed**: it only matters if you turn on **Only allowed contacts**. With that option, messages from anyone else are discarded. You need at least one allowed contact to turn it on.
+
+A contact is in one list or the other, not in both. To add one, use **Block contact** or **Allow contact**, and choose an **Existing contact** or a **New identifier**, even if they have never written:
+
+| Channel | Identifier |
+|---|---|
+| WhatsApp | The number, with its country |
+| Telegram | The numeric chat ID, negative for groups. An @username won't work |
+| External app | The same user ID the application sends, unchanged |
+
+Each contact's menu lets you move them to the other list or remove them. In a Telegram group, besides the group, the platform checks who is writing: messages from a blocked person are also discarded inside the group.
+
+:::warning Discarded messages are lost
+They don't reach the platform and aren't recovered when you unblock. The person gets no notice. Blocking doesn't stop the team from writing to them.
+:::
 
 ## Wait timing {#tiempos-de-espera}
 

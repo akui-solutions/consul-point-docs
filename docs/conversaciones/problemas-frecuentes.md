@@ -80,5 +80,8 @@ Si el agente usa un [modelo propio de la organización](/organizacion/proveedore
 | **Esta conexión no tiene un agente asignado.** o **…no tiene un usuario o equipo…** | Completar la integración en [Integraciones y canales](/modulos/integraciones) |
 | No aparece **Asignar contacto** o **Quitar contacto asignado** | Hace falta permiso para crear o eliminar en **Contactos**, y que la suscripción lo incluya. En los grupos de Telegram no se asigna contacto |
 | El agente no responde en un grupo de Telegram | Por defecto, Telegram solo entrega al bot los mensajes que lo mencionan o le responden. Ver [Grupos de Telegram](/conversaciones/canales-y-atencion-humana#grupos-de-telegram) |
-| No se puede escribir en una conversación | La está atendiendo otra persona |
+| No se puede escribir en una conversación | La está atendiendo otra persona, desde la plataforma o desde el móvil |
+| Los mensajes de un contacto no llegan | Puede estar bloqueado, o la integración solo acepta contactos permitidos. Ver [Quién puede escribir](/modulos/integraciones#quién-puede-escribir) |
+| Una plantilla muestra **No entregada** | Al pasar por encima se ve el motivo que dio WhatsApp. Si el contacto no acepta mensajes promocionales, queda [dado de baja](/conversaciones/canales-y-atencion-humana#baja-de-las-plantillas-de-whatsapp) |
+| **Respuesta automática** en una conversación | No se pudo transcribir una nota de voz y se pidió al contacto que escribiera. Ver [Notas de voz](/conversaciones/canales-y-atencion-humana#notas-de-voz) |
 | El agente no responde en un canal | Alguien tomó el control o la conversación está atendida. **Activar agente** o **Marcar como resuelta** |

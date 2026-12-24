@@ -46,6 +46,8 @@ If a message was sent just as the agent stopped being available, it is marked **
 | Images | JPG, PNG, WEBP, up to 10 MB |
 | Documents | PDF, DOCX, XLS, XLSX, TXT, up to 10 MB |
 
+PDF, Word and Excel documents in the conversation open when you click them, in a panel next to the chat and without downloading them. The preview supports PDFs up to 15 MB, and Word (`.docx`) and Excel up to 5 MB. Larger ones, `.doc` files and those that can't be read are opened with **Download**.
+
 Attached files are sent to the model so it can read them in that conversation. They are not saved in the Knowledge Hub and other agents do not consult them.
 
 ### Tools {#herramientas}
@@ -62,7 +64,9 @@ Active tools are shown as chips above the message box and are removed by clickin
 
 ## The answers {#las-respuestas}
 
-Answers can include formatted text, tables, diagrams (with **Download SVG** and **View fullscreen**), CSV data (**Download CSV**), images and figures from the Knowledge Hub documents.
+Answers can include formatted text, tables, diagrams (with **Download SVG** and **View fullscreen**), images and figures from the Knowledge Hub documents.
+
+Above each table, **Download** saves it as **Excel of this table** or **CSV of this table**. If the answer has several, **Excel with every table** puts them in one file, each on its own sheet. It doesn't use credits. You can download them once the answer is finished.
 
 Click an image to enlarge it (**View larger image**) and download it with **Download image**. Images from other websites don't load on their own: you see **External image from…** with the site's name, and they show when you click **Show**.
 

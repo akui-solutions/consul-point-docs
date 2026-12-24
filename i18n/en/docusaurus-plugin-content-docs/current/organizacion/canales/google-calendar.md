@@ -8,7 +8,7 @@ description: How to connect the organization's Google Calendar so agents check a
 
 # Google Calendar
 
-<PageMeta route="/settings/connectors">administrator</PageMeta>
+<PageMeta route="/settings/connectors">the one to create **Integrations**</PageMeta>
 
 Connecting Google Calendar lets agents **check availability and book appointments** in the organization's calendar while they assist a customer through WhatsApp, Telegram or an external app.
 

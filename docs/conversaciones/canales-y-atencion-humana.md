@@ -50,6 +50,16 @@ flowchart LR
 
 Mientras una persona atiende una conversación, el resto del equipo ve **La atiende…** y no puede escribir en ella.
 
+### Respuestas desde el móvil
+
+En un número de WhatsApp en modo [Coexistencia](/organizacion/canales/whatsapp#modo-del-número), si alguien responde desde la app de WhatsApp Business a una conversación que **Requiere atención**, la plataforma la da por atendida y la asigna a la persona a cargo de la línea:
+
+- En la lista aparece **Tomada desde el móvil**.
+- En la conversación, **Tomada desde el móvil y asignada a ti** o **…asignada a** otra persona. Quien la tiene asignada conserva **Liberar** y **Marcar como resuelta**.
+- Para el resto del equipo, el cuadro de mensaje queda bloqueado con **Esta conversación se atiende desde el móvil**.
+
+<Screenshot src="/img/conversaciones/tomada-desde-el-movil.png" alt="Conversación de WhatsApp atendida desde el móvil, en ConsulPoint" caption="Una conversación tomada desde el móvil" />
+
 ### Avisos al equipo
 
 - Al marcarse una conversación, el equipo de la integración recibe un aviso.
@@ -65,12 +75,61 @@ En la pantalla de inicio de **Nueva conversación**, el **Canal de conversación
 
 | Canal | Qué hace falta |
 |---|---|
-| **WhatsApp** | **Conexión de WhatsApp**, **Número de teléfono**, **Nombre del contacto (opcional)** y una **Plantilla aprobada**, con sus variables. WhatsApp solo permite iniciar conversaciones con plantillas aprobadas |
+| **WhatsApp** | **Conexión de WhatsApp**, **Número de teléfono**, **Nombre del contacto (opcional)** y una **Plantilla aprobada**, con sus variables. WhatsApp solo permite iniciar conversaciones con plantillas aprobadas. Ver [Plantillas de WhatsApp](/organizacion/canales/whatsapp#iniciar-una-conversación) |
 | **Telegram** | Un **Contacto existente** o su **ID de chat de Telegram**, y el **Mensaje** |
 
 Cada opción solo aparece con permiso sobre las integraciones y con al menos una conexión de ese canal activa (en WhatsApp, además, sin vencer). Se ofrecen todas las conexiones activas de ese canal, y el campo de la conexión permite buscarla por nombre. En Telegram, el contacto se busca entre todos los de la agenda.
 
-La plantilla puede llevar una imagen, un vídeo o un documento en el encabezado, variables en el encabezado y en el texto, y botones con un enlace que termina en un dato propio: el formulario pide cada cosa. Las que no se pueden enviar desde la plataforma aparecen desactivadas con su motivo, por ejemplo **No se puede enviar desde aquí: encabezado de ubicación**: son las que tienen un GIF o una ubicación en el encabezado, variables con nombre en lugar de número, o botones de copiar código, de código de verificación, de catálogo o de varios productos.
+Si el contacto está [dado de baja](#baja-de-las-plantillas-de-whatsapp), el formulario lo avisa con la fecha y el motivo y no deja enviar la plantilla.
+
+## Los mensajes del canal
+
+Los mensajes se agrupan por autor. Cada grupo muestra quién escribe y la hora.
+
+### Estado de entrega
+
+Cada plantilla de WhatsApp enviada muestra su estado junto a la hora. Al pasar por encima se ve la fecha o, si falló, el motivo que dio WhatsApp:
+
+| Estado | Significado |
+|---|---|
+| **Enviada** | WhatsApp la aceptó |
+| **Entregada** | Llegó al teléfono del contacto |
+| **Leída** | El contacto la abrió |
+| **No entregada** | No llegó |
+
+### Notas de voz
+
+Las notas de voz que envía el contacto se guardan y se pueden escuchar en la conversación. Debajo del reproductor, **Ver transcripción** muestra el texto que leyó el agente. Las conversaciones anteriores a esta función conservan solo el texto.
+
+Si una nota no se puede transcribir, el contacto recibe un mensaje que le pide escribirlo, marcado como **Respuesta automática** porque no pasó por el agente. Si la conversación la atiende una persona, no se envía nada: la nota queda en la conversación para escucharla.
+
+### Mensajes que no se muestran
+
+Un sticker, una ubicación, un contacto compartido, una encuesta o un pedido se ven como una línea con el tipo de mensaje, sin su contenido, y una reacción, como **Reaccionó con 👍**. El agente no responde a estos mensajes.
+
+## Quién puede escribir
+
+En WhatsApp, Telegram y las aplicaciones externas se puede bloquear a un contacto o a un grupo, para que sus mensajes nuevos no lleguen ni al agente ni al equipo. En **Detalles de la conversación**, el apartado **Acceso al canal** indica su situación y ofrece la acción que corresponde:
+
+| Situación | Significado | Acción |
+|---|---|---|
+| **Puede escribir** | Sus mensajes llegan con normalidad | **Bloquear** |
+| **Bloqueado** | Sus mensajes nuevos se descartan | **Desbloquear** |
+| **Permitido** | Está en la lista de permitidos | **Quitar de permitidos** o **Bloquear** |
+| **No permitido** | La integración solo acepta contactos permitidos y no está entre ellos | **Permitir** |
+
+Bloquear no cierra la conversación: se le puede seguir escribiendo. Los mensajes descartados no se recuperan al desbloquear. Las acciones exigen permiso de editar **Integraciones**. Las listas completas se gestionan desde la integración: ver [Quién puede escribir](/modulos/integraciones#quién-puede-escribir).
+
+## Baja de las plantillas de WhatsApp
+
+Un contacto dado de baja no recibe plantillas, pero puede escribir y recibir respuestas. En **Detalles de la conversación**, el apartado **Plantillas de WhatsApp** muestra **Activas** o **De baja**, con la fecha y el motivo:
+
+| Motivo | Cuándo |
+|---|---|
+| **Lo pidió el contacto** o **Lo decidió un asesor** | Alguien del equipo usó **Dar de baja** y eligió el motivo |
+| **WhatsApp rechazó un envío** | El contacto no acepta mensajes promocionales y la plataforma lo dio de baja sola |
+
+**Quitar baja** permite volver a enviarle plantillas, aunque WhatsApp puede rechazarlas otra vez si el contacto no las acepta. Las dos acciones exigen permiso de editar **Contactos** y también están en los canales de su [ficha](/modulos/contactos).
 
 ## Contactos
 

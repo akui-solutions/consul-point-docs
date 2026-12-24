@@ -39,12 +39,14 @@ Se añaden con **Añadir integración**:
 
 ## Acciones
 
-Cada tarjeta tiene sus acciones según el canal:
+Cada tarjeta tiene sus acciones según el canal. Solo aparecen las que permite el rol: **Crear**, **Editar** o **Eliminar** sobre **Integraciones**.
 
 | Acción | Canales | Qué hace |
 |---|---|---|
 | **Editar** | Todos | Cambia el nombre, la descripción y los datos del canal |
 | **Gestionar equipo** | WhatsApp, Telegram, aplicación externa | Asigna el responsable, el agente y el [equipo](/organizacion/equipos) que atienden las conversaciones |
+| **Quién puede escribir** | WhatsApp, Telegram, aplicación externa | Bloquea o permite contactos. Ver [Quién puede escribir](#quién-puede-escribir) |
+| **Reconectar** | WhatsApp con conexión asistida | Renueva una línea caducada o a punto de caducar. Ver [Cuando la conexión caduca](/organizacion/canales/whatsapp#cuando-la-conexión-caduca) |
 | **Conectar cuenta** / **Reconectar cuenta** | Correo | Autoriza (o vuelve a autorizar) la cuenta |
 | **Regenerar clave de API** / **Regenerar secreto de firma** | Aplicación externa | Crea credenciales nuevas; las anteriores dejan de valer |
 | **Conectar Google Calendar** / **Desconectar** | Google Calendar | Al desconectar, los agentes dejan de poder consultar la disponibilidad y agendar citas |
@@ -65,6 +67,29 @@ Los datos que se piden cambian según el canal:
 El nombre admite hasta 50 caracteres y la descripción, si se rellena, entre 10 y 255.
 
 Para cambiar después el responsable, el agente o el equipo, usar **Gestionar equipo** en la tarjeta de la integración.
+
+## Quién puede escribir
+
+En WhatsApp, Telegram y aplicaciones externas, **Quién puede escribir** decide de quién se aceptan mensajes. Se abre desde el menú de la tarjeta, o desde el detalle de la integración con **Ver contactos**.
+
+<Screenshot src="/img/canales/quien-puede-escribir.png" alt="Ventana Quién puede escribir de una integración de WhatsApp en ConsulPoint" caption="Quién puede escribir en una línea de WhatsApp" maxWidth={600} />
+
+- **Bloqueados**: sus mensajes nuevos se descartan siempre.
+- **Permitidos**: solo cuenta si se activa **Solo contactos permitidos**. Con esa opción, los mensajes de cualquier otra persona se descartan. Para activarla hace falta al menos un contacto permitido.
+
+Un contacto está en una lista o en la otra, no en las dos. Para añadirlo, **Bloquear contacto** o **Permitir contacto**, y elegir un **Contacto existente** o un **Nuevo identificador**, aunque no haya escrito nunca:
+
+| Canal | Identificador |
+|---|---|
+| WhatsApp | El número, con el país |
+| Telegram | El ID numérico del chat, negativo si es un grupo. No sirve el @usuario |
+| Aplicación externa | El mismo ID de usuario que envía la aplicación, sin cambios |
+
+El menú de cada contacto permite pasarlo a la otra lista o quitarlo. En un grupo de Telegram, además del grupo, se comprueba quién escribe: los mensajes de una persona bloqueada también se descartan dentro del grupo.
+
+:::warning Los mensajes descartados se pierden
+No llegan a la plataforma y no se recuperan al desbloquear. La persona no recibe ningún aviso. Bloquear no impide que el equipo le escriba.
+:::
 
 ## Tiempos de espera
 

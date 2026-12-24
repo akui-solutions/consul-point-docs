@@ -50,6 +50,16 @@ flowchart LR
 
 While a person is handling a conversation, the rest of the team sees **Handled by…** and cannot write in it.
 
+### Replies from the phone {#respuestas-desde-el-móvil}
+
+On a WhatsApp number in [Coexistence](/organizacion/canales/whatsapp#modo-del-número) mode, if someone replies from the WhatsApp Business app to a conversation that **Needs attention**, the platform treats it as handled and assigns it to the person in charge of the line:
+
+- The list shows **Taken from the phone**.
+- The conversation shows **Taken from the phone and assigned to you** or **…assigned to** someone else. The person it's assigned to keeps **Release** and **Mark as resolved**.
+- For the rest of the team, the message box is locked with **This conversation is being handled from the phone**.
+
+<Screenshot src="/img/en/conversaciones/tomada-desde-el-movil.png" alt="WhatsApp conversation handled from the phone, in ConsulPoint" caption="A conversation taken from the phone" />
+
 ### Notices to the team {#avisos-al-equipo}
 
 - When a conversation is marked, the integration's team gets a notice.
@@ -65,12 +75,61 @@ On the **New conversation** start screen, the **WhatsApp** or **Telegram** **Con
 
 | Channel | What you need |
 |---|---|
-| **WhatsApp** | **WhatsApp connection**, **Phone number**, **Contact name (optional)** and an **Approved template**, with its variables. WhatsApp only allows starting conversations with approved templates |
+| **WhatsApp** | **WhatsApp connection**, **Phone number**, **Contact name (optional)** and an **Approved template**, with its variables. WhatsApp only allows starting conversations with approved templates. See [WhatsApp templates](/organizacion/canales/whatsapp#iniciar-una-conversación) |
 | **Telegram** | An **Existing contact** or their **Telegram chat ID**, and the **Message** |
 
 Each option only appears with permission on the integrations and with at least one active connection for that channel (on WhatsApp, also not expired). All active connections for that channel are offered, and you can search the connection field by name. On Telegram, the contact is searched among all the contacts in your address book.
 
-The template can have an image, a video or a document in the header, variables in the header and in the text, and buttons with a link that ends in a value of its own: the form asks for each one. The ones that can't be sent from the platform are disabled and show the reason, for example **Can't be sent from here: location header**: those with a GIF or a location in the header, variables with a name instead of a number, or buttons to copy a code, for a verification code, for a catalog or for several products.
+If the contact has [opted out](#baja-de-las-plantillas-de-whatsapp), the form says so, with the date and the reason, and doesn't let you send the template.
+
+## Channel messages {#los-mensajes-del-canal}
+
+Messages are grouped by author. Each group shows who is writing and the time.
+
+### Delivery status {#estado-de-entrega}
+
+Each WhatsApp template sent shows its status next to the time. Hover over it to see the date or, if it failed, the reason WhatsApp gave:
+
+| Status | Meaning |
+|---|---|
+| **Sent** | WhatsApp accepted it |
+| **Delivered** | It reached the contact's phone |
+| **Read** | The contact opened it |
+| **Not delivered** | It didn't arrive |
+
+### Voice notes {#notas-de-voz}
+
+Voice notes from the contact are kept and can be played in the conversation. Below the player, **Show transcript** shows the text the agent read. Conversations from before this feature only keep the text.
+
+If a voice note can't be transcribed, the contact gets a message asking them to write it instead, marked **Automatic reply** because it didn't go through the agent. If a person is handling the conversation, nothing is sent: the voice note stays in the conversation so you can listen to it.
+
+### Messages that aren't shown {#mensajes-que-no-se-muestran}
+
+A sticker, a location, a shared contact, a poll or an order shows as a line with the type of message, without its content, and a reaction shows as **Reacted with 👍**. The agent doesn't answer these messages.
+
+## Who can write {#quién-puede-escribir}
+
+On WhatsApp, Telegram and external apps you can block a contact or a group, so their new messages reach neither the agent nor the team. In **Conversation details**, the **Channel access** section shows where they stand and offers the matching action:
+
+| Situation | Meaning | Action |
+|---|---|---|
+| **Can write** | Messages come through as usual | **Block** |
+| **Blocked** | New messages are discarded | **Unblock** |
+| **Allowed** | In the allowed list | **Remove from allowed** or **Block** |
+| **Not allowed** | The integration only accepts allowed contacts and this one isn't among them | **Allow** |
+
+Blocking doesn't close the conversation: you can still write to them. Discarded messages aren't recovered when you unblock. The actions require permission to edit **Integrations**. You manage the full lists from the integration: see [Who can write](/modulos/integraciones#quién-puede-escribir).
+
+## Opting out of WhatsApp templates {#baja-de-las-plantillas-de-whatsapp}
+
+A contact who has opted out doesn't receive templates, but can write and get answers. In **Conversation details**, the **WhatsApp templates** section shows **Active** or **Opted out**, with the date and the reason:
+
+| Reason | When |
+|---|---|
+| **The contact asked** or **An advisor decided** | Someone on the team used **Opt out** and chose the reason |
+| **WhatsApp rejected a send** | The contact doesn't accept marketing messages and the platform opted them out on its own |
+
+**Remove opt-out** lets you send them templates again, although WhatsApp may reject them again if the contact doesn't accept them. Both actions require permission to edit **Contacts** and are also in the channels of their [record](/modulos/contactos).
 
 ## Contacts {#contactos}
 

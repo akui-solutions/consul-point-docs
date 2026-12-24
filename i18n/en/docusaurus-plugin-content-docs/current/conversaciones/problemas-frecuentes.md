@@ -80,5 +80,8 @@ If the agent uses [your organization's own model](/organizacion/proveedores-de-i
 | **This connection has no agent assigned.** or **…has no user or team…** | Complete the integration in [Integrations and channels](/modulos/integraciones) |
 | **Assign contact** or **Remove assigned contact** doesn't appear | You need permission to create or delete in **Contacts**, and the subscription has to include it. In Telegram groups no contact is assigned |
 | The agent doesn't answer in a Telegram group | By default, Telegram only delivers to the bot the messages that mention it or reply to it. See [Telegram groups](/conversaciones/canales-y-atencion-humana#grupos-de-telegram) |
-| You cannot write in a conversation | Someone else is handling it |
+| You cannot write in a conversation | Someone else is handling it, from the platform or from the phone |
+| A contact's messages don't arrive | The contact may be blocked, or the integration only accepts allowed contacts. See [Who can write](/modulos/integraciones#quién-puede-escribir) |
+| A template shows **Not delivered** | Hover over it to see the reason WhatsApp gave. If the contact doesn't accept promotional messages, they are [opted out](/conversaciones/canales-y-atencion-humana#baja-de-las-plantillas-de-whatsapp) |
+| **Automatic reply** in a conversation | A voice note couldn't be transcribed and the contact was asked to write instead. See [Voice notes](/conversaciones/canales-y-atencion-humana#notas-de-voz) |
 | The agent does not answer on a channel | Someone took control or the conversation is being handled. **Activate agent** or **Mark as resolved** |

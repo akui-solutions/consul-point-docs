@@ -46,6 +46,8 @@ Si un mensaje se envió justo cuando el agente dejó de estar disponible, queda 
 | Imágenes | JPG, PNG, WEBP, hasta 10 MB |
 | Documentos | PDF, DOCX, XLS, XLSX, TXT, hasta 10 MB |
 
+Los documentos PDF, Word y Excel de la conversación se abren al pulsarlos, en un panel junto al chat y sin descargarlos. La vista previa admite PDF de hasta 15 MB, y Word (`.docx`) y Excel de hasta 5 MB. Los más grandes, los `.doc` y los que no se pueden leer se abren con **Descargar**.
+
 Los archivos adjuntos se envían al modelo para que los lea en esa conversación. No se guardan en el Centro de Conocimiento ni los consultan otros agentes.
 
 ### Herramientas
@@ -62,7 +64,9 @@ Las herramientas activas se muestran como chips sobre el cuadro de mensaje y se 
 
 ## Las respuestas
 
-Las respuestas pueden incluir texto con formato, tablas, diagramas (con **Descargar SVG** y **Ver en pantalla completa**), datos CSV (**Descargar CSV**), imágenes y figuras de los documentos del Centro de Conocimiento.
+Las respuestas pueden incluir texto con formato, tablas, diagramas (con **Descargar SVG** y **Ver en pantalla completa**), imágenes y figuras de los documentos del Centro de Conocimiento.
+
+Encima de cada tabla, **Descargar** la guarda como **Excel de esta tabla** o **CSV de esta tabla**. Si la respuesta tiene varias, **Excel con todas las tablas** las reúne en un archivo, cada una en su hoja. No consume créditos. Se puede descargar cuando la respuesta termina.
 
 Una imagen se amplía al pulsarla (**Ampliar imagen**) y se descarga con **Descargar imagen**. Las imágenes de otros sitios web no se cargan solas: aparece **Imagen externa de…** con el nombre del sitio, y se muestran al pulsar **Mostrar**.
 
