@@ -51,6 +51,8 @@ A service with **No credentials needed** requires a fixed address.
 
 :::warning Changing a connection that's already set up
 Changing the authentication, the address or the key header deletes the access details saved by the organization, and pending calls fail. Deleting the connection also makes its pending calls fail.
+
+In an app from the catalog, the same happens when updating to a version that changes the authentication, the address type or the header. If only the address changes, the details are kept and the organization has to confirm it.
 :::
 
 ## Check the connections {#consultar-las-conexiones}
@@ -69,7 +71,7 @@ GET /mini-app-runtime/external-connections
 
 | `status` | Meaning | Can you call it? |
 |---|---|---|
-| `READY` | Ready to use | Yes |
+| `READY` | Ready to use. Also if the organization saved the access details and hasn't checked them yet | Yes |
 | `NOT_CONFIGURED` | The organization hasn't entered its access details | No |
 | `CREDENTIALS_INVALID` | The service rejected the access details | No |
 | `URL_CHANGED` | The service's address changed and the organization must confirm it | No |

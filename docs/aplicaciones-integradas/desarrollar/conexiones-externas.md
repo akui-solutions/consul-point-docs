@@ -51,6 +51,8 @@ Un servicio **Sin credenciales** necesita una dirección fija.
 
 :::warning Cambiar una conexión ya configurada
 Cambiar la autenticación, la dirección o la cabecera de la clave borra los datos de acceso guardados por la organización, y las llamadas pendientes fallan. Eliminar la conexión también hace fallar sus llamadas pendientes.
+
+En una aplicación del catálogo ocurre lo mismo al actualizar a una versión que cambia la autenticación, el tipo de dirección o la cabecera. Si solo cambia la dirección, los datos se conservan y la organización tiene que confirmarla.
 :::
 
 ## Consultar las conexiones
@@ -69,7 +71,7 @@ GET /mini-app-runtime/external-connections
 
 | `status` | Significado | ¿Se puede llamar? |
 |---|---|---|
-| `READY` | Lista para usar | Sí |
+| `READY` | Lista para usar. También si la organización guardó los datos de acceso y todavía no los comprobó | Sí |
 | `NOT_CONFIGURED` | La organización no introdujo sus datos de acceso | No |
 | `CREDENTIALS_INVALID` | El servicio rechazó los datos de acceso | No |
 | `URL_CHANGED` | La dirección del servicio cambió y la organización debe confirmarla | No |

@@ -73,7 +73,7 @@ Each record includes `_id` and `_rev`. `_rev` is the record's version and must b
 | `createdAt` | Creation date |
 | `updatedAt` | Date of the last change. Only present if the record was ever modified |
 
-The app can't write these fields: if it sends them, they're ignored. It also shouldn't use the name `assistantMeta`, which the platform reserves for records created by an agent.
+The app can't write these fields: if it sends them, they're ignored. It also shouldn't use the names `assistantMeta`, reserved for records created by an agent, or `publicOrigin`, reserved for those that arrive from a [public view](/aplicaciones-integradas/desarrollar/vistas-publicas#crear-un-registro).
 
 ## Searching and counting {#buscar-y-contar}
 
@@ -138,6 +138,8 @@ A person with only some of a record's values can see it, but can't modify or del
 A model can declare which fields an agent can look up and which it can save data in, with one record per conversation or per contact. You set this up in the model's **Agent access** tab and assign it to the agent in the Studio. See [Data for agents](/aplicaciones-integradas/modelos-y-acceso-a-los-datos#datos-para-los-agentes) and [Data queries and writes](/control/estudio/agentes#consulta-y-escritura-de-datos).
 
 Records created by an agent may not have all the schema's required fields and carry the `assistantMeta` field. The app must show them even if they're missing data.
+
+An agent can also save fields that are objects or lists of objects, if the schema describes their shape. Each field is validated separately: an incorrect one doesn't prevent the others from being saved.
 
 ## Responses to handle {#respuestas-que-conviene-manejar}
 

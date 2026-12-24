@@ -85,14 +85,15 @@ Una aplicación solo accede a los recursos que tenga concedidos:
 | **Centro de conocimiento** | Lectura · Creación · Actualización · Eliminación |
 | **Bandeja inteligente** | Lectura · Creación · Actualización (también para lanzar la extracción de una regla) · Eliminación |
 | **Conversaciones** | Lectura (consultar el análisis de una conversación) · Creación (regenerarlo) |
-| **Contactos** | Lectura · Creación · Actualización. Nunca eliminación |
+| **Contactos** | Lectura de personas y entidades · Creación y actualización, por separado para **Personas** y **Entidades**. Nunca eliminación |
+| **Mensajes de WhatsApp** | Enviar plantillas · Consultar su estado. Ver [Enviar plantillas de WhatsApp](/aplicaciones-integradas/desarrollar/whatsapp) |
 | **Usuarios** | Solo lectura |
 
-La aplicación actúa **en nombre de la persona que la usa**: además del permiso de la aplicación, esa persona necesita acceso al recurso por su rol. La excepción es **Contactos**, donde basta el permiso de la aplicación.
+La aplicación actúa **en nombre de la persona que la usa**: además del permiso de la aplicación, esa persona necesita acceso al recurso por su rol. Las excepciones son **Contactos** y **Mensajes de WhatsApp**, donde basta el permiso de la aplicación.
 
 Consultar el análisis de una conversación lo genera si no existe, y consume créditos de IA de la organización.
 
-Sin permiso, la API responde `403`. Conviene tratarlo como «no disponible» y seguir funcionando con el resto, no como un error de pantalla completa.
+Sin permiso, la API responde `403` con `code: MINI_APP_PERMISSION_DENIED`. Conviene tratarlo como «no disponible» y seguir funcionando con el resto, no como un error de pantalla completa.
 
 Los permisos se conceden al [publicar](/aplicaciones-integradas/publicar) o al [administrar](/aplicaciones-integradas/administrar#permisos) la aplicación. Las [conexiones externas](/aplicaciones-integradas/desarrollar/conexiones-externas) y los [datos propios](/aplicaciones-integradas/desarrollar/datos-propios) no requieren ningún permiso.
 
@@ -127,6 +128,54 @@ Reglas:
 - Si los contactos nuevos no caben en el límite de la suscripción, no se crea ninguno; las actualizaciones sí se aplican.
 
 La respuesta es `200` aunque falle algún contacto, con `created`, `updated` y `failed`. Cada fallo indica su posición (`index`) y un `code`, por ejemplo `INVALID_PHONE`, `CANNOT_CREATE`, `TAG_NOT_ALLOWED`, `EMAIL_TAKEN` o `PLAN_LIMIT_REACHED`.
+
+Contactos no está disponible dentro de un espacio de trabajo.
+
+### Crear y actualizar entidades
+
+Con los permisos de creación o actualización sobre **Entidades**, la aplicación puede guardar empresas u organizaciones, por ejemplo las de un ERP o una hoja de cálculo.
+
+```text
+POST {apiBaseUrl}/companies/mini-app/upsert
+```
+
+```json
+{
+  "defaultCallingCode": "+34",
+  "companies": [
+    { "externalId": "00123", "legalName": "Distribuciones Norte S.L.", "phone": "983000112" }
+  ]
+}
+```
+
+| Campo de cada entidad | Contenido |
+|---|---|
+| `companyId` | Identificador en ConsulPoint. Si se envía, se actualiza esa entidad; nunca se crea |
+| `externalId` | Identificador en el sistema de la organización, siempre como texto y hasta 100 caracteres. Distingue mayúsculas y no se puede repetir |
+| `legalName` | Nombre legal. Obligatorio para crear |
+| `tradeName` · `email` · `phone` | Nombre comercial, correo y teléfono principales |
+| `address` | Dirección principal: `label`, `street`, `city`, `state`, `postalCode` y `countryCode` (dos letras, como `ES`) |
+| `contactTypeIds` · `tagIds` | Tipos y etiquetas permitidos a la aplicación. La lista enviada sustituye a la actual, sin tocar los que la aplicación no puede asignar |
+| `allowDuplicate` | `true` crea la entidad aunque se parezca a otra |
+
+De 1 a 100 entidades por petición. La plataforma busca primero por `companyId` y después por `externalId`; si no la encuentra por `externalId`, la crea.
+
+:::warning Aquí los datos sí se sustituyen
+A diferencia de las personas, un valor nuevo reemplaza al guardado, y `null` o un texto vacío **lo borra**. Los campos que no se envían no cambian. Al importar una hoja de cálculo, omitir las celdas vacías. La dirección se sustituye entera.
+:::
+
+La respuesta tiene la misma forma que la de personas. Estos son los fallos más habituales en `failed`:
+
+| `code` | Qué pasa | Qué hacer |
+|---|---|---|
+| `POSSIBLE_DUPLICATE` | Ya hay una entidad con el mismo nombre legal y sin identificador externo. Suele venir en `detail` | Preguntar a la persona. Si es la misma, repetir con `companyId`; si es otra, con `allowDuplicate: true` |
+| `NAME_REQUIRED` | Habría que crearla y falta `legalName` | Completar el nombre |
+| `EXTERNAL_ID_TAKEN` | Otra entidad ya usa ese identificador externo | Revisar el identificador |
+| `EMAIL_TAKEN` · `PHONE_TAKEN` | El correo o el teléfono son de otra ficha | Revisar el dato |
+| `CANNOT_CREATE` · `CANNOT_UPDATE` | Falta ese permiso | Mostrar la acción como no disponible |
+| `TAKEN_CONCURRENTLY` | Otra petición guardó el mismo dato a la vez | Reintentar esa entidad |
+
+Un formato no válido, como un `externalId` numérico o un país que no existe, rechaza la petición **entera** con `400`. Conviene validar las filas antes de enviarlas.
 
 Para que sea la persona quien revise y guarde el contacto, ver el mensaje [`CREATE_CONTACT`](/aplicaciones-integradas/desarrollar/comunicacion#crear-un-contacto).
 

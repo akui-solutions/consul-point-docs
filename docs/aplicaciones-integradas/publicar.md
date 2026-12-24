@@ -80,7 +80,7 @@ Solo se adaptan los atributos `src`, `href` y `data-src` de `index.html`. Las ru
 | **Permisos** | Indicar a qué recursos de la organización accede y con qué operaciones. Consultar [Llamar a la API](/aplicaciones-integradas/desarrollar/api-y-sesion) |
 | **Conexiones** | Declarar los servicios externos con los que se comunica. Consultar [Conexiones externas](/aplicaciones-integradas/desarrollar/conexiones-externas) |
 
-Deben estar configurados antes de que los usuarios abran la aplicación. Para conceder acceso a **Contactos** o **Usuarios**, quien lo concede necesita ser administrador o tener lectura sobre ese módulo.
+Deben estar configurados antes de que los usuarios abran la aplicación. Para conceder acceso a **Contactos** o **Usuarios**, quien lo concede necesita ser administrador o tener lectura sobre ese módulo. Para **Mensajes de WhatsApp**, lectura sobre **Integraciones**.
 
 ## Activar y desactivar
 
@@ -95,6 +95,7 @@ La publicación en el [Catálogo de integraciones](/organizacion/catalogo-de-apl
 - los modelos de datos que utiliza, con su campo de acceso y lo que pueden consultar y guardar los agentes, si corresponde;
 - los permisos que necesita, con su justificación;
 - las conexiones externas que utiliza: servicio, autenticación y dirección;
+- las [vistas públicas](/aplicaciones-integradas/desarrollar/vistas-publicas#declarar-la-vista), si tiene pantallas para personas sin cuenta;
 - las carpetas, extractores y esquemas que debe crear al instalarse, si los necesita.
 
 Una versión nueva en el catálogo no llega sola a las organizaciones: cada una decide cuándo **Actualizar**.

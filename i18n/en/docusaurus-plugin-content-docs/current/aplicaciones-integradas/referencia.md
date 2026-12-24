@@ -18,7 +18,7 @@ Lookup tables for developers. Each topic is explained on its own page; here you 
 | `theme` | Always | `light` · `dark` |
 | `token` | Always | Temporary session |
 | `apiBaseUrl` | Always | API base |
-| `miniAppId` | Always | App identifier |
+| `miniAppId` | Always, except in a public view | App identifier |
 | `applicationId` | Home | App identifier |
 | `folderId` | Knowledge Hub folder | Folder identifier |
 | `id` | File preview | Extraction identifier |
@@ -26,6 +26,7 @@ Lookup tables for developers. Each topic is explained on its own page; here you 
 | `aiResponseEnabled` | Conversations | `"true"` · `"false"` |
 | `contactId` | Conversations, if a contact is linked | Contact identifier |
 | `lastMessageAt` | Conversations, if there are messages | Date of the last message (ISO 8601) |
+| `publicView` | Public view | Object with `key`, `route`, `params` and `trackingUrlBase` |
 
 ## Messages to the platform {#mensajes-hacia-la-plataforma}
 
@@ -99,8 +100,21 @@ All are relative to `apiBaseUrl` and require the `Authorization` and `X-Mini-App
 | `GET /contacts` · `/contacts/{id}` · `/contacts/{id}/image` | People | Contacts |
 | `POST /contacts/mini-app/upsert` | Create or update people by phone number | Contacts (read, and create or update) |
 | `GET /contacts/mini-app/allowed-options` | Tags and contact types it can assign | Contacts |
-| `GET /companies` · `/companies/{id}` · `/companies/{id}/members` · `/companies/{id}/image` | Companies | Contacts |
+| `GET /companies` · `/companies/{id}` · `/companies/{id}/members` · `/companies/{id}/image` | Entities | Contacts |
+| `POST /companies/mini-app/upsert` | Create or update entities by identifier | Entities (create or update) |
+| `POST /mini-app-runtime/whatsapp/messages` | Send a WhatsApp template | WhatsApp messages (send) |
+| `GET /mini-app-runtime/whatsapp/messages/{id}` | Status of a sent message | WhatsApp messages |
 | `GET /users` · `/users/{id}` | The organization's users | Users |
+
+### Paths of a public view {#rutas-de-una-vista-pública}
+
+They only work with the session of a [public view](/aplicaciones-integradas/desarrollar/vistas-publicas) and carry `Authorization`, without `X-Mini-App-Id`. The paths above don't accept that session.
+
+| Path | What for |
+|---|---|
+| `GET /mini-app-public-runtime/session` | Open view |
+| `POST /mini-app-public-runtime/models/{name}/query` · `/count` | Read and count records |
+| `POST /mini-app-public-runtime/models/{name}/records` | Create a record |
 
 ## Limits {#límites}
 
@@ -115,7 +129,10 @@ All are relative to `apiBaseUrl` and require the `Authorization` and `X-Mini-App
 | Own records per page | 500 (25 by default) |
 | Conditions in a record search | 10 · 50 values in `in` · 100 characters in `contains` |
 | Record count | Stops at 10,000 |
-| Contacts per create or update request | 100 |
+| People or entities per create or update request | 100 |
+| WhatsApp templates | 20 sends per minute · unique key valid for 24 hours |
+| Public views | 10 per app · 50 links per view |
+| Visit to a public view | 5 submissions every 10 minutes · 60 reads per minute · 64 KB per submission |
 | Calls to external services | 50 pending per app · 200 per organization · 60 per minute |
 | Body of a call to an external service | 1 MB as JSON · 10 files of 10 MB, 25 MB in total |
 | Manual retries of a call | 3 |
@@ -131,7 +148,7 @@ All are relative to `apiBaseUrl` and require the `Authorization` and `X-Mini-App
 |---|---|---|
 | `401` | The session expired | Renew it and repeat the request once |
 | `400` | Invalid data. With `code`, the specific cause | Fix the request; retrying it unchanged doesn't help |
-| `403` | A permission is missing, the path is not open to apps or the record has limited access (`MINI_APP_RECORD_ACCESS_DENIED`) | Show the feature as unavailable |
+| `403` | A permission is missing (`MINI_APP_PERMISSION_DENIED`), the path is not open to apps or the record has limited access (`MINI_APP_RECORD_ACCESS_DENIED`) | Show the feature as unavailable |
 | `404` | The resource does not exist, does not belong to the organization or the person has no access to it | Treat it as nonexistent |
 | `409` | Depending on `code`: someone else modified the record (`MINI_APP_RECORD_CONFLICT`), the model's schema has an error (`MODEL_SCHEMA_UNUSABLE`) or the external connection isn't ready (`failureCode`) | Read it again and retry only in the first case |
 | `413` | The file or the body exceeds the allowed size | Warn before sending |
@@ -139,4 +156,4 @@ All are relative to `apiBaseUrl` and require the `Authorization` and `X-Mini-App
 | `429` | Too many requests. On external connections, the `Retry-After` header says how long to wait | Wait and retry |
 | `503` | A call to an external service couldn't be queued | Retry in a few seconds |
 
-The response codes for each topic are in [Own data](/aplicaciones-integradas/desarrollar/datos-propios#respuestas-que-conviene-manejar) and [External connections](/aplicaciones-integradas/desarrollar/conexiones-externas#respuestas-y-fallos).
+The response codes for each topic are in [Own data](/aplicaciones-integradas/desarrollar/datos-propios#respuestas-que-conviene-manejar), [External connections](/aplicaciones-integradas/desarrollar/conexiones-externas#respuestas-y-fallos), [Send WhatsApp templates](/aplicaciones-integradas/desarrollar/whatsapp#motivos-por-los-que-no-se-envía) and [Develop a public view](/aplicaciones-integradas/desarrollar/vistas-publicas#respuestas-que-conviene-manejar).

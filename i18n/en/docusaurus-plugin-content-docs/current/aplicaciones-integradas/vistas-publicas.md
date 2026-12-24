@@ -14,7 +14,7 @@ A **public view** is a screen of an integrated app that anyone can open from a l
 
 This page doesn't require programming knowledge.
 
-The app's publisher defines the views. Your organization decides which ones are turned on and which links are shared. You manage them in **Settings → Apps**, in the **Public views** tab of the app's detail. The tab only appears in apps **From the catalog** that have at least one.
+The app's publisher defines the views (see [Develop a public view](/aplicaciones-integradas/desarrollar/vistas-publicas)). Your organization decides which ones are turned on and which links are shared. You manage them in **Settings → Apps**, in the **Public views** tab of the app's detail. The tab only appears in apps **From the catalog** that have at least one.
 
 <Screenshot src="/img/en/aplicaciones-integradas/vistas-publicas.png" alt="Public views tab of an app in ConsulPoint" caption="Public views tab of a sample app" />
 
